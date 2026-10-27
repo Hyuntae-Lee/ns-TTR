@@ -46,3 +46,364 @@
 2026-10-27 15:20:18 submit S2_sphere_r10_z250_d54.8  (z_c 250.0, Cu 1.00)
 2026-10-27 15:22:07 done S2_sphere_r30_z250_d34.0: Δk/k -0.809 %  pump ΔT +4.99 mK  far ΔT -1.23 mK  5.8 min
 2026-10-27 15:22:07 submit S2_sphere_r30_z250_d35.8  (z_c 250.0, Cu 0.85)
+2026-10-27 15:23:25 done S2_sphere_r10_z250_d54.8: Δk/k -3.984 %  pump ΔT +22.88 mK  far ΔT -11.61 mK  3.1 min
+2026-10-27 15:23:25 submit S2_sphere_r10_z250_d53.6  (z_c 250.0, Cu 1.00)
+2026-10-27 15:26:42 done S2_sphere_r10_z250_d53.6: Δk/k -3.654 %  pump ΔT +21.04 mK  far ΔT -10.49 mK  3.3 min
+2026-10-27 15:26:42 submit S2_sphere_r10_z250_d53.0  (z_c 250.0, Cu 1.00)
+2026-10-27 15:27:54 done S2_sphere_r30_z250_d35.8: Δk/k -0.919 %  pump ΔT +5.84 mK  far ΔT -1.30 mK  5.8 min
+2026-10-27 15:27:54 submit S2_sphere_r30_z250_d34.8  (z_c 250.0, Cu 0.86)
+2026-10-27 15:29:45 done S2_sphere_r10_z250_d53.0: Δk/k -3.442 %  pump ΔT +19.95 mK  far ΔT -9.80 mK  3.0 min
+2026-10-27 15:29:45 submit S2_sphere_r20_z25_d33.9  (z_c 25.0, Cu 1.00)
+2026-10-27 15:32:23 done S2_sphere_r20_z25_d33.9: Δk/k +0.472 %  pump ΔT +25.46 mK  far ΔT +1.49 mK  2.6 min
+2026-10-27 15:32:23 submit S2_sphere_r20_z25_d42.0  (z_c 25.0, Cu 1.00)
+2026-10-27 15:33:44 done S2_sphere_r30_z250_d34.8: Δk/k -0.857 %  pump ΔT +5.40 mK  far ΔT -1.21 mK  5.8 min
+2026-10-27 15:33:44 submit S2_sphere_r30_z250_d56.7  (z_c 250.0, Cu 0.69)
+2026-10-27 15:34:13 done S2_sphere_r20_z25_d42.0: Δk/k +0.858 %  pump ΔT +58.65 mK  far ΔT +2.79 mK  1.8 min
+2026-10-27 15:34:13 submit S2_sphere_r20_z25_d43.1  (z_c 25.0, Cu 0.99)
+2026-10-27 15:35:55 done S2_sphere_r20_z25_d43.1: Δk/k +0.939 %  pump ΔT +66.90 mK  far ΔT +3.09 mK  1.7 min
+2026-10-27 15:35:55 submit S2_sphere_r20_z25_d43.0  (z_c 25.0, Cu 0.99)
+2026-10-27 15:37:41 done S2_sphere_r20_z25_d43.0: Δk/k +0.929 %  pump ΔT +66.19 mK  far ΔT +3.06 mK  1.8 min
+2026-10-27 15:37:41 submit S2_sphere_r20_z25_d31.4  (z_c 25.0, Cu 1.00)
+2026-10-27 15:38:32 done S2_sphere_r30_z250_d56.7: Δk/k -2.828 %  pump ΔT +20.98 mK  far ΔT -3.79 mK  4.8 min
+2026-10-27 15:38:32 submit S2_sphere_r30_z250_d55.8  (z_c 250.0, Cu 0.69)
+2026-10-27 15:40:23 done S2_sphere_r20_z25_d31.4: Δk/k +0.362 %  pump ΔT +18.89 mK  far ΔT +1.16 mK  2.7 min
+2026-10-27 15:40:23 submit S2_sphere_r20_z25_d32.6  (z_c 25.0, Cu 1.00)
+2026-10-27 15:42:49 done S2_sphere_r20_z25_d32.6: Δk/k +0.401 %  pump ΔT +21.70 mK  far ΔT +1.30 mK  2.4 min
+2026-10-27 15:42:50 submit S2_sphere_r20_z25_d32.0  (z_c 25.0, Cu 1.00)
+2026-10-27 15:43:11 done S2_sphere_r30_z250_d55.8: Δk/k -2.700 %  pump ΔT +19.78 mK  far ΔT -3.63 mK  4.6 min
+2026-10-27 15:43:11 submit S2_sphere_r10_z100_d33.9  (z_c 100.0, Cu 1.00)
+2026-10-27 15:45:23 done S2_sphere_r10_z100_d33.9: Δk/k -0.778 %  pump ΔT +10.53 mK  far ΔT -0.80 mK  2.2 min
+2026-10-27 15:45:23 submit S2_sphere_r10_z100_d36.1  (z_c 100.0, Cu 1.00)
+2026-10-27 15:45:33 done S2_sphere_r20_z25_d32.0: Δk/k +0.384 %  pump ΔT +20.37 mK  far ΔT +1.24 mK  2.7 min
+2026-10-27 15:45:33 submit S2_sphere_r30_z100_d33.9  (z_c 100.0, Cu 0.87)
+2026-10-27 15:47:49 done S2_sphere_r10_z100_d36.1: Δk/k -0.953 %  pump ΔT +12.85 mK  far ΔT -1.00 mK  2.4 min
+2026-10-27 15:47:49 submit S2_sphere_r10_z100_d35.4  (z_c 100.0, Cu 1.00)
+2026-10-27 15:50:15 done S2_sphere_r10_z100_d35.4: Δk/k -0.902 %  pump ΔT +12.15 mK  far ΔT -0.94 mK  2.4 min
+2026-10-27 15:50:15 submit S2_sphere_r10_z100_d34.4  (z_c 100.0, Cu 1.00)
+2026-10-27 15:50:33 done S2_sphere_r30_z100_d33.9: Δk/k -0.824 %  pump ΔT +10.92 mK  far ΔT +0.33 mK  5.0 min
+2026-10-27 15:50:33 submit S2_sphere_r30_z100_d35.4  (z_c 100.0, Cu 0.85)
+2026-10-27 15:52:45 done S2_sphere_r10_z100_d34.4: Δk/k -0.823 %  pump ΔT +11.08 mK  far ΔT -0.85 mK  2.5 min
+2026-10-27 15:52:45 submit S2_sphere_r10_z100_d42.7  (z_c 100.0, Cu 1.00)
+2026-10-27 15:55:31 done S2_sphere_r10_z100_d42.7: Δk/k -1.640 %  pump ΔT +22.19 mK  far ΔT -1.87 mK  2.8 min
+2026-10-27 15:55:31 submit S2_sphere_r10_z100_d39.4  (z_c 100.0, Cu 1.00)
+2026-10-27 15:55:52 done S2_sphere_r30_z100_d35.4: Δk/k -0.922 %  pump ΔT +12.41 mK  far ΔT +0.46 mK  5.3 min
+2026-10-27 15:55:52 submit S2_sphere_r30_z100_d34.4  (z_c 100.0, Cu 0.86)
+2026-10-27 15:58:03 done S2_sphere_r10_z100_d39.4: Δk/k -1.249 %  pump ΔT +16.95 mK  far ΔT -1.36 mK  2.5 min
+2026-10-27 15:58:03 submit S2_sphere_r10_z100_d41.0  (z_c 100.0, Cu 1.00)
+2026-10-27 16:00:53 done S2_sphere_r10_z100_d41.0: Δk/k -1.432 %  pump ΔT +19.42 mK  far ΔT -1.60 mK  2.8 min
+2026-10-27 16:00:53 submit S2_sphere_r10_z100_d41.9  (z_c 100.0, Cu 1.00)
+2026-10-27 16:01:17 done S2_sphere_r30_z100_d34.4: Δk/k -0.854 %  pump ΔT +11.34 mK  far ΔT +0.35 mK  5.4 min
+2026-10-27 16:01:17 submit S2_sphere_r30_z100_d41.8  (z_c 100.0, Cu 0.79)
+2026-10-27 16:03:31 done S2_sphere_r10_z100_d41.9: Δk/k -1.522 %  pump ΔT +20.65 mK  far ΔT -1.71 mK  2.6 min
+2026-10-27 16:03:31 submit S2_sphere_r20_z400_d74.7  (z_c 400.0, Cu 0.79)
+2026-10-27 16:06:16 done S2_sphere_r30_z100_d41.8: Δk/k -1.385 %  pump ΔT +19.47 mK  far ΔT +0.87 mK  5.0 min
+2026-10-27 16:06:16 submit S2_sphere_r30_z100_d42.8  (z_c 100.0, Cu 0.79)
+2026-10-27 16:07:03 done S2_sphere_r20_z400_d74.7: Δk/k -9.652 %  pump ΔT +26.13 mK  far ΔT -7.80 mK  3.5 min
+2026-10-27 16:07:03 submit S2_sphere_r20_z400_d67.1  (z_c 400.0, Cu 0.84)
+2026-10-27 16:10:09 done S2_sphere_r20_z400_d67.1: Δk/k -7.198 %  pump ΔT +18.48 mK  far ΔT -5.16 mK  3.1 min
+2026-10-27 16:10:09 submit S2_sphere_r20_z400_d68.9  (z_c 400.0, Cu 0.83)
+2026-10-27 16:11:15 done S2_sphere_r30_z100_d42.8: Δk/k -1.482 %  pump ΔT +20.84 mK  far ΔT +0.93 mK  5.0 min
+2026-10-27 16:11:16 submit S2_sphere_r40_z250_d35.5  (z_c 250.0, Cu 0.46)
+2026-10-27 16:13:46 done S2_sphere_r20_z400_d68.9: Δk/k -7.650 %  pump ΔT +20.03 mK  far ΔT -5.48 mK  3.6 min
+2026-10-27 16:13:46 submit S2_sphere_r20_z400_d69.9  (z_c 400.0, Cu 0.82)
+2026-10-27 16:17:17 done S2_sphere_r20_z400_d69.9: Δk/k -7.889 %  pump ΔT +21.00 mK  far ΔT -5.54 mK  3.5 min
+2026-10-27 16:17:17 submit S2_sphere_r10_z25_d44.2  (z_c 25.0, Cu 1.00)
+2026-10-27 16:17:35 done S2_sphere_r40_z250_d35.5: Δk/k -0.348 %  pump ΔT +3.34 mK  far ΔT -0.32 mK  6.3 min
+2026-10-27 16:17:36 submit S2_sphere_r40_z250_d48.2  (z_c 250.0, Cu 0.44)
+2026-10-27 16:19:03 done S2_sphere_r10_z25_d44.2: Δk/k +0.987 %  pump ΔT +204.45 mK  far ΔT +3.06 mK  1.8 min
+2026-10-27 16:19:03 submit S2_sphere_r10_z25_d42.0  (z_c 25.0, Cu 1.00)
+2026-10-27 16:20:48 done S2_sphere_r10_z25_d42.0: Δk/k +0.794 %  pump ΔT +141.34 mK  far ΔT +2.60 mK  1.7 min
+2026-10-27 16:20:48 submit S2_sphere_r10_z25_d43.2  (z_c 25.0, Cu 1.00)
+2026-10-27 16:22:34 done S2_sphere_r10_z25_d43.2: Δk/k +0.889 %  pump ΔT +174.63 mK  far ΔT +2.84 mK  1.8 min
+2026-10-27 16:22:34 submit S2_sphere_r10_z25_d31.9  (z_c 25.0, Cu 1.00)
+2026-10-27 16:23:45 done S2_sphere_r40_z250_d48.2: Δk/k -0.900 %  pump ΔT +8.53 mK  far ΔT -0.84 mK  6.2 min
+2026-10-27 16:23:46 submit S2_sphere_r40_z250_d47.2  (z_c 250.0, Cu 0.44)
+2026-10-27 16:24:04 done S2_sphere_r10_z25_d31.9: Δk/k +0.269 %  pump ΔT +37.45 mK  far ΔT +1.13 mK  1.5 min
+2026-10-27 16:24:04 submit S2_sphere_r10_z25_d27.5  (z_c 25.0, Cu 1.00)
+2026-10-27 16:25:29 done S2_sphere_r10_z25_d27.5: Δk/k +0.149 %  pump ΔT +21.81 mK  far ΔT +0.72 mK  1.4 min
+2026-10-27 16:25:29 submit S2_sphere_r10_z25_d26.4  (z_c 25.0, Cu 1.00)
+2026-10-27 16:26:52 done S2_sphere_r10_z25_d26.4: Δk/k +0.130 %  pump ΔT +18.63 mK  far ΔT +0.63 mK  1.4 min
+2026-10-27 16:26:52 submit S2_sphere_r10_z25_d26.9  (z_c 25.0, Cu 1.00)
+2026-10-27 16:28:21 done S2_sphere_r10_z25_d26.9: Δk/k +0.140 %  pump ΔT +19.86 mK  far ΔT +0.67 mK  1.5 min
+2026-10-27 16:28:21 submit S2_sphere_r30_z25_d42.5  (z_c 25.0, Cu 0.79)
+2026-10-27 16:29:54 done S2_sphere_r40_z250_d47.2: Δk/k -0.839 %  pump ΔT +7.98 mK  far ΔT -0.78 mK  6.1 min
+2026-10-27 16:29:54 submit S2_sphere_r40_z250_d63.7  (z_c 250.0, Cu 0.42)
+2026-10-27 16:31:04 done S2_sphere_r30_z25_d42.5: Δk/k +0.982 %  pump ΔT +30.72 mK  far ΔT +3.93 mK  2.7 min
+2026-10-27 16:31:04 submit S2_sphere_r30_z25_d40.5  (z_c 25.0, Cu 0.81)
+2026-10-27 16:33:54 done S2_sphere_r30_z25_d40.5: Δk/k +0.863 %  pump ΔT +26.12 mK  far ΔT +3.36 mK  2.8 min
+2026-10-27 16:33:54 submit S2_sphere_r30_z25_d41.5  (z_c 25.0, Cu 0.80)
+2026-10-27 16:35:14 done S2_sphere_r40_z250_d63.7: Δk/k -2.150 %  pump ΔT +19.49 mK  far ΔT -2.33 mK  5.3 min
+2026-10-27 16:35:14 submit S2_sphere_r40_z250_d64.9  (z_c 250.0, Cu 0.42)
+2026-10-27 16:36:31 done S2_sphere_r30_z25_d41.5: Δk/k +0.925 %  pump ΔT +28.31 mK  far ΔT +3.67 mK  2.6 min
+2026-10-27 16:36:31 submit S2_sphere_r30_z25_d36.9  (z_c 25.0, Cu 0.84)
+2026-10-27 16:39:31 done S2_sphere_r30_z25_d36.9: Δk/k +0.668 %  pump ΔT +19.51 mK  far ΔT +2.54 mK  3.0 min
+2026-10-27 16:39:31 submit S2_sphere_r30_z25_d37.9  (z_c 25.0, Cu 0.83)
+2026-10-27 16:40:27 done S2_sphere_r40_z250_d64.9: Δk/k -2.272 %  pump ΔT +20.49 mK  far ΔT -2.49 mK  5.2 min
+2026-10-27 16:40:27 submit S2_sphere_r40_z250_d64.3  (z_c 250.0, Cu 0.42)
+2026-10-27 16:42:13 done S2_sphere_r30_z25_d37.9: Δk/k +0.719 %  pump ΔT +21.15 mK  far ΔT +2.74 mK  2.7 min
+2026-10-27 16:42:13 submit S2_sphere_r20_z475_d31.4  (z_c 475.0, Cu 1.00)
+2026-10-27 16:45:36 done S2_sphere_r40_z250_d64.3: Δk/k -2.204 %  pump ΔT +19.88 mK  far ΔT -2.40 mK  5.1 min
+2026-10-27 16:45:36 submit S2_sphere_r40_z100_d35.1  (z_c 100.0, Cu 0.46)
+2026-10-27 16:45:47 done S2_sphere_r20_z475_d31.4: Δk/k +0.368 %  pump ΔT +1.13 mK  far ΔT +1.18 mK  3.6 min
+2026-10-27 16:45:47 submit S2_sphere_r20_z475_d80.0  (z_c 453.2, Cu 0.78)
+2026-10-27 16:48:42 done S2_sphere_r20_z475_d80.0: Δk/k -0.516 %  pump ΔT +26.19 mK  far ΔT +16.69 mK  2.9 min
+2026-10-27 16:48:42 submit S2_sphere_r20_z475_d73.9  (z_c 460.6, Cu 0.79)
+2026-10-27 16:51:12 done S2_sphere_r40_z100_d35.1: Δk/k -0.351 %  pump ΔT +6.45 mK  far ΔT +0.87 mK  5.6 min
+2026-10-27 16:51:12 submit S2_sphere_r40_z100_d47.5  (z_c 100.0, Cu 0.44)
+2026-10-27 16:51:22 done S2_sphere_r20_z475_d73.9: Δk/k +0.275 %  pump ΔT +19.28 mK  far ΔT +13.36 mK  2.7 min
+2026-10-27 16:51:22 submit S2_sphere_r20_z475_d74.7  (z_c 460.2, Cu 0.79)
+2026-10-27 16:53:58 done S2_sphere_r20_z475_d74.7: Δk/k +0.205 %  pump ΔT +20.43 mK  far ΔT +14.16 mK  2.6 min
+2026-10-27 16:53:58 submit S2_sphere_r10_z400_d69.0  (z_c 400.0, Cu 0.97)
+2026-10-27 16:56:25 done S2_sphere_r40_z100_d47.5: Δk/k -0.894 %  pump ΔT +16.31 mK  far ΔT +2.21 mK  5.2 min
+2026-10-27 16:56:25 submit S2_sphere_r40_z100_d48.5  (z_c 100.0, Cu 0.44)
+2026-10-27 16:57:09 done S2_sphere_r10_z400_d69.0: Δk/k -11.625 %  pump ΔT +21.21 mK  far ΔT -21.06 mK  3.2 min
+2026-10-27 16:57:09 submit S2_sphere_r10_z400_d66.4  (z_c 400.0, Cu 0.99)
+2026-10-27 17:00:13 done S2_sphere_r10_z400_d66.4: Δk/k -10.006 %  pump ΔT +18.19 mK  far ΔT -17.08 mK  3.1 min
+2026-10-27 17:00:13 submit S2_sphere_r10_z400_d68.1  (z_c 400.0, Cu 0.98)
+2026-10-27 17:01:45 done S2_sphere_r40_z100_d48.5: Δk/k -0.952 %  pump ΔT +17.37 mK  far ΔT +2.35 mK  5.3 min
+2026-10-27 17:01:45 submit S2_sphere_r40_z100_d51.4  (z_c 100.0, Cu 0.44)
+2026-10-27 17:03:12 done S2_sphere_r10_z400_d68.1: Δk/k -10.888 %  pump ΔT +20.01 mK  far ΔT -19.17 mK  3.0 min
+2026-10-27 17:03:12 submit S2_sphere_r30_z400_d69.0  (z_c 400.0, Cu 0.62)
+2026-10-27 17:06:34 done S2_sphere_r30_z400_d69.0: Δk/k -4.796 %  pump ΔT +16.83 mK  far ΔT +3.78 mK  3.3 min
+2026-10-27 17:06:34 submit S2_sphere_r30_z400_d74.7  (z_c 400.0, Cu 0.60)
+2026-10-27 17:06:47 done S2_sphere_r40_z100_d51.4: Δk/k -1.135 %  pump ΔT +20.36 mK  far ΔT +2.63 mK  5.0 min
+2026-10-27 17:06:48 submit S2_sphere_r40_z100_d50.4  (z_c 100.0, Cu 0.44)
+2026-10-27 17:10:08 done S2_sphere_r30_z400_d74.7: Δk/k -5.760 %  pump ΔT +20.89 mK  far ΔT +4.36 mK  3.5 min
+2026-10-27 17:10:08 submit S2_sphere_r30_z400_d73.7  (z_c 400.0, Cu 0.60)
+2026-10-27 17:11:52 done S2_sphere_r40_z100_d50.4: Δk/k -1.066 %  pump ΔT +19.30 mK  far ΔT +2.56 mK  5.1 min
+2026-10-27 17:11:52 submit S2_sphere_r40_z25_d41.1  (z_c 25.0, Cu 0.45)
+2026-10-27 17:13:35 done S2_sphere_r30_z400_d73.7: Δk/k -5.580 %  pump ΔT +20.15 mK  far ΔT +4.30 mK  3.4 min
+2026-10-27 17:13:35 submit S2_sphere_r30_z400_d72.7  (z_c 400.0, Cu 0.61)
+2026-10-27 17:14:54 done S2_sphere_r40_z25_d41.1: Δk/k +0.639 %  pump ΔT +12.47 mK  far ΔT +2.94 mK  3.0 min
+2026-10-27 17:14:54 submit S2_sphere_r40_z25_d46.4  (z_c 25.7, Cu 0.44)
+2026-10-27 17:17:24 done S2_sphere_r30_z400_d72.7: Δk/k -5.376 %  pump ΔT +19.24 mK  far ΔT +4.11 mK  3.8 min
+2026-10-27 17:17:25 submit S2_sphere_r10_z475_d74.3  (z_c 460.4, Cu 0.94)
+2026-10-27 17:18:05 done S2_sphere_r40_z25_d46.4: Δk/k +0.870 %  pump ΔT +18.83 mK  far ΔT +4.33 mK  3.2 min
+2026-10-27 17:18:05 submit S2_sphere_r40_z25_d47.4  (z_c 26.2, Cu 0.44)
+2026-10-27 17:20:12 done S2_sphere_r10_z475_d74.3: Δk/k -2.992 %  pump ΔT +19.77 mK  far ΔT +5.49 mK  2.8 min
+2026-10-27 17:20:12 submit S2_sphere_r10_z475_d76.2  (z_c 459.2, Cu 0.93)
+2026-10-27 17:21:19 done S2_sphere_r40_z25_d47.4: Δk/k +0.902 %  pump ΔT +20.32 mK  far ΔT +4.60 mK  3.2 min
+2026-10-27 17:21:19 submit S2_sphere_r30_z475_d74.3  (z_c 460.4, Cu 0.60)
+2026-10-27 17:23:03 done S2_sphere_r10_z475_d76.2: Δk/k -3.749 %  pump ΔT +21.62 mK  far ΔT -5.28 mK  2.8 min
+2026-10-27 17:23:03 submit S2_sphere_r10_z475_d75.3  (z_c 459.9, Cu 0.94)
+2026-10-27 17:23:57 done S2_sphere_r30_z475_d74.3: Δk/k +1.211 %  pump ΔT +17.42 mK  far ΔT +15.61 mK  2.6 min
+2026-10-27 17:23:57 submit S2_sphere_r30_z475_d79.5  (z_c 454.0, Cu 0.59)
+2026-10-27 17:25:37 done S2_sphere_r10_z475_d75.3: Δk/k -3.420 %  pump ΔT +20.65 mK  far ΔT +5.03 mK  2.5 min
+2026-10-27 17:25:37 submit S2_sphere_r40_z400_d73.6  (z_c 400.0, Cu 0.41)
+2026-10-27 17:26:44 done S2_sphere_r30_z475_d79.5: Δk/k +0.818 %  pump ΔT +22.34 mK  far ΔT +19.06 mK  2.8 min
+2026-10-27 17:26:44 submit S2_sphere_r30_z475_d77.2  (z_c 457.7, Cu 0.59)
+2026-10-27 17:29:32 done S2_sphere_r30_z475_d77.2: Δk/k +1.003 %  pump ΔT +19.73 mK  far ΔT +17.17 mK  2.8 min
+2026-10-27 17:29:32 submit S2_sphere_r30_z475_d78.2  (z_c 456.1, Cu 0.59)
+2026-10-27 17:30:03 done S2_sphere_r40_z400_d73.6: Δk/k -3.176 %  pump ΔT +15.66 mK  far ΔT +7.22 mK  4.4 min
+2026-10-27 17:30:03 submit S2_sphere_r40_z400_d80.0  (z_c 400.0, Cu 0.41)
+2026-10-27 17:32:23 done S2_sphere_r30_z475_d78.2: Δk/k +0.921 %  pump ΔT +20.65 mK  far ΔT +17.74 mK  2.8 min
+2026-10-27 17:32:23 submit S2_sphere_r40_z475_d77.7  (z_c 456.9, Cu 0.41)
+2026-10-27 17:34:37 done S2_sphere_r40_z400_d80.0: Δk/k -3.437 %  pump ΔT +21.12 mK  far ΔT +11.12 mK  4.6 min
+2026-10-27 17:34:37 submit S2_sphere_r40_z400_d78.9  (z_c 400.0, Cu 0.41)
+2026-10-27 17:36:05 done S2_sphere_r40_z475_d77.7: Δk/k +1.028 %  pump ΔT +16.79 mK  far ΔT +16.69 mK  3.7 min
+2026-10-27 17:36:05 submit S2_sphere_r40_z475_d80.0  (z_c 453.2, Cu 0.41)
+2026-10-27 17:39:18 done S2_sphere_r40_z400_d78.9: Δk/k -3.447 %  pump ΔT +19.90 mK  far ΔT +10.09 mK  4.7 min
+2026-10-27 17:39:18 submit S2_sphere_r40_z400_d79.9  (z_c 400.0, Cu 0.41)
+2026-10-27 17:40:02 done S2_sphere_r40_z475_d80.0: Δk/k +0.888 %  pump ΔT +19.20 mK  far ΔT +18.77 mK  3.9 min
+2026-10-27 17:40:02 submit S2_disc_1_4_r20_z250_d22.1  (z_c 250.0, Cu 1.00)
+2026-10-27 17:43:57 done S2_sphere_r40_z400_d79.9: Δk/k -3.438 %  pump ΔT +21.02 mK  far ΔT +11.04 mK  4.6 min
+2026-10-27 17:43:57 submit S2_disc_1_4_r20_z100_d22.1  (z_c 100.0, Cu 1.00)
+2026-10-27 17:44:44 done S2_disc_1_4_r20_z250_d22.1: Δk/k -0.828 %  pump ΔT +2.42 mK  far ΔT -1.70 mK  4.7 min
+2026-10-27 17:44:45 submit S2_disc_1_4_r20_z250_d23.1  (z_c 250.0, Cu 1.00)
+2026-10-27 17:48:11 done S2_disc_1_4_r20_z100_d22.1: Δk/k -0.848 %  pump ΔT +6.12 mK  far ΔT -0.99 mK  4.2 min
+2026-10-27 17:48:11 submit S2_disc_1_4_r20_z100_d23.1  (z_c 100.0, Cu 1.00)
+2026-10-27 17:50:13 done S2_disc_1_4_r20_z250_d23.1: Δk/k -0.931 %  pump ΔT +2.73 mK  far ΔT -1.92 mK  5.5 min
+2026-10-27 17:50:13 submit S2_disc_1_4_r20_z250_d48.2  (z_c 250.0, Cu 0.78)
+2026-10-27 17:52:47 done S2_disc_1_4_r20_z100_d23.1: Δk/k -0.955 %  pump ΔT +6.92 mK  far ΔT -1.12 mK  4.6 min
+2026-10-27 17:52:47 submit S2_disc_1_4_r20_z100_d34.5  (z_c 100.0, Cu 0.93)
+2026-10-27 17:53:01 done S2_disc_1_4_r20_z250_d48.2: Δk/k -8.900 %  pump ΔT +30.11 mK  far ΔT -22.86 mK  2.8 min
+2026-10-27 17:53:01 submit S2_disc_1_4_r20_z250_d42.6  (z_c 250.0, Cu 0.83)
+2026-10-27 17:55:20 done S2_disc_1_4_r20_z100_d34.5: Δk/k -3.962 %  pump ΔT +28.87 mK  far ΔT -4.93 mK  2.5 min
+2026-10-27 17:55:20 submit S2_disc_1_4_r20_z100_d31.2  (z_c 100.0, Cu 0.96)
+2026-10-27 17:55:46 done S2_disc_1_4_r20_z250_d42.6: Δk/k -6.462 %  pump ΔT +20.42 mK  far ΔT -15.35 mK  2.7 min
+2026-10-27 17:55:46 submit S2_disc_1_4_r20_z250_d41.6  (z_c 250.0, Cu 0.85)
+2026-10-27 17:58:00 done S2_disc_1_4_r20_z100_d31.2: Δk/k -2.822 %  pump ΔT +20.27 mK  far ΔT -3.43 mK  2.7 min
+2026-10-27 17:58:00 submit S2_disc_1_4_r20_z100_d30.2  (z_c 100.0, Cu 0.97)
+2026-10-27 17:58:36 done S2_disc_1_4_r20_z250_d41.6: Δk/k -6.137 %  pump ΔT +19.21 mK  far ΔT -14.40 mK  2.8 min
+2026-10-27 17:58:37 submit S2_disc_1_4_r10_z250_d22.8  (z_c 250.0, Cu 1.00)
+2026-10-27 18:00:52 done S2_disc_1_4_r20_z100_d30.2: Δk/k -2.656 %  pump ΔT +18.82 mK  far ΔT -3.25 mK  2.8 min
+2026-10-27 18:00:52 submit S2_disc_1_4_r30_z250_d22.8  (z_c 250.0, Cu 0.85)
+2026-10-27 18:01:53 done S2_disc_1_4_r10_z250_d22.8: Δk/k -0.813 %  pump ΔT +2.45 mK  far ΔT -1.67 mK  3.3 min
+2026-10-27 18:01:53 submit S2_disc_1_4_r10_z250_d24.0  (z_c 250.0, Cu 1.00)
+2026-10-27 18:05:44 done S2_disc_1_4_r10_z250_d24.0: Δk/k -0.951 %  pump ΔT +2.88 mK  far ΔT -1.97 mK  3.8 min
+2026-10-27 18:05:44 submit S2_disc_1_4_r10_z250_d23.0  (z_c 250.0, Cu 1.00)
+2026-10-27 18:09:00 done S2_disc_1_4_r30_z250_d22.8: Δk/k -0.892 %  pump ΔT +2.61 mK  far ΔT -1.76 mK  8.1 min
+2026-10-27 18:09:00 submit S2_disc_1_4_r30_z250_d23.8  (z_c 250.0, Cu 0.83)
+2026-10-27 18:09:29 done S2_disc_1_4_r10_z250_d23.0: Δk/k -0.832 %  pump ΔT +2.52 mK  far ΔT -1.71 mK  3.7 min
+2026-10-27 18:09:29 submit S2_disc_1_4_r10_z250_d44.8  (z_c 250.0, Cu 0.96)
+2026-10-27 18:13:06 done S2_disc_1_4_r10_z250_d44.8: Δk/k -10.607 %  pump ΔT +34.79 mK  far ΔT -28.83 mK  3.6 min
+2026-10-27 18:13:06 submit S2_disc_1_4_r10_z250_d39.0  (z_c 250.0, Cu 1.00)
+2026-10-27 18:16:45 done S2_disc_1_4_r30_z250_d23.8: Δk/k -0.991 %  pump ΔT +2.91 mK  far ΔT -1.95 mK  7.7 min
+2026-10-27 18:16:45 submit S2_disc_1_4_r30_z250_d51.2  (z_c 250.0, Cu 0.59)
+2026-10-27 18:16:47 done S2_disc_1_4_r10_z250_d39.0: Δk/k -6.127 %  pump ΔT +18.43 mK  far ΔT -14.61 mK  3.7 min
+2026-10-27 18:16:47 submit S2_disc_1_4_r10_z250_d41.9  (z_c 250.0, Cu 0.99)
+2026-10-27 18:20:27 done S2_disc_1_4_r30_z250_d51.2: Δk/k -5.603 %  pump ΔT +20.88 mK  far ΔT -12.34 mK  3.7 min
+2026-10-27 18:20:27 submit S2_disc_1_4_r30_z250_d50.4  (z_c 250.0, Cu 0.59)
+2026-10-27 18:20:37 done S2_disc_1_4_r10_z250_d41.9: Δk/k -8.157 %  pump ΔT +25.46 mK  far ΔT -20.56 mK  3.8 min
+2026-10-27 18:20:37 submit S2_disc_1_4_r10_z250_d40.5  (z_c 250.0, Cu 0.99)
+2026-10-27 18:24:01 done S2_disc_1_4_r30_z250_d50.4: Δk/k -5.588 %  pump ΔT +20.36 mK  far ΔT -12.35 mK  3.5 min
+2026-10-27 18:24:02 submit S2_disc_1_4_r30_z250_d49.4  (z_c 250.0, Cu 0.59)
+2026-10-27 18:24:20 done S2_disc_1_4_r10_z250_d40.5: Δk/k -6.962 %  pump ΔT +21.33 mK  far ΔT -17.00 mK  3.7 min
+2026-10-27 18:24:20 submit S2_disc_1_4_r10_z250_d39.8  (z_c 250.0, Cu 1.00)
+2026-10-27 18:27:36 done S2_disc_1_4_r30_z250_d49.4: Δk/k -5.523 %  pump ΔT +19.56 mK  far ΔT -12.25 mK  3.6 min
+2026-10-27 18:27:36 submit S2_disc_1_4_r20_z25_d22.5  (z_c 25.0, Cu 1.00)
+2026-10-27 18:28:10 done S2_disc_1_4_r10_z250_d39.8: Δk/k -6.610 %  pump ΔT +20.00 mK  far ΔT -16.00 mK  3.8 min
+2026-10-27 18:28:10 submit S2_disc_1_4_r10_z100_d22.5  (z_c 100.0, Cu 1.00)
+2026-10-27 18:31:27 done S2_disc_1_4_r10_z100_d22.5: Δk/k -0.794 %  pump ΔT +5.92 mK  far ΔT -0.92 mK  3.3 min
+2026-10-27 18:31:28 submit S2_disc_1_4_r10_z100_d23.8  (z_c 100.0, Cu 1.00)
+2026-10-27 18:32:08 done S2_disc_1_4_r20_z25_d22.5: Δk/k -0.220 %  pump ΔT +12.22 mK  far ΔT +0.18 mK  4.5 min
+2026-10-27 18:32:08 submit S2_disc_1_4_r20_z25_d35.1  (z_c 25.0, Cu 0.92)
+2026-10-27 18:34:50 done S2_disc_1_4_r20_z25_d35.1: Δk/k -1.303 %  pump ΔT +55.81 mK  far ΔT -0.65 mK  2.7 min
+2026-10-27 18:34:50 submit S2_disc_1_4_r20_z25_d32.0  (z_c 25.0, Cu 0.95)
+2026-10-27 18:34:53 done S2_disc_1_4_r10_z100_d23.8: Δk/k -0.941 %  pump ΔT +7.03 mK  far ΔT -1.09 mK  3.4 min
+2026-10-27 18:34:53 submit S2_disc_1_4_r10_z100_d22.8  (z_c 100.0, Cu 1.00)
+2026-10-27 18:37:32 done S2_disc_1_4_r20_z25_d32.0: Δk/k -0.919 %  pump ΔT +40.77 mK  far ΔT -0.40 mK  2.7 min
+2026-10-27 18:37:32 submit S2_disc_1_4_r20_z25_d31.0  (z_c 25.0, Cu 0.96)
+2026-10-27 18:38:17 done S2_disc_1_4_r10_z100_d22.8: Δk/k -0.833 %  pump ΔT +6.17 mK  far ΔT -0.96 mK  3.4 min
+2026-10-27 18:38:17 submit S2_disc_1_4_r10_z100_d34.2  (z_c 100.0, Cu 1.00)
+2026-10-27 18:40:20 done S2_disc_1_4_r20_z25_d31.0: Δk/k -0.847 %  pump ΔT +36.95 mK  far ΔT -0.42 mK  2.8 min
+2026-10-27 18:40:20 submit S2_disc_1_4_r20_z25_d26.0  (z_c 25.0, Cu 1.00)
+2026-10-27 18:41:46 done S2_disc_1_4_r10_z100_d34.2: Δk/k -3.251 %  pump ΔT +24.39 mK  far ΔT -4.10 mK  3.5 min
+2026-10-27 18:41:46 submit S2_disc_1_4_r10_z100_d32.3  (z_c 100.0, Cu 1.00)
+2026-10-27 18:43:03 done S2_disc_1_4_r20_z25_d26.0: Δk/k -0.450 %  pump ΔT +20.63 mK  far ΔT -0.24 mK  2.7 min
+2026-10-27 18:43:03 submit S2_disc_1_4_r20_z25_d24.2  (z_c 25.0, Cu 1.00)
+2026-10-27 18:45:11 done S2_disc_1_4_r10_z100_d32.3: Δk/k -2.578 %  pump ΔT +19.37 mK  far ΔT -3.17 mK  3.4 min
+2026-10-27 18:45:11 submit S2_disc_1_4_r10_z100_d33.2  (z_c 100.0, Cu 1.00)
+2026-10-27 18:47:40 done S2_disc_1_4_r20_z25_d24.2: Δk/k -0.295 %  pump ΔT +15.41 mK  far ΔT +0.20 mK  4.6 min
+2026-10-27 18:47:40 submit S2_disc_1_4_r20_z25_d25.1  (z_c 25.0, Cu 1.00)
+2026-10-27 18:48:27 done S2_disc_1_4_r10_z100_d33.2: Δk/k -2.888 %  pump ΔT +21.70 mK  far ΔT -3.59 mK  3.3 min
+2026-10-27 18:48:27 submit S2_disc_1_4_r30_z100_d22.5  (z_c 100.0, Cu 0.85)
+2026-10-27 18:51:52 done S2_disc_1_4_r20_z25_d25.1: Δk/k -0.331 %  pump ΔT +17.37 mK  far ΔT +0.22 mK  4.2 min
+2026-10-27 18:51:52 submit S2_disc_1_4_r20_z400_d42.4  (z_c 400.0, Cu 0.84)
+2026-10-27 18:55:17 done S2_disc_1_4_r20_z400_d42.4: Δk/k -6.723 %  pump ΔT +5.26 mK  far ΔT -8.99 mK  3.4 min
+2026-10-27 18:55:17 submit S2_disc_1_4_r20_z400_d67.6  (z_c 400.0, Cu 0.78)
+2026-10-27 18:55:44 done S2_disc_1_4_r30_z100_d22.5: Δk/k -0.878 %  pump ΔT +6.25 mK  far ΔT -0.96 mK  7.3 min
+2026-10-27 18:55:44 submit S2_disc_1_4_r30_z100_d23.5  (z_c 100.0, Cu 0.83)
+2026-10-27 18:59:15 done S2_disc_1_4_r20_z400_d67.6: Δk/k -10.048 %  pump ΔT +18.67 mK  far ΔT -11.95 mK  3.9 min
+2026-10-27 18:59:15 submit S2_disc_1_4_r20_z400_d70.0  (z_c 400.0, Cu 0.78)
+2026-10-27 19:02:42 done S2_disc_1_4_r30_z100_d23.5: Δk/k -0.987 %  pump ΔT +7.09 mK  far ΔT -1.07 mK  6.9 min
+2026-10-27 19:02:42 submit S2_disc_1_4_r30_z100_d34.2  (z_c 100.0, Cu 0.70)
+2026-10-27 19:03:30 done S2_disc_1_4_r20_z400_d70.0: Δk/k -10.062 %  pump ΔT +21.20 mK  far ΔT -10.68 mK  4.2 min
+2026-10-27 19:03:30 submit S2_disc_1_4_r20_z400_d69.0  (z_c 400.0, Cu 0.78)
+2026-10-27 19:07:47 done S2_disc_1_4_r20_z400_d69.0: Δk/k -10.014 %  pump ΔT +20.07 mK  far ΔT -11.16 mK  4.3 min
+2026-10-27 19:07:47 submit S2_disc_1_4_r40_z250_d22.8  (z_c 250.0, Cu 0.46)
+2026-10-27 19:07:55 done S2_disc_1_4_r30_z100_d34.2: Δk/k -2.429 %  pump ΔT +18.38 mK  far ΔT -2.62 mK  5.2 min
+2026-10-27 19:07:56 submit S2_disc_1_4_r30_z100_d35.9  (z_c 100.0, Cu 0.69)
+2026-10-27 19:13:02 done S2_disc_1_4_r30_z100_d35.9: Δk/k -2.754 %  pump ΔT +20.93 mK  far ΔT -3.02 mK  5.1 min
+2026-10-27 19:13:02 submit S2_disc_1_4_r30_z100_d34.9  (z_c 100.0, Cu 0.70)
+2026-10-27 19:16:45 done S2_disc_1_4_r40_z250_d22.8: Δk/k -0.381 %  pump ΔT +1.29 mK  far ΔT -0.67 mK  8.9 min
+2026-10-27 19:16:45 submit S2_disc_1_4_r40_z250_d30.1  (z_c 250.0, Cu 0.44)
+2026-10-27 19:18:03 done S2_disc_1_4_r30_z100_d34.9: Δk/k -2.564 %  pump ΔT +19.48 mK  far ΔT -2.77 mK  5.0 min
+2026-10-27 19:18:03 submit S2_disc_1_4_r10_z25_d31.7  (z_c 25.0, Cu 1.00)
+2026-10-27 19:20:38 done S2_disc_1_4_r10_z25_d31.7: Δk/k -0.816 %  pump ΔT +44.79 mK  far ΔT -0.48 mK  2.6 min
+2026-10-27 19:20:38 submit S2_disc_1_4_r10_z25_d33.2  (z_c 25.0, Cu 1.00)
+2026-10-27 19:23:16 done S2_disc_1_4_r10_z25_d33.2: Δk/k -0.954 %  pump ΔT +51.67 mK  far ΔT -0.58 mK  2.6 min
+2026-10-27 19:23:16 submit S2_disc_1_4_r10_z25_d32.6  (z_c 25.0, Cu 1.00)
+2026-10-27 19:24:37 done S2_disc_1_4_r40_z250_d30.1: Δk/k -0.859 %  pump ΔT +2.93 mK  far ΔT -1.53 mK  7.8 min
+2026-10-27 19:24:37 submit S2_disc_1_4_r40_z250_d31.1  (z_c 250.0, Cu 0.44)
+2026-10-27 19:25:57 done S2_disc_1_4_r10_z25_d32.6: Δk/k -0.902 %  pump ΔT +48.81 mK  far ΔT -0.54 mK  2.7 min
+2026-10-27 19:25:57 submit S2_disc_1_4_r10_z25_d23.9  (z_c 25.0, Cu 1.00)
+2026-10-27 19:28:31 done S2_disc_1_4_r10_z25_d23.9: Δk/k -0.350 %  pump ΔT +19.61 mK  far ΔT -0.18 mK  2.6 min
+2026-10-27 19:28:31 submit S2_disc_1_4_r10_z25_d24.9  (z_c 25.0, Cu 1.00)
+2026-10-27 19:31:06 done S2_disc_1_4_r10_z25_d24.9: Δk/k -0.393 %  pump ΔT +22.14 mK  far ΔT -0.21 mK  2.6 min
+2026-10-27 19:31:06 submit S2_disc_1_4_r30_z25_d31.7  (z_c 25.0, Cu 0.73)
+2026-10-27 19:32:32 done S2_disc_1_4_r40_z250_d31.1: Δk/k -0.954 %  pump ΔT +3.25 mK  far ΔT -1.71 mK  7.9 min
+2026-10-27 19:32:32 submit S2_disc_1_4_r40_z250_d55.1  (z_c 250.0, Cu 0.41)
+2026-10-27 19:35:13 done S2_disc_1_4_r30_z25_d31.7: Δk/k -0.438 %  pump ΔT +23.84 mK  far ΔT +0.59 mK  4.1 min
+2026-10-27 19:35:13 submit S2_disc_1_4_r30_z25_d40.1  (z_c 25.0, Cu 0.65)
+2026-10-27 19:37:49 done S2_disc_1_4_r30_z25_d40.1: Δk/k -0.889 %  pump ΔT +48.45 mK  far ΔT +0.94 mK  2.6 min
+2026-10-27 19:37:49 submit S2_disc_1_4_r30_z25_d41.1  (z_c 25.0, Cu 0.64)
+2026-10-27 19:38:27 done S2_disc_1_4_r40_z250_d55.1: Δk/k -3.266 %  pump ΔT +14.87 mK  far ΔT -5.56 mK  5.9 min
+2026-10-27 19:38:27 submit S2_disc_1_4_r40_z250_d62.2  (z_c 250.0, Cu 0.41)
+2026-10-27 19:40:31 done S2_disc_1_4_r30_z25_d41.1: Δk/k -1.027 %  pump ΔT +53.61 mK  far ΔT +0.94 mK  2.7 min
+2026-10-27 19:40:31 submit S2_disc_1_4_r30_z25_d29.5  (z_c 25.0, Cu 0.75)
+2026-10-27 19:44:34 done S2_disc_1_4_r40_z250_d62.2: Δk/k -3.317 %  pump ΔT +18.87 mK  far ΔT -4.80 mK  6.1 min
+2026-10-27 19:44:34 submit S2_disc_1_4_r40_z250_d64.7  (z_c 250.0, Cu 0.41)
+2026-10-27 19:45:04 done S2_disc_1_4_r30_z25_d29.5: Δk/k -0.335 %  pump ΔT +18.82 mK  far ΔT +0.50 mK  4.5 min
+2026-10-27 19:45:04 submit S2_disc_1_4_r30_z25_d30.5  (z_c 25.0, Cu 0.74)
+2026-10-27 19:49:22 done S2_disc_1_4_r30_z25_d30.5: Δk/k -0.385 %  pump ΔT +21.10 mK  far ΔT +0.54 mK  4.3 min
+2026-10-27 19:49:22 submit S2_disc_1_4_r20_z475_d69.0  (z_c 469.1, Cu 0.78)
+2026-10-27 19:50:46 done S2_disc_1_4_r40_z250_d64.7: Δk/k -3.322 %  pump ΔT +21.11 mK  far ΔT -4.61 mK  6.2 min
+2026-10-27 19:50:46 submit S2_disc_1_4_r40_z250_d63.5  (z_c 250.0, Cu 0.41)
+2026-10-27 19:52:37 done S2_disc_1_4_r20_z475_d69.0: Δk/k +0.620 %  pump ΔT +14.58 mK  far ΔT +10.49 mK  3.2 min
+2026-10-27 19:52:37 submit S2_disc_1_4_r20_z475_d78.3  (z_c 455.9, Cu 0.78)
+2026-10-27 19:56:29 done S2_disc_1_4_r20_z475_d78.3: Δk/k -0.243 %  pump ΔT +24.39 mK  far ΔT +16.12 mK  3.8 min
+2026-10-27 19:56:29 submit S2_disc_1_4_r20_z475_d74.7  (z_c 461.4, Cu 0.78)
+2026-10-27 19:56:45 done S2_disc_1_4_r40_z250_d63.5: Δk/k -3.332 %  pump ΔT +20.05 mK  far ΔT -4.73 mK  6.0 min
+2026-10-27 19:56:45 submit S2_disc_1_4_r40_z250_d64.1  (z_c 250.0, Cu 0.41)
+2026-10-27 19:59:59 done S2_disc_1_4_r20_z475_d74.7: Δk/k +0.229 %  pump ΔT +20.04 mK  far ΔT +13.79 mK  3.5 min
+2026-10-27 19:59:59 submit S2_disc_1_4_r20_z475_d75.7  (z_c 459.9, Cu 0.78)
+2026-10-27 20:02:45 done S2_disc_1_4_r40_z250_d64.1: Δk/k -3.336 %  pump ΔT +20.53 mK  far ΔT -4.70 mK  6.0 min
+2026-10-27 20:02:46 submit S2_disc_1_4_r40_z100_d22.6  (z_c 100.0, Cu 0.46)
+2026-10-27 20:03:27 done S2_disc_1_4_r20_z475_d75.7: Δk/k +0.092 %  pump ΔT +21.11 mK  far ΔT +14.33 mK  3.5 min
+2026-10-27 20:03:28 submit S2_disc_1_4_r10_z400_d69.0  (z_c 400.0, Cu 0.93)
+2026-10-27 20:07:40 done S2_disc_1_4_r10_z400_d69.0: Δk/k -15.851 %  pump ΔT +24.16 mK  far ΔT -31.90 mK  4.2 min
+2026-10-27 20:07:40 submit S2_disc_1_4_r10_z400_d63.6  (z_c 400.0, Cu 0.93)
+2026-10-27 20:10:35 done S2_disc_1_4_r40_z100_d22.6: Δk/k -0.375 %  pump ΔT +2.99 mK  far ΔT -0.30 mK  7.8 min
+2026-10-27 20:10:35 submit S2_disc_1_4_r40_z100_d30.0  (z_c 100.0, Cu 0.44)
+2026-10-27 20:11:29 done S2_disc_1_4_r10_z400_d63.6: Δk/k -15.604 %  pump ΔT +19.64 mK  far ΔT -30.01 mK  3.8 min
+2026-10-27 20:11:29 submit S2_disc_1_4_r10_z400_d64.6  (z_c 400.0, Cu 0.93)
+2026-10-27 20:15:16 done S2_disc_1_4_r10_z400_d64.6: Δk/k -15.737 %  pump ΔT +20.49 mK  far ΔT -30.59 mK  3.8 min
+2026-10-27 20:15:16 submit S2_disc_1_4_r30_z400_d69.0  (z_c 400.0, Cu 0.59)
+2026-10-27 20:17:39 done S2_disc_1_4_r40_z100_d30.0: Δk/k -0.876 %  pump ΔT +6.99 mK  far ΔT -0.73 mK  7.0 min
+2026-10-27 20:17:39 submit S2_disc_1_4_r40_z100_d31.0  (z_c 100.0, Cu 0.44)
+2026-10-27 20:19:26 done S2_disc_1_4_r30_z400_d69.0: Δk/k -6.043 %  pump ΔT +15.97 mK  far ΔT -2.98 mK  4.1 min
+2026-10-27 20:19:26 submit S2_disc_1_4_r30_z400_d76.0  (z_c 400.0, Cu 0.59)
+2026-10-27 20:24:03 done S2_disc_1_4_r30_z400_d76.0: Δk/k -6.013 %  pump ΔT +22.31 mK  far ΔT +4.89 mK  4.6 min
+2026-10-27 20:24:03 submit S2_disc_1_4_r30_z400_d73.7  (z_c 400.0, Cu 0.59)
+2026-10-27 20:24:27 done S2_disc_1_4_r40_z100_d31.0: Δk/k -0.967 %  pump ΔT +7.74 mK  far ΔT -0.81 mK  6.8 min
+2026-10-27 20:24:27 submit S2_disc_1_4_r40_z100_d42.8  (z_c 100.0, Cu 0.42)
+2026-10-27 20:28:42 done S2_disc_1_4_r30_z400_d73.7: Δk/k -6.052 %  pump ΔT +20.07 mK  far ΔT +3.32 mK  4.6 min
+2026-10-27 20:28:42 submit S2_disc_1_4_r30_z400_d74.7  (z_c 400.0, Cu 0.59)
+2026-10-27 20:29:49 done S2_disc_1_4_r40_z100_d42.8: Δk/k -2.580 %  pump ΔT +20.91 mK  far ΔT -2.37 mK  5.3 min
+2026-10-27 20:29:49 submit S2_disc_1_4_r40_z100_d41.8  (z_c 100.0, Cu 0.42)
+2026-10-27 20:33:25 done S2_disc_1_4_r30_z400_d74.7: Δk/k -6.051 %  pump ΔT +20.89 mK  far ΔT +3.81 mK  4.7 min
+2026-10-27 20:33:25 submit S2_disc_1_4_r40_z25_d40.2  (z_c 25.0, Cu 0.42)
+2026-10-27 20:35:02 done S2_disc_1_4_r40_z100_d41.8: Δk/k -2.389 %  pump ΔT +19.33 mK  far ΔT -2.18 mK  5.2 min
+2026-10-27 20:35:02 submit S2_disc_1_4_r10_z475_d74.8  (z_c 461.3, Cu 0.93)
+2026-10-27 20:37:32 done S2_disc_1_4_r40_z25_d40.2: Δk/k -0.296 %  pump ΔT +24.81 mK  far ΔT +1.10 mK  4.1 min
+2026-10-27 20:37:32 submit S2_disc_1_4_r40_z25_d57.3  (z_c 25.0, Cu 0.41)
+2026-10-27 20:38:31 done S2_disc_1_4_r10_z475_d74.8: Δk/k -3.371 %  pump ΔT +20.22 mK  far ΔT +4.95 mK  3.5 min
+2026-10-27 20:38:31 submit S2_disc_1_4_r10_z475_d73.2  (z_c 463.5, Cu 0.93)
+2026-10-27 20:40:48 done S2_disc_1_4_r40_z25_d57.3: Δk/k +0.327 %  pump ΔT +57.87 mK  far ΔT +4.28 mK  3.3 min
+2026-10-27 20:40:48 submit S2_disc_1_4_r40_z25_d79.3  (z_c 45.7, Cu 0.41)
+2026-10-27 20:42:04 done S2_disc_1_4_r10_z475_d73.2: Δk/k -3.077 %  pump ΔT +18.70 mK  far ΔT +4.94 mK  3.5 min
+2026-10-27 20:42:04 submit S2_disc_1_4_r10_z475_d73.8  (z_c 462.7, Cu 0.93)
+2026-10-27 20:44:53 done S2_disc_1_4_r40_z25_d79.3: Δk/k +0.935 %  pump ΔT +100.82 mK  far ΔT +18.42 mK  4.1 min
+2026-10-27 20:44:53 submit S2_disc_1_4_r40_z25_d78.2  (z_c 43.9, Cu 0.41)
+2026-10-27 20:45:44 done S2_disc_1_4_r10_z475_d73.8: Δk/k -3.258 %  pump ΔT +19.12 mK  far ΔT +4.75 mK  3.6 min
+2026-10-27 20:45:44 submit S2_disc_1_4_r30_z475_d74.8  (z_c 461.3, Cu 0.59)
+2026-10-27 20:48:53 done S2_disc_1_4_r40_z25_d78.2: Δk/k +0.974 %  pump ΔT +97.77 mK  far ΔT +17.17 mK  4.0 min
+2026-10-27 20:48:53 submit S2_disc_1_4_r40_z25_d76.3  (z_c 41.0, Cu 0.41)
+2026-10-27 20:49:25 done S2_disc_1_4_r30_z475_d74.8: Δk/k +1.175 %  pump ΔT +17.66 mK  far ΔT +15.79 mK  3.7 min
+2026-10-27 20:49:25 submit S2_disc_1_4_r30_z475_d79.7  (z_c 453.7, Cu 0.59)
+2026-10-27 20:52:46 done S2_disc_1_4_r40_z25_d76.3: Δk/k +1.127 %  pump ΔT +94.32 mK  far ΔT +15.86 mK  3.9 min
+2026-10-27 20:52:46 submit S2_disc_1_4_r40_z25_d66.8  (z_c 28.3, Cu 0.41)
+2026-10-27 20:53:13 done S2_disc_1_4_r30_z475_d79.7: Δk/k +0.792 %  pump ΔT +22.59 mK  far ΔT +19.23 mK  3.8 min
+2026-10-27 20:53:13 submit S2_disc_1_4_r30_z475_d77.3  (z_c 457.5, Cu 0.59)
+2026-10-27 20:56:15 done S2_disc_1_4_r40_z25_d66.8: Δk/k +1.355 %  pump ΔT +78.73 mK  far ΔT +9.71 mK  3.5 min
+2026-10-27 20:56:15 submit S2_disc_1_4_r40_z25_d62.0  (z_c 25.0, Cu 0.41)
+2026-10-27 20:57:01 done S2_disc_1_4_r30_z475_d77.3: Δk/k +0.999 %  pump ΔT +19.85 mK  far ΔT +17.25 mK  3.8 min
+2026-10-27 20:57:01 submit S2_disc_1_4_r30_z475_d78.3  (z_c 455.9, Cu 0.59)
+2026-10-27 20:59:41 done S2_disc_1_4_r40_z25_d62.0: Δk/k +0.977 %  pump ΔT +68.85 mK  far ΔT +6.73 mK  3.4 min
+2026-10-27 20:59:41 submit S2_disc_1_4_r40_z25_d59.6  (z_c 25.0, Cu 0.41)
+2026-10-27 21:00:56 done S2_disc_1_4_r30_z475_d78.3: Δk/k +0.912 %  pump ΔT +20.93 mK  far ΔT +17.97 mK  3.9 min
+2026-10-27 21:00:56 submit S2_disc_1_4_r40_z400_d73.7  (z_c 400.0, Cu 0.41)
+2026-10-27 21:03:04 done S2_disc_1_4_r40_z25_d59.6: Δk/k +0.620 %  pump ΔT +63.68 mK  far ΔT +5.45 mK  3.4 min
+2026-10-27 21:03:04 submit S2_disc_1_4_r40_z25_d60.8  (z_c 25.0, Cu 0.41)
+2026-10-27 21:06:25 done S2_disc_1_4_r40_z25_d60.8: Δk/k +0.808 %  pump ΔT +66.24 mK  far ΔT +6.18 mK  3.3 min
+2026-10-27 21:06:25 submit S2_disc_1_4_r40_z475_d77.6  (z_c 457.0, Cu 0.41)
+2026-10-27 21:07:02 done S2_disc_1_4_r40_z400_d73.7: Δk/k -3.476 %  pump ΔT +15.33 mK  far ΔT +6.27 mK  6.1 min
+2026-10-27 21:07:02 submit S2_disc_1_4_r40_z400_d80.0  (z_c 400.0, Cu 0.41)
+2026-10-27 21:11:25 done S2_disc_1_4_r40_z475_d77.6: Δk/k +1.031 %  pump ΔT +16.69 mK  far ΔT +16.60 mK  5.0 min
+2026-10-27 21:11:25 submit S2_disc_1_4_r40_z475_d80.0  (z_c 453.2, Cu 0.41)
+2026-10-27 21:13:14 done S2_disc_1_4_r40_z400_d80.0: Δk/k -3.437 %  pump ΔT +21.12 mK  far ΔT +11.12 mK  6.2 min
+2026-10-27 21:13:14 submit S2_disc_1_4_r40_z400_d79.0  (z_c 400.0, Cu 0.41)
+2026-10-27 21:16:35 done S2_disc_1_4_r40_z475_d80.0: Δk/k +0.888 %  pump ΔT +19.20 mK  far ΔT +18.77 mK  5.1 min
+2026-10-27 21:19:20 done S2_disc_1_4_r40_z400_d79.0: Δk/k -3.446 %  pump ΔT +20.00 mK  far ΔT +10.16 mK  6.1 min
+2026-10-27 21:19:20 stage 2 finished
