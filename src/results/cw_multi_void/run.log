@@ -1,0 +1,268 @@
+2026-10-28 10:05:54 start: 0 cached, 1 to run, thresholds {'k': 0.8947204546081511, 'p': 20.1}, workers 1
+2026-10-28 10:05:54 skip H_ring_N6 (r_off 20 링 6 개): void 1–2: 표면 간격 -5.00 < 2.5 µm; void 1–6: 표면 간격 -5.00 < 2.5 µm; void 2–3: 표면 간격 -5.00 < 2.5 µm; void 3–4: 표면 간격 -5.00 < 2.5 µm; void 4–5: 표면 간격 -5.00 < 2.5 µm; void 5–6: 표면 간격 -5.00 < 2.5 µm
+2026-10-28 10:05:54 submit H_pair_s30  (3-D, unknowns 242424, void_cells 8)
+2026-10-28 10:10:15 done H_pair_s30: Δk/k -0.709 %  pump ΔT +3.80 mK  far ΔT -1.67 mK  void run 4.3 min, total 4.3 min
+2026-10-28 10:10:15 finished --only H_pair_s30
+2026-10-28 10:12:49 start: 1 cached, 130 to run, thresholds {'k': 0.8947204546081511, 'p': 20.1}, workers 2
+2026-10-28 10:12:49 skip H_ring_N6 (r_off 20 링 6 개): void 1–2: 표면 간격 -5.00 < 2.5 µm; void 1–6: 표면 간격 -5.00 < 2.5 µm; void 2–3: 표면 간격 -5.00 < 2.5 µm; void 3–4: 표면 간격 -5.00 < 2.5 µm; void 4–5: 표면 간격 -5.00 < 2.5 µm; void 5–6: 표면 간격 -5.00 < 2.5 µm
+2026-10-28 10:12:49 submit S_d25.0_r0.0_z25.0  (2-D, unknowns 4602, void_cells 8)
+2026-10-28 10:12:49 submit S_d25.0_r0.0_z15.0  (2-D, unknowns 4602, void_cells 8)
+2026-10-28 10:12:51 done S_d25.0_r0.0_z25.0: Δk/k +0.049 %  pump ΔT +21.56 mK  far ΔT +0.49 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:51 submit S_d25.0_r0.0_z45.0  (2-D, unknowns 5369, void_cells 8)
+2026-10-28 10:12:51 done S_d25.0_r0.0_z15.0: Δk/k +0.156 %  pump ΔT +335.26 mK  far ΔT +0.52 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:51 submit S_d25.0_r0.0_z50.0  (2-D, unknowns 5546, void_cells 8)
+2026-10-28 10:12:52 done S_d25.0_r0.0_z45.0: Δk/k -0.075 %  pump ΔT +6.55 mK  far ΔT +0.40 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:52 submit S_d25.0_r0.0_z485.0  (2-D, unknowns 5546, void_cells 8)
+2026-10-28 10:12:52 done S_d25.0_r0.0_z50.0: Δk/k -0.107 %  pump ΔT +5.99 mK  far ΔT +0.36 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:52 submit S_d25.0_r0.0_z475.0  (2-D, unknowns 5723, void_cells 8)
+2026-10-28 10:12:52 done S_d25.0_r0.0_z485.0: Δk/k +0.146 %  pump ΔT +0.57 mK  far ΔT +0.52 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:52 submit S_d25.0_r0.0_z75.0  (2-D, unknowns 6077, void_cells 8)
+2026-10-28 10:12:52 done S_d25.0_r0.0_z475.0: Δk/k +0.044 %  pump ΔT +0.57 mK  far ΔT +0.49 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:52 submit S_d25.0_r0.0_z455.0  (2-D, unknowns 6136, void_cells 8)
+2026-10-28 10:12:53 done S_d25.0_r0.0_z75.0: Δk/k -0.241 %  pump ΔT +4.80 mK  far ΔT +0.19 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:53 submit S_d25.0_r0.0_z450.0  (2-D, unknowns 6313, void_cells 8)
+2026-10-28 10:12:53 done S_d25.0_r0.0_z455.0: Δk/k -0.076 %  pump ΔT +0.60 mK  far ΔT +0.39 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:53 submit S_d25.0_r0.0_z100.0  (2-D, unknowns 6549, void_cells 8)
+2026-10-28 10:12:54 done S_d25.0_r0.0_z450.0: Δk/k -0.108 %  pump ΔT +0.61 mK  far ΔT +0.36 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:54 submit S_d25.0_r0.0_z425.0  (2-D, unknowns 6667, void_cells 8)
+2026-10-28 10:12:54 done S_d25.0_r0.0_z100.0: Δk/k -0.315 %  pump ΔT +4.18 mK  far ΔT -0.31 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:54 submit S_d25.0_r0.0_z125.0  (2-D, unknowns 6844, void_cells 8)
+2026-10-28 10:12:54 done S_d25.0_r0.0_z425.0: Δk/k -0.242 %  pump ΔT +0.67 mK  far ΔT +0.19 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:54 submit S_d25.0_r0.0_z400.0  (2-D, unknowns 6962, void_cells 8)
+2026-10-28 10:12:55 done S_d25.0_r0.0_z125.0: Δk/k -0.341 %  pump ΔT +3.66 mK  far ΔT -0.44 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:55 submit S_d25.0_r0.0_z145.0  (2-D, unknowns 7021, void_cells 8)
+2026-10-28 10:12:55 done S_d25.0_r0.0_z400.0: Δk/k -0.315 %  pump ΔT +0.75 mK  far ΔT -0.31 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:55 submit S_d25.0_r0.0_z150.0  (2-D, unknowns 7080, void_cells 8)
+2026-10-28 10:12:56 done S_d25.0_r0.0_z145.0: Δk/k -0.344 %  pump ΔT +3.29 mK  far ΔT -0.53 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:56 submit S_d25.0_r0.0_z375.0  (2-D, unknowns 7139, void_cells 8)
+2026-10-28 10:12:56 done S_d25.0_r0.0_z150.0: Δk/k -0.343 %  pump ΔT +3.20 mK  far ΔT -0.55 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:56 submit S_d25.0_r0.0_z175.0  (2-D, unknowns 7198, void_cells 8)
+2026-10-28 10:12:56 done S_d25.0_r0.0_z375.0: Δk/k -0.341 %  pump ΔT +0.86 mK  far ΔT -0.44 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:56 submit S_d25.0_r0.0_z350.0  (2-D, unknowns 7198, void_cells 8)
+2026-10-28 10:12:57 done S_d25.0_r0.0_z175.0: Δk/k -0.333 %  pump ΔT +2.80 mK  far ΔT -0.63 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:57 submit S_d25.0_r0.0_z200.0  (2-D, unknowns 7257, void_cells 8)
+2026-10-28 10:12:57 done S_d25.0_r0.0_z350.0: Δk/k -0.343 %  pump ΔT +1.00 mK  far ΔT -0.55 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:57 submit S_d25.0_r0.0_z355.0  (2-D, unknowns 7257, void_cells 8)
+2026-10-28 10:12:58 done S_d25.0_r0.0_z200.0: Δk/k -0.322 %  pump ΔT +2.43 mK  far ΔT -0.69 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:58 submit S_d25.0_r0.0_z325.0  (2-D, unknowns 7316, void_cells 8)
+2026-10-28 10:12:58 done S_d25.0_r0.0_z355.0: Δk/k -0.343 %  pump ΔT +0.97 mK  far ΔT -0.53 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:58 submit S_d25.0_r0.0_z227.5  (2-D, unknowns 7316, void_cells 8)
+2026-10-28 10:12:59 done S_d25.0_r0.0_z325.0: Δk/k -0.333 %  pump ΔT +1.16 mK  far ΔT -0.63 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:59 submit S_d25.0_r0.0_z217.5  (2-D, unknowns 7316, void_cells 8)
+2026-10-28 10:12:59 done S_d25.0_r0.0_z227.5: Δk/k -0.313 %  pump ΔT +2.08 mK  far ΔT -0.72 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:12:59 submit S_d25.0_r0.0_z197.5  (2-D, unknowns 7316, void_cells 8)
+2026-10-28 10:13:00 done S_d25.0_r0.0_z217.5: Δk/k -0.316 %  pump ΔT +2.20 mK  far ΔT -0.71 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:00 submit S_d25.0_r0.0_z205.0  (2-D, unknowns 7316, void_cells 8)
+2026-10-28 10:13:00 done S_d25.0_r0.0_z197.5: Δk/k -0.323 %  pump ΔT +2.47 mK  far ΔT -0.68 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:00 submit S_d25.0_r0.0_z225.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:01 done S_d25.0_r0.0_z205.0: Δk/k -0.320 %  pump ΔT +2.37 mK  far ΔT -0.70 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:01 submit S_d25.0_r0.0_z300.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:01 done S_d25.0_r0.0_z225.0: Δk/k -0.314 %  pump ΔT +2.11 mK  far ΔT -0.72 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:01 submit S_d25.0_r0.0_z236.2  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:02 done S_d25.0_r0.0_z300.0: Δk/k -0.322 %  pump ΔT +1.35 mK  far ΔT -0.69 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:02 submit S_d25.0_r0.0_z263.8  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:02 done S_d25.0_r0.0_z236.2: Δk/k -0.312 %  pump ΔT +1.98 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:02 submit S_d25.0_r0.0_z235.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:03 done S_d25.0_r0.0_z263.8: Δk/k -0.312 %  pump ΔT +1.68 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:03 submit S_d25.0_r0.0_z265.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:03 done S_d25.0_r0.0_z235.0: Δk/k -0.312 %  pump ΔT +1.99 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:03 submit S_d25.0_r0.0_z232.5  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:04 done S_d25.0_r0.0_z265.0: Δk/k -0.312 %  pump ΔT +1.67 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:04 submit S_d25.0_r0.0_z267.5  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:04 done S_d25.0_r0.0_z232.5: Δk/k -0.313 %  pump ΔT +2.02 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:04 submit S_d25.0_r0.0_z302.5  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:05 done S_d25.0_r0.0_z267.5: Δk/k -0.313 %  pump ΔT +1.64 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:05 submit S_d25.0_r0.0_z220.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:05 done S_d25.0_r0.0_z302.5: Δk/k -0.323 %  pump ΔT +1.33 mK  far ΔT -0.68 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:05 submit S_d25.0_r0.0_z280.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:05 done S_d25.0_r0.0_z220.0: Δk/k -0.315 %  pump ΔT +2.17 mK  far ΔT -0.72 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:05 submit S_d25.0_r0.0_z295.0  (2-D, unknowns 7375, void_cells 8)
+2026-10-28 10:13:06 done S_d25.0_r0.0_z280.0: Δk/k -0.315 %  pump ΔT +1.52 mK  far ΔT -0.72 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:06 submit S_d25.0_r0.0_z250.0  (2-D, unknowns 7434, void_cells 8)
+2026-10-28 10:13:06 done S_d25.0_r0.0_z295.0: Δk/k -0.320 %  pump ΔT +1.39 mK  far ΔT -0.70 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:06 submit S_d25.0_r0.0_z275.0  (2-D, unknowns 7434, void_cells 8)
+2026-10-28 10:13:07 done S_d25.0_r0.0_z250.0: Δk/k -0.311 %  pump ΔT +1.82 mK  far ΔT -0.73 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:07 submit S_d25.0_r0.0_z272.5  (2-D, unknowns 7434, void_cells 8)
+2026-10-28 10:13:07 done S_d25.0_r0.0_z275.0: Δk/k -0.314 %  pump ΔT +1.57 mK  far ΔT -0.72 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:07 submit S_d25.0_r0.0_z282.5  (2-D, unknowns 7434, void_cells 8)
+2026-10-28 10:13:07 done S_d25.0_r0.0_z272.5: Δk/k -0.313 %  pump ΔT +1.60 mK  far ΔT -0.72 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:07 submit S_d28.0_r0.0_z200.5  (2-D, unknowns 7688, void_cells 8)
+2026-10-28 10:13:08 done S_d25.0_r0.0_z282.5: Δk/k -0.316 %  pump ΔT +1.50 mK  far ΔT -0.71 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:08 submit S_d28.0_r0.0_z233.5  (2-D, unknowns 7812, void_cells 8)
+2026-10-28 10:13:08 done S_d28.0_r0.0_z200.5: Δk/k -0.449 %  pump ΔT +3.40 mK  far ΔT -0.97 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:08 submit S_d28.0_r0.0_z266.5  (2-D, unknowns 7812, void_cells 8)
+2026-10-28 10:13:09 done S_d28.0_r0.0_z233.5: Δk/k -0.436 %  pump ΔT +2.81 mK  far ΔT -1.03 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:09 submit S_d28.0_r0.0_z299.5  (2-D, unknowns 7812, void_cells 8)
+2026-10-28 10:13:09 done S_d28.0_r0.0_z266.5: Δk/k -0.436 %  pump ΔT +2.31 mK  far ΔT -1.03 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:09 submit S_d44.5_r0.0_z250.0  (2-D, unknowns 8976, void_cells 8)
+2026-10-28 10:13:10 done S_d28.0_r0.0_z299.5: Δk/k -0.449 %  pump ΔT +1.89 mK  far ΔT -0.97 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:10 submit F_pump_stack  (2-D, unknowns 4897, void_cells 8)
+2026-10-28 10:13:10 done S_d44.5_r0.0_z250.0: Δk/k -1.745 %  pump ΔT +10.65 mK  far ΔT -4.61 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:10 submit F_far_stack  (2-D, unknowns 6136, void_cells 8)
+2026-10-28 10:13:11 done F_pump_stack: Δk/k +0.173 %  pump ΔT +340.46 mK  far ΔT +0.98 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:11 submit V_pair_g2.5  (2-D, unknowns 7906, void_cells 8)
+2026-10-28 10:13:11 done F_far_stack: Δk/k +0.163 %  pump ΔT +1.16 mK  far ΔT +0.97 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:11 submit V_pair_g5  (2-D, unknowns 7906, void_cells 8)
+2026-10-28 10:13:12 done V_pair_g2.5: Δk/k -0.512 %  pump ΔT +3.48 mK  far ΔT -1.27 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:12 submit V_pair_g10  (2-D, unknowns 8024, void_cells 8)
+2026-10-28 10:13:12 done V_pair_g5: Δk/k -0.534 %  pump ΔT +3.52 mK  far ΔT -1.31 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:12 submit V_pair_g20  (2-D, unknowns 8201, void_cells 8)
+2026-10-28 10:13:13 done V_pair_g10: Δk/k -0.566 %  pump ΔT +3.58 mK  far ΔT -1.37 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:13 submit V_stack_N3  (2-D, unknowns 8496, void_cells 8)
+2026-10-28 10:13:13 done V_pair_g20: Δk/k -0.599 %  pump ΔT +3.64 mK  far ΔT -1.41 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:13 submit V_pair_g40  (2-D, unknowns 8555, void_cells 8)
+2026-10-28 10:13:14 done V_stack_N3: Δk/k -0.753 %  pump ΔT +5.23 mK  far ΔT -1.87 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:14 submit V_pair_g80  (2-D, unknowns 8909, void_cells 8)
+2026-10-28 10:13:14 done V_pair_g40: Δk/k -0.621 %  pump ΔT +3.70 mK  far ΔT -1.42 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:14 submit E_single_d44.5  (2-D, unknowns 8976, void_cells 8)
+2026-10-28 10:13:15 done V_pair_g80: Δk/k -0.643 %  pump ΔT +3.79 mK  far ΔT -1.36 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:15 submit V_stack_N4  (2-D, unknowns 9027, void_cells 8)
+2026-10-28 10:13:16 done E_single_d44.5: Δk/k -1.745 %  pump ΔT +10.65 mK  far ΔT -4.61 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:16 submit E_stack4  (2-D, unknowns 9610, void_cells 8)
+2026-10-28 10:13:16 done V_stack_N4: Δk/k -0.974 %  pump ΔT +6.98 mK  far ΔT -2.40 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:16 submit V_stack_N6  (2-D, unknowns 9971, void_cells 8)
+2026-10-28 10:13:17 done E_stack4: Δk/k -1.361 %  pump ΔT +9.85 mK  far ΔT -3.40 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:17 submit V_stack_N8  (2-D, unknowns 10915, void_cells 8)
+2026-10-28 10:13:17 done V_stack_N6: Δk/k -1.430 %  pump ΔT +10.62 mK  far ΔT -3.37 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:18 submit S_d25.0_r15.0_z25.0  (3-D, unknowns 75036, void_cells 8)
+2026-10-28 10:13:18 done V_stack_N8: Δk/k -1.902 %  pump ΔT +14.53 mK  far ΔT -4.15 mK  void run 0.0 min, total 0.0 min
+2026-10-28 10:13:18 submit S_d25.0_r12.4_z84.3  (3-D, unknowns 90312, void_cells 8)
+2026-10-28 10:15:22 done S_d25.0_r12.4_z84.3: Δk/k -0.279 %  pump ΔT +4.53 mK  far ΔT -0.22 mK  void run 2.0 min, total 2.1 min
+2026-10-28 10:15:22 submit S_d25.0_r6.0_z125.2  (3-D, unknowns 90480, void_cells 8)
+2026-10-28 10:15:42 done S_d25.0_r15.0_z25.0: Δk/k +0.140 %  pump ΔT +11.82 mK  far ΔT +0.56 mK  void run 2.4 min, total 2.4 min
+2026-10-28 10:15:42 submit S_d25.0_r2.5_z235.0  (3-D, unknowns 93000, void_cells 8)
+2026-10-28 10:17:16 done S_d25.0_r6.0_z125.2: Δk/k -0.335 %  pump ΔT +3.60 mK  far ΔT -0.43 mK  void run 1.9 min, total 1.9 min
+2026-10-28 10:17:17 submit S_d25.0_r2.5_z265.0  (3-D, unknowns 93000, void_cells 8)
+2026-10-28 10:17:30 done S_d25.0_r2.5_z235.0: Δk/k -0.308 %  pump ΔT +1.97 mK  far ΔT -0.72 mK  void run 1.8 min, total 1.8 min
+2026-10-28 10:17:30 submit S_d25.0_r15.0_z475.0  (3-D, unknowns 93314, void_cells 8)
+2026-10-28 10:19:15 done S_d25.0_r2.5_z265.0: Δk/k -0.308 %  pump ΔT +1.65 mK  far ΔT -0.72 mK  void run 2.0 min, total 2.0 min
+2026-10-28 10:19:15 submit S_d25.0_r4.4_z359.3  (3-D, unknowns 93696, void_cells 8)
+2026-10-28 10:20:52 done S_d25.0_r15.0_z475.0: Δk/k +0.139 %  pump ΔT +0.56 mK  far ΔT +0.56 mK  void run 3.4 min, total 3.4 min
+2026-10-28 10:20:52 submit S_d25.0_r13.6_z432.5  (3-D, unknowns 94572, void_cells 8)
+2026-10-28 10:21:22 done S_d25.0_r4.4_z359.3: Δk/k -0.336 %  pump ΔT +0.92 mK  far ΔT -0.50 mK  void run 2.1 min, total 2.1 min
+2026-10-28 10:21:22 submit S_d25.0_r5.0_z235.0  (3-D, unknowns 96000, void_cells 8)
+2026-10-28 10:23:27 done S_d25.0_r5.0_z235.0: Δk/k -0.307 %  pump ΔT +1.95 mK  far ΔT -0.72 mK  void run 2.1 min, total 2.1 min
+2026-10-28 10:23:27 submit S_d25.0_r5.0_z265.0  (3-D, unknowns 96000, void_cells 8)
+2026-10-28 10:24:09 done S_d25.0_r13.6_z432.5: Δk/k -0.213 %  pump ΔT +0.63 mK  far ΔT +0.22 mK  void run 3.3 min, total 3.3 min
+2026-10-28 10:24:09 submit S_d25.0_r7.7_z199.7  (3-D, unknowns 97416, void_cells 8)
+2026-10-28 10:25:26 done S_d25.0_r5.0_z265.0: Δk/k -0.307 %  pump ΔT +1.64 mK  far ΔT -0.72 mK  void run 2.0 min, total 2.0 min
+2026-10-28 10:25:26 submit S_d25.0_r14.2_z429.5  (3-D, unknowns 98112, void_cells 8)
+2026-10-28 10:26:21 done S_d25.0_r7.7_z199.7: Δk/k -0.320 %  pump ΔT +2.41 mK  far ΔT -0.68 mK  void run 2.2 min, total 2.2 min
+2026-10-28 10:26:22 submit S_d25.0_r20.0_z25.0  (3-D, unknowns 98592, void_cells 8)
+2026-10-28 10:29:01 done S_d25.0_r14.2_z429.5: Δk/k -0.237 %  pump ΔT +0.64 mK  far ΔT +0.19 mK  void run 3.6 min, total 3.6 min
+2026-10-28 10:29:01 submit S_d25.0_r7.5_z235.0  (3-D, unknowns 99000, void_cells 8)
+2026-10-28 10:29:18 done S_d25.0_r20.0_z25.0: Δk/k +0.184 %  pump ΔT +8.90 mK  far ΔT +0.60 mK  void run 2.9 min, total 2.9 min
+2026-10-28 10:29:18 submit S_d25.0_r7.5_z265.0  (3-D, unknowns 99000, void_cells 8)
+2026-10-28 10:31:07 done S_d25.0_r7.5_z235.0: Δk/k -0.309 %  pump ΔT +1.97 mK  far ΔT -0.72 mK  void run 2.1 min, total 2.1 min
+2026-10-28 10:31:07 submit S_d28.0_r13.4_z429.5  (3-D, unknowns 100344, void_cells 8)
+2026-10-28 10:31:24 done S_d25.0_r7.5_z265.0: Δk/k -0.309 %  pump ΔT +1.65 mK  far ΔT -0.72 mK  void run 2.1 min, total 2.1 min
+2026-10-28 10:31:24 submit S_d25.0_r7.8_z282.9  (3-D, unknowns 101304, void_cells 8)
+2026-10-28 10:33:21 done S_d28.0_r13.4_z429.5: Δk/k -0.317 %  pump ΔT +0.92 mK  far ΔT +0.29 mK  void run 2.2 min, total 2.2 min
+2026-10-28 10:33:21 submit S_d25.0_r13.1_z131.4  (3-D, unknowns 102492, void_cells 8)
+2026-10-28 10:33:31 done S_d25.0_r7.8_z282.9: Δk/k -0.318 %  pump ΔT +1.49 mK  far ΔT -0.71 mK  void run 2.1 min, total 2.1 min
+2026-10-28 10:33:32 submit S_d25.0_r10.0_z235.0  (3-D, unknowns 103500, void_cells 8)
+2026-10-28 10:35:47 done S_d25.0_r10.0_z235.0: Δk/k -0.315 %  pump ΔT +1.98 mK  far ΔT -0.73 mK  void run 2.2 min, total 2.3 min
+2026-10-28 10:35:47 submit S_d25.0_r10.0_z265.0  (3-D, unknowns 103500, void_cells 8)
+2026-10-28 10:36:58 done S_d25.0_r13.1_z131.4: Δk/k -0.350 %  pump ΔT +3.56 mK  far ΔT -0.48 mK  void run 3.6 min, total 3.6 min
+2026-10-28 10:36:58 submit S_d25.0_r9.3_z231.4  (3-D, unknowns 103500, void_cells 8)
+2026-10-28 10:38:02 done S_d25.0_r10.0_z265.0: Δk/k -0.315 %  pump ΔT +1.66 mK  far ΔT -0.73 mK  void run 2.2 min, total 2.2 min
+2026-10-28 10:38:02 submit S_d25.0_r10.2_z241.6  (3-D, unknowns 103500, void_cells 8)
+2026-10-28 10:39:14 done S_d25.0_r9.3_z231.4: Δk/k -0.310 %  pump ΔT +1.99 mK  far ΔT -0.72 mK  void run 2.3 min, total 2.3 min
+2026-10-28 10:39:14 submit S_d25.0_r13.9_z154.6  (3-D, unknowns 103680, void_cells 8)
+2026-10-28 10:40:17 done S_d25.0_r10.2_z241.6: Δk/k -0.307 %  pump ΔT +1.88 mK  far ΔT -0.72 mK  void run 2.2 min, total 2.3 min
+2026-10-28 10:40:17 submit S_d25.0_r12.5_z235.0  (3-D, unknowns 106500, void_cells 8)
+2026-10-28 10:42:33 done S_d25.0_r12.5_z235.0: Δk/k -0.317 %  pump ΔT +1.99 mK  far ΔT -0.74 mK  void run 2.2 min, total 2.3 min
+2026-10-28 10:42:33 submit S_d25.0_r12.5_z265.0  (3-D, unknowns 106500, void_cells 8)
+2026-10-28 10:42:43 done S_d25.0_r13.9_z154.6: Δk/k -0.347 %  pump ΔT +3.11 mK  far ΔT -0.57 mK  void run 3.5 min, total 3.5 min
+2026-10-28 10:42:43 submit S_d25.0_r13.8_z328.5  (3-D, unknowns 107136, void_cells 8)
+2026-10-28 10:44:48 done S_d25.0_r12.5_z265.0: Δk/k -0.317 %  pump ΔT +1.67 mK  far ΔT -0.74 mK  void run 2.2 min, total 2.2 min
+2026-10-28 10:44:48 submit S_d25.0_r13.8_z250.0  (3-D, unknowns 108864, void_cells 8)
+2026-10-28 10:46:24 done S_d25.0_r13.8_z328.5: Δk/k -0.342 %  pump ΔT +1.13 mK  far ΔT -0.63 mK  void run 3.7 min, total 3.7 min
+2026-10-28 10:46:24 submit S_d28.0_r15.4_z381.1  (3-D, unknowns 110880, void_cells 8)
+2026-10-28 10:48:34 done S_d25.0_r13.8_z250.0: Δk/k -0.318 %  pump ΔT +1.82 mK  far ΔT -0.74 mK  void run 3.8 min, total 3.8 min
+2026-10-28 10:48:34 submit S_d25.0_r15.0_z250.0  (3-D, unknowns 121212, void_cells 8)
+2026-10-28 10:50:14 done S_d28.0_r15.4_z381.1: Δk/k -0.495 %  pump ΔT +1.17 mK  far ΔT -0.61 mK  void run 3.8 min, total 3.8 min
+2026-10-28 10:50:15 submit S_d25.0_r20.0_z475.0  (3-D, unknowns 122608, void_cells 8)
+2026-10-28 10:52:37 done S_d25.0_r15.0_z250.0: Δk/k -0.322 %  pump ΔT +1.82 mK  far ΔT -0.75 mK  void run 4.0 min, total 4.1 min
+2026-10-28 10:52:38 submit S_d28.0_r20.8_z61.0  (3-D, unknowns 123872, void_cells 8)
+2026-10-28 10:53:57 done S_d25.0_r20.0_z475.0: Δk/k +0.184 %  pump ΔT +0.57 mK  far ΔT +0.60 mK  void run 3.7 min, total 3.7 min
+2026-10-28 10:53:57 submit S_d25.0_r16.3_z381.1  (3-D, unknowns 126000, void_cells 8)
+2026-10-28 10:56:35 done S_d28.0_r20.8_z61.0: Δk/k -0.270 %  pump ΔT +7.57 mK  far ΔT +0.37 mK  void run 3.9 min, total 4.0 min
+2026-10-28 10:56:35 submit S_d25.0_r22.1_z61.0  (3-D, unknowns 128622, void_cells 8)
+2026-10-28 10:58:04 done S_d25.0_r16.3_z381.1: Δk/k -0.352 %  pump ΔT +0.83 mK  far ΔT -0.43 mK  void run 4.1 min, total 4.1 min
+2026-10-28 10:58:04 submit S_d25.0_r19.8_z86.8  (3-D, unknowns 133536, void_cells 8)
+2026-10-28 11:00:22 done S_d25.0_r22.1_z61.0: Δk/k -0.186 %  pump ΔT +5.33 mK  far ΔT +0.27 mK  void run 3.8 min, total 3.8 min
+2026-10-28 11:00:22 submit S_d25.0_r17.8_z162.2  (3-D, unknowns 139755, void_cells 8)
+2026-10-28 11:02:25 done S_d25.0_r19.8_z86.8: Δk/k -0.297 %  pump ΔT +4.52 mK  far ΔT -0.24 mK  void run 4.3 min, total 4.3 min
+2026-10-28 11:02:25 submit S_d25.0_r17.5_z250.0  (3-D, unknowns 145530, void_cells 8)
+2026-10-28 11:05:07 done S_d25.0_r17.8_z162.2: Δk/k -0.354 %  pump ΔT +3.05 mK  far ΔT -0.61 mK  void run 4.7 min, total 4.8 min
+2026-10-28 11:05:08 submit S_d25.0_r19.5_z406.7  (3-D, unknowns 149760, void_cells 8)
+2026-10-28 11:07:35 done S_d25.0_r17.5_z250.0: Δk/k -0.326 %  pump ΔT +1.84 mK  far ΔT -0.76 mK  void run 5.2 min, total 5.2 min
+2026-10-28 11:07:36 submit S_d25.0_r19.1_z313.0  (3-D, unknowns 156000, void_cells 8)
+2026-10-28 11:10:29 done S_d25.0_r19.5_z406.7: Δk/k -0.315 %  pump ΔT +0.72 mK  far ΔT -0.28 mK  void run 5.3 min, total 5.4 min
+2026-10-28 11:10:29 submit S_d25.0_r20.0_z250.0  (3-D, unknowns 159264, void_cells 8)
+2026-10-28 11:12:52 done S_d25.0_r19.1_z313.0: Δk/k -0.342 %  pump ΔT +1.26 mK  far ΔT -0.68 mK  void run 5.3 min, total 5.3 min
+2026-10-28 11:12:52 submit S_d28.0_r22.0_z250.0  (3-D, unknowns 159264, void_cells 8)
+2026-10-28 11:15:49 done S_d25.0_r20.0_z250.0: Δk/k -0.324 %  pump ΔT +1.83 mK  far ΔT -0.76 mK  void run 5.3 min, total 5.3 min
+2026-10-28 11:15:49 submit S_d28.0_r23.4_z254.7  (3-D, unknowns 162792, void_cells 8)
+2026-10-28 11:18:10 done S_d28.0_r22.0_z250.0: Δk/k -0.488 %  pump ΔT +2.69 mK  far ΔT -1.14 mK  void run 5.3 min, total 5.3 min
+2026-10-28 11:18:10 submit S_d25.0_r20.9_z223.1  (3-D, unknowns 165750, void_cells 8)
+2026-10-28 11:21:01 done S_d28.0_r23.4_z254.7: Δk/k -0.500 %  pump ΔT +2.63 mK  far ΔT -1.17 mK  void run 5.2 min, total 5.2 min
+2026-10-28 11:21:01 submit S_d25.0_r22.6_z181.9  (3-D, unknowns 168264, void_cells 8)
+2026-10-28 11:23:36 done S_d25.0_r20.9_z223.1: Δk/k -0.341 %  pump ΔT +2.20 mK  far ΔT -0.77 mK  void run 5.4 min, total 5.4 min
+2026-10-28 11:23:36 submit S_d25.0_r24.1_z254.4  (3-D, unknowns 175500, void_cells 8)
+2026-10-28 11:26:29 done S_d25.0_r22.6_z181.9: Δk/k -0.363 %  pump ΔT +2.80 mK  far ΔT -0.71 mK  void run 5.4 min, total 5.5 min
+2026-10-28 11:26:29 submit S_d25.0_r24.9_z254.7  (3-D, unknowns 178125, void_cells 8)
+2026-10-28 11:29:26 done S_d25.0_r24.1_z254.4: Δk/k -0.344 %  pump ΔT +1.83 mK  far ΔT -0.80 mK  void run 5.8 min, total 5.8 min
+2026-10-28 11:29:26 submit S_d25.0_r22.5_z250.0  (3-D, unknowns 179172, void_cells 8)
+2026-10-28 11:32:10 done S_d25.0_r24.9_z254.7: Δk/k -0.349 %  pump ΔT +1.83 mK  far ΔT -0.81 mK  void run 5.7 min, total 5.7 min
+2026-10-28 11:32:10 submit S_d25.0_r25.0_z250.0  (3-D, unknowns 181944, void_cells 8)
+2026-10-28 11:35:13 done S_d25.0_r22.5_z250.0: Δk/k -0.343 %  pump ΔT +1.89 mK  far ΔT -0.80 mK  void run 5.8 min, total 5.8 min
+2026-10-28 11:35:13 submit S_d25.0_r25.1_z303.3  (3-D, unknowns 182875, void_cells 8)
+2026-10-28 11:37:53 done S_d25.0_r25.0_z250.0: Δk/k -0.349 %  pump ΔT +1.89 mK  far ΔT -0.81 mK  void run 5.7 min, total 5.7 min
+2026-10-28 11:37:53 submit S_d25.0_r24.5_z177.3  (3-D, unknowns 183122, void_cells 8)
+2026-10-28 11:41:08 done S_d25.0_r25.1_z303.3: Δk/k -0.363 %  pump ΔT +1.36 mK  far ΔT -0.75 mK  void run 5.9 min, total 5.9 min
+2026-10-28 11:41:08 submit F_pump_pair_s30  (3-D, unknowns 150072, void_cells 8)
+2026-10-28 11:43:49 done S_d25.0_r24.5_z177.3: Δk/k -0.368 %  pump ΔT +2.87 mK  far ΔT -0.70 mK  void run 5.9 min, total 5.9 min
+2026-10-28 11:43:49 submit F_far_pair_s30  (3-D, unknowns 186628, void_cells 8)
+2026-10-28 11:44:17 done F_pump_pair_s30: Δk/k +0.249 %  pump ΔT +25.36 mK  far ΔT +1.08 mK  void run 3.1 min, total 3.2 min
+2026-10-28 11:44:17 submit D_x5  (3-D, unknowns 199392, void_cells 8)
+2026-10-28 11:46:47 done D_x5: Δk/k -0.537 %  pump ΔT +3.49 mK  far ΔT -1.31 mK  void run 2.5 min, total 2.5 min
+2026-10-28 11:46:47 submit D_x10  (3-D, unknowns 205824, void_cells 8)
+2026-10-28 11:47:46 done F_far_pair_s30: Δk/k +0.247 %  pump ΔT +1.13 mK  far ΔT +1.08 mK  void run 3.9 min, total 3.9 min
+2026-10-28 11:47:47 submit H_pair_s27.5  (3-D, unknowns 208656, void_cells 8)
+2026-10-28 11:49:20 done D_x10: Δk/k -0.554 %  pump ΔT +3.50 mK  far ΔT -1.34 mK  void run 2.5 min, total 2.6 min
+2026-10-28 11:49:20 submit D_x15  (3-D, unknowns 212256, void_cells 8)
+2026-10-28 11:52:13 done D_x15: Δk/k -0.579 %  pump ΔT +3.57 mK  far ΔT -1.39 mK  void run 2.9 min, total 2.9 min
+2026-10-28 11:52:13 submit D_x20  (3-D, unknowns 221904, void_cells 8)
+2026-10-28 11:52:42 done H_pair_s27.5: Δk/k -0.731 %  pump ΔT +3.87 mK  far ΔT -1.72 mK  void run 4.9 min, total 4.9 min
+2026-10-28 11:52:42 submit D_x25  (3-D, unknowns 228336, void_cells 8)
+2026-10-28 11:55:19 done D_x20: Δk/k -0.611 %  pump ΔT +3.63 mK  far ΔT -1.46 mK  void run 3.1 min, total 3.1 min
+2026-10-28 11:55:19 submit F_pump_pair_s40  (3-D, unknowns 234156, void_cells 8)
+2026-10-28 11:56:02 done D_x25: Δk/k -0.626 %  pump ΔT +3.68 mK  far ΔT -1.49 mK  void run 3.3 min, total 3.3 min
+2026-10-28 11:56:02 submit F_far_pair_s40  (3-D, unknowns 291194, void_cells 8)
+2026-10-28 11:59:56 done F_pump_pair_s40: Δk/k +0.363 %  pump ΔT +18.51 mK  far ΔT +1.18 mK  void run 4.6 min, total 4.6 min
+2026-10-28 11:59:57 submit H_pair_s35  (3-D, unknowns 310464, void_cells 8)
+2026-10-28 12:02:08 done F_far_pair_s40: Δk/k +0.363 %  pump ΔT +1.13 mK  far ΔT +1.18 mK  void run 6.1 min, total 6.1 min
+2026-10-28 12:02:08 submit H_ring_N3  (3-D, unknowns 358344, void_cells 8)
+2026-10-28 12:06:31 done H_pair_s35: Δk/k -0.689 %  pump ΔT +3.78 mK  far ΔT -1.64 mK  void run 6.6 min, total 6.6 min
+2026-10-28 12:06:32 submit H_ring_N4  (3-D, unknowns 358344, void_cells 8)
+2026-10-28 12:10:49 done H_ring_N3: Δk/k -1.125 %  pump ΔT +5.86 mK  far ΔT -2.70 mK  void run 8.7 min, total 8.7 min
+2026-10-28 12:10:49 submit E_ring4  (3-D, unknowns 358344, void_cells 8)
+2026-10-28 12:15:23 done H_ring_N4: Δk/k -1.766 %  pump ΔT +8.51 mK  far ΔT -4.28 mK  void run 8.8 min, total 8.9 min
+2026-10-28 12:15:23 submit E_random4_s1  (3-D, unknowns 376040, void_cells 8)
+2026-10-28 12:19:14 done E_ring4: Δk/k -2.805 %  pump ΔT +13.06 mK  far ΔT -7.07 mK  void run 8.4 min, total 8.4 min
+2026-10-28 12:19:15 submit H_pair_s40  (3-D, unknowns 378252, void_cells 8)
+2026-10-28 12:27:53 done E_random4_s1: Δk/k -1.524 %  pump ΔT +12.12 mK  far ΔT -2.04 mK  void run 12.5 min, total 12.5 min
+2026-10-28 12:27:53 submit R_N8_s3  (3-D, unknowns 384000, void_cells 8)
+2026-10-28 12:28:25 done H_pair_s40: Δk/k -0.683 %  pump ΔT +3.77 mK  far ΔT -1.62 mK  void run 9.2 min, total 9.2 min
+2026-10-28 12:28:26 submit H_pair_s45  (3-D, unknowns 418068, void_cells 8)
+2026-10-28 12:38:03 done H_pair_s45: Δk/k -0.715 %  pump ΔT +3.88 mK  far ΔT -1.70 mK  void run 9.6 min, total 9.6 min
+2026-10-28 12:38:04 submit R_N8_s1  (3-D, unknowns 433552, void_cells 8)
+2026-10-28 12:40:39 done R_N8_s3: Δk/k -2.249 %  pump ΔT +13.55 mK  far ΔT -3.73 mK  void run 12.7 min, total 12.8 min
+2026-10-28 12:40:39 submit H_pair_s50  (3-D, unknowns 459648, void_cells 8)
+2026-10-28 12:50:53 done H_pair_s50: Δk/k -0.723 %  pump ΔT +3.86 mK  far ΔT -1.71 mK  void run 10.2 min, total 10.2 min
+2026-10-28 12:50:53 submit R_N8_s2  (3-D, unknowns 629520, void_cells 8)
+2026-10-28 12:53:53 done R_N8_s1: Δk/k -2.431 %  pump ΔT +20.10 mK  far ΔT -4.07 mK  void run 15.8 min, total 15.8 min
+2026-10-28 13:09:39 done R_N8_s2: Δk/k -2.585 %  pump ΔT +20.68 mK  far ΔT -4.99 mK  void run 18.7 min, total 18.8 min
+2026-10-28 13:09:40 finished
