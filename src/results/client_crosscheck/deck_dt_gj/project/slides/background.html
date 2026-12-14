@@ -1,0 +1,27 @@
+<section id="background" data-transition="fade" style="background:#F7F8FA;color:#1A1F26;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:40px">
+<p style="font-size:24px;font-weight:500;color:#1F6FB2;letter-spacing:2px">배경과 목적</p>
+<h2 style="font-size:56px;font-weight:700;line-height:1.2">같은 조건을 두 시뮬레이터에 넣고, GJ 의 수치·판정·포화표를 DT 로 재현한다</h2>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:36px 40px;border:1px solid #DDE3EA;border-top:8px solid #D97A2B;border-radius:14px">
+<h3 style="font-size:34px;font-weight:700;color:#D97A2B">GJ</h3>
+<ul style="font-size:27px;line-height:1.55;color:#3A4654;padding:0 0 0 32px">
+<li>자료: 『TTR 측정구성 비교 — 쉬운 설명』 (2026-10-22, pptx 30장)</li>
+<li>네 가지 측정 구성에서 축 위 납작한 원판 void 의 검출 가능성 판단</li>
+<li>지표: ‘높이 비교’와 ‘모양 비교’, 판정선 2 % (부록 1 %)</li>
+<li>결론: CW 는 void 검출에 쓰지 말 것, 100 µs 펄스로 앞면 ③ + 뒷면 ③·④ 를 함께 재면 두께 전체에서 ⌀ 약 55 µm 이상 검출</li>
+</ul>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:36px 40px;border:1px solid #DDE3EA;border-top:8px solid #1F6FB2;border-radius:14px">
+<h3 style="font-size:34px;font-weight:700;color:#1F6FB2">DT</h3>
+<ul style="font-size:27px;line-height:1.55;color:#3A4654;padding:0 0 0 32px">
+<li>ns-TTR Simulator: 교차 검증용으로 따로 만든 2-D 축대칭 유한체적 코어 (CW 투과 모드 + 단일 펄스)</li>
+<li>A단계: GJ 수치표 12 항목 재현 (ms 영역)</li>
+<li>B단계: GJ 판정 기준으로 크기·깊이 검출 한계 지도 재현</li>
+<li>C단계: 2000 s 포화표 재현 (대류 경계 추가)</li>
+</ul>
+</div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6B7682">DT vs GJ 교차 비교 · 2026-11-02</p>
+<p style="position:absolute;right:128px;bottom:64px;font-size:24px;color:#6B7682">3</p>
+<aside>GJ 수치는 모두 덱에서 읽은 값이고, DT 수치는 우리 시뮬레이터의 값이다. GJ 덱에 없는 조건은 가정으로 채웠고, 확인할 항목은 마지막 슬라이드에 모았다.</aside>
+</section>

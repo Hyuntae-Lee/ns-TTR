@@ -1,0 +1,29 @@
+<section id="metrics" data-transition="fade" style="background:#EAEEF3;color:#1A1F26;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<p style="font-size:24px;font-weight:500;color:#1F6FB2;letter-spacing:2px">조건과 방법 · 판정 지표</p>
+<h2 style="font-size:56px;font-weight:700;line-height:1.2">GJ 의 두 지표를 DT 에서 같은 정의로 구현하고, 판정선 2 % 로 비교한다</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:32px 36px;border:1px solid #CBD3DC;border-radius:14px">
+<h3 style="font-size:32px;font-weight:700;color:#14213D">높이 비교</h3>
+<p style="font-size:26px;line-height:1.5;color:#3A4654">같은 시각에 void 곡선이 기준(void 없음)보다 몇 % 높은가: void/기준 − 1. 부호 유지, t ≥ 10 µs, 기준 신호가 창 안 최대의 1 % (또는 10 %) 이상인 구간.</p>
+<p style="font-size:24px;line-height:1.5;color:#6B7682">숫자가 크고 직관적이지만 비아마다 반사율·흡수율이 같아야 쓸 수 있다.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:32px 36px;border:1px solid #CBD3DC;border-radius:14px">
+<h3 style="font-size:32px;font-weight:700;color:#14213D">모양 비교 (GJ 기본 판정)</h3>
+<p style="font-size:26px;line-height:1.5;color:#3A4654">두 곡선의 높이를 맞춘 뒤 최대 차이, 기준 곡선 최대를 1 로 하는 단위. 펄스: 각 곡선의 최고점을 1 로. CW: 최고점이 없어 창 끝값(20 ms)을 1 로 맞춤.</p>
+<p style="font-size:24px;line-height:1.5;color:#6B7682">반사율이 달라도 쓸 수 있지만 차이 숫자가 작아진다.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#14213D;padding:32px 36px;border-radius:14px">
+<h3 style="font-size:32px;font-weight:700;color:#F7F8FA">DT–GJ 판정 규칙</h3>
+<ul style="font-size:26px;line-height:1.55;color:#DCE4EE;padding:0 0 0 30px">
+<li><b>일치</b>: 같은 부호, 2 배 이내</li>
+<li><b>차이 ×n</b>: 2 배 이상 또는 부호 다름</li>
+<li><b>≈ 0</b>: 둘 다 GJ 1 % 선 아래</li>
+<li>모양 비교는 크기만 비교</li>
+<li>GJ 가 시각을 적은 항목은 그 시각의 DT 값으로</li>
+</ul>
+</div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6B7682">DT vs GJ 교차 비교 · 2026-11-02</p>
+<p style="position:absolute;right:128px;bottom:64px;font-size:24px;color:#6B7682">6</p>
+<aside>CW 모양 비교의 기준점(포화값 또는 창 끝값)은 GJ 덱에 명시되지 않아 DT 가정이다. 이 가정이 ① 20 µm 의 2 % 판정을 가른다.</aside>
+</section>

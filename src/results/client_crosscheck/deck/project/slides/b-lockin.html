@@ -1,0 +1,18 @@
+<section id="b-lockin" data-transition="fade" style="background:#1F3A5F;color:#FBFBF8;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<p style="font-size:30px;font-weight:500;color:#E8A86B;letter-spacing:2px">핵심 질문 (계획서 §4)</p>
+<h2 style="font-size:64px;font-weight:700;line-height:1.15;width:1664px">비교 시뮬레이션이 다루지 않은 lock-in 위상 경로는 CW 의 검출 한계를 바꾸는가 — 그렇다</h2>
+<table style="font-size:27px;color:#FBFBF8">
+<tr style="background:#2C4C78"><th style="width:44%">CW 판정, 최소 검출 지름 [µm], 깊이 →</th><th style="width:8%">20</th><th style="width:8%">50</th><th style="width:8%">100</th><th style="width:8%">250</th><th style="width:8%">400</th><th style="width:8%">450</th><th style="width:8%">480</th></tr>
+<tr><td>비교 시뮬레이션 지표: ①+② 모양 2 % (비교 시뮬레이션 결론: CW 부적합)</td><td>50</td><td>없음</td><td>없음</td><td>없음</td><td>없음</td><td>없음</td><td>없음</td></tr>
+<tr style="background:#264469"><td>비교 시뮬레이션 지표: ①+② 높이 2 % (반사율 보정 필요)</td><td>20</td><td>44</td><td>52</td><td>46</td><td>53</td><td>없음</td><td>없음</td></tr>
+<tr><td><b>우리: 반대면 lock-in k_eff, |Δk/k| ≥ 3σ_k = 0.89 %</b></td><td><b>52</b></td><td><b>40</b></td><td><b>34</b></td><td><b>34</b></td><td><b>34</b></td><td><b>40</b></td><td><b>51</b></td></tr>
+<tr style="background:#264469"><td>우리: 반대면 lock-in 위상 변화 ≥ 3σ_φ = 1.5°</td><td>51</td><td>42</td><td>39</td><td>43</td><td>39</td><td>42</td><td>51</td></tr>
+<tr><td>참고: 비교 시뮬레이션 펄스 ③+④ 모양 2 % (양면)</td><td>32</td><td>55</td><td>55</td><td>53</td><td>55</td><td>55</td><td>32</td></tr>
+</table>
+<div style="display:flex;gap:32px">
+<div style="flex:1;background:#2C4C78;padding:30px 36px;border-radius:16px"><p style="font-size:27px;line-height:1.45;color:#E4ECF5">가운데 깊이 100–400 µm 에서 k_eff 는 34 µm — 비교 시뮬레이션 펄스 판정 53–55 µm 보다 작은 void 를 찾고, 깊이 대칭이라 한 면에서만 펌핑해도 두께 전체를 덮는다.</p></div>
+<div style="flex:1;background:#2C4C78;padding:30px 36px;border-radius:16px"><p style="font-size:27px;line-height:1.45;color:#E4ECF5">면 근처 20/480 µm 에서는 열용량 결손(+)과 직렬 저항(−)이 상쇄되어 51–52 µm — 거기는 비교 시뮬레이션 양면 펄스(32 µm)가 낫다. 전제는 σ_φ = 0.5° (가정); 잡음 2배면 한계 ×1.26.</p></div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#7F9BBE">10 / 12 · 50 Hz–2 kHz 9점, 유리 껍질 TLM 역산, σ_k 몬테카를로 400회</p>
+<aside>이 장이 B단계의 답입니다. CW 는 비교 시뮬레이션 지표로는 못 쓰지만 lock-in 위상으로 k_eff 를 역산하면 가운데 깊이에서 펄스보다 작은 void 를 찾습니다. 면 근처는 펄스가 낫습니다. 둘을 합치면 전체 두께에서 34–40 µm 수준입니다.</aside>
+</section>

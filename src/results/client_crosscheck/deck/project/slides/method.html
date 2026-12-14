@@ -1,0 +1,28 @@
+<section id="method" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">방법: 같은 코어에 펄스 빌더와 비교 시뮬레이션 지표를 추가</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:36px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#1F3A5F">시뮬레이터</h3>
+<ul style="font-size:27px;line-height:1.45;color:#3F4B5C">
+<li>2-D 축대칭 유한체적, Crank–Nicolson + Rannacher 감쇠</li>
+<li>CW 투과 기하 (펌프 z = 0, 양면 프로브)에 100 µs 사각 펄스 빌더 추가 — 솔버 변경 없음</li>
+<li>격자 Δz 2.5 µm, 펄스 중 Δt 27 ns 일정, 이후 5 %/스텝 성장</li>
+<li>CW 1만 셀 / 219 스텝 (1 s), 펄스 1.7만 셀 / 3930 스텝 (25 s)</li>
+</ul>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:36px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#1F3A5F">비교 시뮬레이션 지표의 구현</h3>
+<ul style="font-size:27px;line-height:1.45;color:#3F4B5C">
+<li>높이 비교: void/기준 − 1, t ≥ 10 µs, 기준 신호 ≥ 창 최대의 1 % (또는 10 %) 구간의 최대</li>
+<li>모양 비교: 펄스는 최고점 1 정규화, CW 는 창 끝값(포화값) 기준으로 높이를 맞춘 뒤 최대 차이</li>
+<li>판정: 같은 부호·2배 이내 = 일치, 2배 이상 = 차이, 둘 다 1 % 아래 = ≈ 0</li>
+</ul>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;background:#EEF3F9;padding:32px 36px;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#1F3A5F">검증 (tests/test_cw.py, 새 테스트 5개 포함 전체 78개 통과)</h3>
+<p style="font-size:27px;line-height:1.45;color:#3F4B5C">단열 구리 막대의 펄스 반대면 응답 = Carslaw–Jaeger 슬랩 해(스텝 두 개의 차)와 RMS &lt; 2 %, 에너지 보존 &lt; 1e-6, 펌프면 최고점 = 펄스 끝, 반상승 0.30–0.42 ms (Parker). 대류 경계는 1-D 정상상태 해로 2 % 안에서 확인, 기본 off 에서 참조 곡선 6개 비트 동일.</p>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">5 / 12 · 코드: ttr_sim/transmission.py, analysis.py, solver.py (대류 옵션)</p>
+<aside>핵심은 두 가지입니다. 펄스 모드는 기존 코어로 그대로 돌아가고, 비교 시뮬레이션의 두 지표를 순수 함수로 구현해 비교 시뮬레이션 정의의 애매한 부분(CW 모양 비교, 시간창)은 가정으로 명시했습니다.</aside>
+</section>

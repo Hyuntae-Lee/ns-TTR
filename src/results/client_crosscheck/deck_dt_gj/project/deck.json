@@ -1,0 +1,20 @@
+{
+  "v": 4,
+  "createdOnFiles": {"v": 1, "at": "2026-11-02T04:30:00Z"},
+  "lists": "css",
+  "title": "TTR Void 검출 시뮬레이션 교차 비교 (DT vs GJ)",
+  "cover": "cover",
+  "order": ["cover", "summary", "background", "configs", "conditions", "metrics", "method", "a-cw", "a-pulse", "a-scatter", "curve-1", "curve-2", "curve-3", "curve-4", "a-findings", "sensitivity", "b-map", "b-table", "b-findings", "c-sat", "c-table", "conclusion", "open-items"],
+  "sections": {
+    "s1": {"description": "교차 비교의 요약과 배경", "start": "cover"},
+    "s2": {"description": "비교 조건, 판정 지표, DT 시뮬레이터", "start": "configs"},
+    "s3": {"description": "A단계: 네 구성 12 항목의 ms 영역 비교", "start": "a-cw"},
+    "s4": {"description": "B단계: 크기·깊이 검출 한계 지도", "start": "b-map"},
+    "s5": {"description": "C단계: 2000 s 포화", "start": "c-sat"},
+    "s6": {"description": "결론과 GJ 측에 확인할 것", "start": "conclusion"}
+  },
+  "faces": {
+    "noto-sans-kr": {"family": "Noto Sans KR", "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"}
+  },
+  "designSystems": []
+}

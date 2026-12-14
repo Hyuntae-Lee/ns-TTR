@@ -1,0 +1,17 @@
+<section id="conditions" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">조건과 가정: 덱에 없는 것은 가정으로 채웠다</h2>
+<table style="font-size:26px;color:#1A2433">
+<tr style="background:#E6ECF4"><th style="width:14%">항목</th><th style="width:34%">비교 시뮬레이션 (덱 28–29장)</th><th style="width:34%">이 검증</th><th style="width:18%">가정의 영향</th></tr>
+<tr><td>비아</td><td>⌀80 × 500 µm, k_Cu 400 W/mK</td><td>같음 (ρ 8960, c_p 385)</td><td>–</td></tr>
+<tr style="background:#F3F5F8"><td>유리</td><td>k 1.1 W/mK, ρ·c 미기재</td><td>k 1.1, 소다라임 ρ 2500 / c_p 840 (가정)</td><td>ms 영역 &lt; 2 %</td></tr>
+<tr><td>펌프</td><td>반경 5 µm, 흡수 10 mW / 0.1 W × 100 µs</td><td>가우시안 1/e² 5 µm (가정), 반사율 0, 흡수값 입력</td><td>플랫과 &lt; 2 %</td></tr>
+<tr style="background:#F3F5F8"><td>프로브</td><td>반경 4 µm</td><td>1/e² 4 µm, 양면</td><td>–</td></tr>
+<tr><td>void</td><td>납작한 원판, 두께 10 µm, 깊이 미정의</td><td>상자 단면 원기둥, 깊이 = 중심 (가정), k 0.026</td><td>타원 단면: −20–25 %</td></tr>
+<tr style="background:#F3F5F8"><td>경계 (ms)</td><td>10 × 10 cm 판, 공기 중 h 6–24</td><td>양면 단열 + 외곽 단열 껍질 (자동 반경)</td><td>20 ms 안에서는 같음</td></tr>
+<tr><td>경계 (2000 s)</td><td>양면·가장자리 h 12, 판 50 mm</td><td>같음 (대류 옵션 추가, C단계)</td><td>–</td></tr>
+<tr style="background:#F3F5F8"><td>판정</td><td>높이·모양 비교, 2 % (1 %)</td><td>같은 정의로 구현 + 우리 기준 (lock-in, k_eff, ΔT)</td><td>모양 정의 확인 필요</td></tr>
+</table>
+<p style="font-size:28px;line-height:1.4;color:#3F4B5C;width:1664px">기준(void 없는 via)은 케이스마다 같은 격자로 다시 계산한다. 다른 격자의 기준은 t = 0 부터 이산화 오프셋을 가져 작은 void 신호를 덮는다.</p>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">4 / 12 · 확인 요청 항목은 마지막 장</p>
+<aside>가정은 네 개입니다. 유리 ρc, 펌프 프로파일, void 깊이 정의, void 형상. 앞의 둘은 결과에 거의 영향이 없고, 뒤의 둘은 20 % 수준으로 영향이 있어 비교 시뮬레이션 확인이 필요합니다.</aside>
+</section>

@@ -1,0 +1,24 @@
+<section id="c-saturation" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:28px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">C단계: 2000 s 포화표도 재현된다 (대류 경계 옵션 추가)</h2>
+<div style="display:flex;gap:32px;align-items:start">
+<img src="/_blob/27dd780644eec69806e41bbd0bcd18f0" alt="CW 10 mW, 유리판 50 mm 공기 중: 양면 상승과 포화 진행, 비교 시뮬레이션 표의 점" style="width:960px;height:340px;object-fit:contain;background:#FFFFFF;border:1px solid #D9DFE8;border-radius:12px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFFFF;padding:28px 32px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:30px;font-weight:700;color:#1F3A5F">솔버 확장 (기본 off)</h3>
+<ul style="font-size:25px;line-height:1.45;color:#3F4B5C">
+<li>면 z = 0, z = L 과 가장자리 r = 50 mm 에 대류 h (주변 고정)</li>
+<li>컨덕턴스 벡터로 구현, 방출열 E_out 집계</li>
+<li>참조 곡선 6개 비트 동일, pytest 78개 통과</li>
+<li>456 스텝 / 8.7천 셀, 런당 2 s; Δt 성장 1.1 로도 끝값 동일</li>
+</ul>
+</div>
+</div>
+<table style="font-size:26px;color:#1A2433">
+<tr style="background:#E6ECF4"><th style="width:28%">펌프면, 10 mW 흡수</th><th style="width:12%">ΔT 1 s [K]</th><th style="width:12%">ΔT 2000 s [K]</th><th style="width:12%">1 s / 끝</th><th style="width:12%">90 % [s]</th><th style="width:12%">99 % [s]</th><th style="width:12%">반대면 끝 [K]</th></tr>
+<tr><td>비교 시뮬레이션, h 12 (덱 24·26장)</td><td>11.9</td><td>16.3</td><td>0.73</td><td>8</td><td>52</td><td>–</td></tr>
+<tr style="background:#F3F5F8"><td><b>우리, h 12</b></td><td><b>11.7</b></td><td><b>16.4</b></td><td><b>0.71</b></td><td><b>9.8</b></td><td><b>62</b></td><td><b>13.8</b></td></tr>
+<tr><td>우리, h 6 / 24</td><td>11.7 / 11.7</td><td>17.4 / 15.4</td><td>0.67 / 0.76</td><td>18 / 5.4</td><td>121 / 32</td><td>14.8 / 12.8</td></tr>
+</table>
+<p style="font-size:26px;line-height:1.4;color:#3F4B5C;width:1664px">포화 뒤 void 효과도 같은 경향: ① 20 µm +14.3 % (0.06 ms) → 2000 s +1.7 % (비교 시뮬레이션 +11 → +1.3), ② 250 µm −1.8 % → −0.25 % (비교 시뮬레이션 −4.5 → −0.18). 1.3배 차이가 포화 뒤에도 남으므로 원인은 경계가 아니라 void 모델 쪽 — A단계 추정과 일관.</p>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">11 / 12 · 2000 s 동안 흡수 20 J 의 97.8 % 가 대류로 방출</p>
+<aside>포화 온도 16 K 의 대부분은 비아 주변의 확산 저항이고 판 전체의 대류 저항은 작아서, h 를 2배로 바꿔도 끝값은 1 K 만 변합니다. 90/99 % 시각이 20 % 늦은 것은 유리 ρc 가정의 영향 범위입니다.</aside>
+</section>

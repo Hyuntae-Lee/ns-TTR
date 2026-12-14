@@ -1,0 +1,20 @@
+﻿criterion,label,z20,z50,z100,z250,z400,z450,z480
+pulse_shape2,③+④ 모양 비교 ≥ 2 % (비교 시뮬레이션 기본),26.4,50.4,50.1,48.5,50.1,56.6,none
+pulse_shape1,③+④ 모양 비교 ≥ 1 %,18.5,38.8,40.3,38.9,40.3,47.0,59.9
+pulse_height2,③+④ 높이 비교 ≥ 2 % (기준 ≥ 10 %),12.6,25.1,30.5,29.8,30.5,33.8,38.2
+pulse_shape2_mirror,"③+④ 모양 ≥ 2 %, 양면에서 펌핑 (z ↔ L−z 최소)",26.4,50.4,50.1,48.5,50.1,50.4,26.4
+pulse_shape1_mirror,"③+④ 모양 ≥ 1 %, 양면에서 펌핑",18.5,38.8,40.3,38.9,40.3,38.8,18.5
+pulse_height2_mirror,"③+④ 높이 ≥ 2 %, 양면에서 펌핑",12.6,25.1,30.5,29.8,30.5,25.1,12.6
+cw_shape2,①+② 모양 비교 ≥ 2 %,49.5,none,none,none,none,none,none
+cw_height2,①+② 높이 비교 ≥ 2 % (기준 ≥ 10 %),20.0,43.6,51.6,45.5,53.2,none,none
+cw_keff,"CW k_eff |Δk/k| ≥ 3σ_k (우리, 반대면 lock-in)",51.5,39.6,34.2,34.5,34.2,39.6,51.4
+cw_phase_far,CW 반대면 lock-in |Δφ| ≥ 3σ_φ = 1.5° (우리),51.2,42.0,39.1,42.8,39.1,42.0,51.1
+cw_phase_pump,CW 펌프면 lock-in |Δφ| ≥ 1.5° (우리),50.9,59.0,none,none,none,none,none
+cw_dT_far,"CW 반대면 |ΔT| ≥ 3σ_T = 20 mK (우리, 1회)",none,none,none,54.3,none,none,none
+cw_dT_pump,"CW 펌프면 |ΔT| ≥ 20 mK (우리, 1회)",15.2,30.7,35.0,48.5,none,none,none
+pulse_dT_far,"펄스 반대면 |ΔT| ≥ 20 mK (우리, 1회)",none,none,57.9,53.2,57.9,none,none
+pulse_dT_pump,"펄스 펌프면 |ΔT| ≥ 20 mK (우리, 1회)",10.0,13.5,20.9,47.3,none,none,none
+client_shape2,비교 시뮬레이션,32,55,55,53,55,55,32
+client_shape1,비교 시뮬레이션,23,43,44,43,44,43,23
+client_height2,비교 시뮬레이션,15,29,33,32,33,29,15
+client_height1,비교 시뮬레이션,11,22,26,25,26,22,11

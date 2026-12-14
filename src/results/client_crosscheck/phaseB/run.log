@@ -1,0 +1,344 @@
+16:45:31 reference via: k_eff 402.45, σ_k 0.297 %, R_out 449 µm, cells 10686
+16:45:32 [1/84] cw_d10_z20: 1 s | shape pump +0.09 far +0.00 % | height10 pump +0.5 far +0.0 % | dT pump 8.2 far 0.1 mK dk +0.00 % dφ_far -0.01° dφ_pump +0.07°
+16:45:33 [2/84] cw_d20_z20: 1 s | shape pump +0.40 far +0.01 % | height10 pump +2.0 far +0.1 % | dT pump 36.5 far 0.4 mK dk -0.05 % dφ_far -0.12° dφ_pump +0.29°
+16:45:35 [3/84] cw_d30_z20: 1 s | shape pump +0.86 far +0.02 % | height10 pump +4.3 far +0.1 % | dT pump 79.9 far 0.8 mK dk -0.18 % dφ_far -0.36° dφ_pump +0.61°
+16:45:36 [4/84] cw_d40_z20: 2 s | shape pump +1.40 far +0.04 % | height10 pump +7.0 far +0.2 % | dT pump 133.1 far 1.2 mK dk -0.41 % dφ_far -0.76° dφ_pump +1.00°
+16:45:39 [5/84] cw_d50_z20: 2 s | shape pump +2.03 far +0.05 % | height10 pump +10.1 far +0.2 % | dT pump 198.0 far 1.6 mK dk -0.80 % dφ_far -1.39° dφ_pump +1.45°
+16:45:41 [6/84] cw_d60_z20: 2 s | shape pump +2.87 far +0.06 % | height10 pump +14.3 far +0.2 % | dT pump 288.1 far 1.7 mK dk -1.55 % dφ_far -2.50° dφ_pump +2.03°
+16:45:42 [7/84] cw_d10_z50: 2 s | shape pump +0.01 far +0.00 % | height10 pump +0.1 far +0.0 % | dT pump 1.4 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.02°
+16:45:43 [8/84] cw_d20_z50: 1 s | shape pump +0.07 far +0.01 % | height10 pump +0.3 far +0.0 % | dT pump 7.0 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.08°
+16:45:45 [9/84] cw_d30_z50: 2 s | shape pump +0.17 far +0.01 % | height10 pump +0.8 far +0.0 % | dT pump 18.9 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.20°
+16:45:47 [10/84] cw_d40_z50: 2 s | shape pump +0.36 far -0.02 % | height10 pump +1.6 far -0.1 % | dT pump 39.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.44°
+16:45:49 [11/84] cw_d50_z50: 2 s | shape pump +0.66 far -0.05 % | height10 pump +2.9 far -0.5 % | dT pump 74.9 far 3.3 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.84°
+16:45:51 [12/84] cw_d60_z50: 2 s | shape pump +1.18 far -0.12 % | height10 pump +5.3 far -1.3 % | dT pump 137.0 far 7.9 mK dk -3.85 % dφ_far -5.07° dφ_pump -1.59°
+16:45:52 [13/84] cw_d10_z100: 1 s | shape pump +0.01 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 1.0 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.01°
+16:45:54 [14/84] cw_d20_z100: 1 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.1 % | dT pump 4.9 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.07°
+16:45:55 [15/84] cw_d30_z100: 1 s | shape pump +0.11 far -0.02 % | height10 pump +0.4 far -0.3 % | dT pump 13.4 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.18°
+16:45:57 [16/84] cw_d40_z100: 2 s | shape pump +0.22 far -0.06 % | height10 pump +0.9 far -0.7 % | dT pump 28.6 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.37°
+16:45:59 [17/84] cw_d50_z100: 2 s | shape pump +0.42 far -0.14 % | height10 pump +1.8 far -1.5 % | dT pump 54.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.70°
+16:46:02 [18/84] cw_d60_z100: 2 s | shape pump +0.75 far -0.30 % | height10 pump +3.3 far -3.3 % | dT pump 101.1 far 17.4 mK dk -5.36 % dφ_far -6.00° dφ_pump -1.28°
+16:46:03 [19/84] cw_d10_z250: 2 s | shape pump +0.00 far -0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.4 far 0.1 mK dk -0.03 % dφ_far -0.02° dφ_pump -0.01°
+16:46:05 [20/84] cw_d20_z250: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.1 far -0.2 % | dT pump 2.1 far 0.9 mK dk -0.19 % dφ_far -0.16° dφ_pump -0.03°
+16:46:08 [21/84] cw_d30_z250: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.2 far -0.6 % | dT pump 5.7 far 3.0 mK dk -0.60 % dφ_far -0.51° dφ_pump -0.07°
+16:46:10 [22/84] cw_d40_z250: 3 s | shape pump +0.07 far -0.12 % | height10 pump +0.3 far -1.3 % | dT pump 11.8 far 7.1 mK dk -1.38 % dφ_far -1.21° dφ_pump -0.15°
+16:46:13 [23/84] cw_d50_z250: 3 s | shape pump +0.13 far -0.25 % | height10 pump +0.6 far -2.7 % | dT pump 21.9 far 14.7 mK dk -2.75 % dφ_far -2.44° dφ_pump -0.28°
+16:46:16 [24/84] cw_d60_z250: 3 s | shape pump +0.22 far -0.51 % | height10 pump +1.1 far -5.4 % | dT pump 39.6 far 29.4 mK dk -5.14 % dφ_far -4.61° dφ_pump -0.52°
+16:46:18 [25/84] cw_d10_z400: 2 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.2 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.00°
+16:46:19 [26/84] cw_d20_z400: 1 s | shape pump +0.01 far -0.01 % | height10 pump +0.0 far -0.1 % | dT pump 0.8 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.01°
+16:46:21 [27/84] cw_d30_z400: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.0 far -0.3 % | dT pump 2.0 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.02°
+16:46:23 [28/84] cw_d40_z400: 2 s | shape pump +0.02 far -0.06 % | height10 pump +0.1 far -0.7 % | dT pump 3.8 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.05°
+16:46:27 [29/84] cw_d50_z400: 3 s | shape pump +0.04 far -0.14 % | height10 pump +0.2 far -1.5 % | dT pump 6.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.08°
+16:46:31 [30/84] cw_d60_z400: 4 s | shape pump +0.06 far -0.30 % | height10 pump +0.3 far -3.3 % | dT pump 10.6 far 17.4 mK dk -5.35 % dφ_far -6.00° dφ_pump -0.13°
+16:46:33 [31/84] cw_d10_z450: 3 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.00°
+16:46:35 [32/84] cw_d20_z450: 2 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 0.7 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.01°
+16:46:37 [33/84] cw_d30_z450: 2 s | shape pump +0.01 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 1.5 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.02°
+16:46:39 [34/84] cw_d40_z450: 2 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 2.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.03°
+16:46:41 [35/84] cw_d50_z450: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.1 far -0.5 % | dT pump 4.5 far 3.4 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.05°
+16:46:44 [36/84] cw_d60_z450: 3 s | shape pump +0.04 far -0.12 % | height10 pump +0.2 far -1.3 % | dT pump 6.7 far 7.9 mK dk -3.86 % dφ_far -5.07° dφ_pump -0.08°
+16:46:46 [37/84] cw_d10_z480: 1 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.00 % dφ_far -0.02° dφ_pump -0.00°
+16:46:47 [38/84] cw_d20_z480: 1 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.1 % | dT pump 0.6 far 0.4 mK dk -0.05 % dφ_far -0.13° dφ_pump -0.01°
+16:46:48 [39/84] cw_d30_z480: 1 s | shape pump +0.01 far +0.02 % | height10 pump +0.0 far +0.1 % | dT pump 1.4 far 0.8 mK dk -0.19 % dφ_far -0.37° dφ_pump -0.02°
+16:46:50 [40/84] cw_d40_z480: 1 s | shape pump +0.02 far +0.04 % | height10 pump +0.1 far +0.2 % | dT pump 2.5 far 1.2 mK dk -0.42 % dφ_far -0.77° dφ_pump -0.03°
+16:46:52 [41/84] cw_d50_z480: 2 s | shape pump +0.03 far +0.05 % | height10 pump +0.1 far +0.2 % | dT pump 3.9 far 1.6 mK dk -0.81 % dφ_far -1.40° dφ_pump -0.05°
+16:46:54 [42/84] cw_d60_z480: 3 s | shape pump +0.04 far +0.06 % | height10 pump +0.1 far +0.2 % | dT pump 5.7 far 1.7 mK dk -1.55 % dφ_far -2.51° dφ_pump -0.07°
+16:47:08 [43/84] pulse_d10_z20: 14 s | shape pump +0.26 far +0.01 % | height10 pump +1.2 far +0.0 % | dT pump 80.1 far 0.1 mK
+16:47:21 [44/84] pulse_d20_z20: 13 s | shape pump +1.18 far -0.04 % | height10 pump +5.6 far -0.3 % | dT pump 354.1 far 0.4 mK
+16:47:37 [45/84] pulse_d30_z20: 16 s | shape pump +2.55 far -0.14 % | height10 pump +12.5 far -1.0 % | dT pump 769.3 far 0.9 mK
+16:47:55 [46/84] pulse_d40_z20: 17 s | shape pump +4.16 far -0.29 % | height10 pump +21.3 far -2.2 % | dT pump 1271.2 far 1.4 mK
+16:48:11 [47/84] pulse_d50_z20: 16 s | shape pump +6.01 far -0.54 % | height10 pump +32.3 far -4.0 % | dT pump 1870.8 far 2.3 mK
+16:48:30 [48/84] pulse_d60_z20: 19 s | shape pump +8.39 far -1.00 % | height10 pump +47.8 far -7.2 % | dT pump 2684.4 far 4.5 mK
+16:48:43 [49/84] pulse_d10_z50: 13 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.0 % | dT pump 10.1 far 0.1 mK
+16:49:00 [50/84] pulse_d20_z50: 17 s | shape pump +0.20 far -0.06 % | height10 pump +1.2 far -0.4 % | dT pump 49.5 far 0.3 mK
+16:49:17 [51/84] pulse_d30_z50: 17 s | shape pump +0.52 far -0.23 % | height10 pump +3.1 far -1.4 % | dT pump 130.9 far 1.0 mK
+16:49:34 [52/84] pulse_d40_z50: 17 s | shape pump +1.08 far -0.57 % | height10 pump +6.5 far -3.4 % | dT pump 270.2 far 2.7 mK
+16:49:56 [53/84] pulse_d50_z50: 21 s | shape pump +1.96 far -1.23 % | height10 pump +12.0 far -6.9 % | dT pump 494.1 far 6.1 mK
+16:50:22 [54/84] pulse_d60_z50: 26 s | shape pump +3.39 far -2.51 % | height10 pump +21.5 far -13.2 % | dT pump 865.0 far 12.9 mK
+16:50:36 [55/84] pulse_d10_z100: 14 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 3.7 far 0.1 mK
+16:50:51 [56/84] pulse_d20_z100: 15 s | shape pump +0.08 far -0.13 % | height10 pump +0.6 far -0.6 % | dT pump 18.0 far 0.7 mK
+16:51:09 [57/84] pulse_d30_z100: 18 s | shape pump +0.22 far -0.41 % | height10 pump +1.7 far -1.9 % | dT pump 47.8 far 2.2 mK
+16:51:28 [58/84] pulse_d40_z100: 20 s | shape pump +0.45 far -0.98 % | height10 pump +3.6 far -4.4 % | dT pump 99.2 far 5.5 mK
+16:51:47 [59/84] pulse_d50_z100: 19 s | shape pump +0.83 far -1.99 % | height10 pump +6.8 far -8.8 % | dT pump 182.1 far 11.5 mK
+16:52:07 [60/84] pulse_d60_z100: 20 s | shape pump +1.45 far -3.88 % | height10 pump +12.3 far -16.4 % | dT pump 317.7 far 23.0 mK
+16:52:21 [61/84] pulse_d10_z250: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.5 far 0.2 mK
+16:52:34 [62/84] pulse_d20_z250: 13 s | shape pump +0.01 far -0.15 % | height10 pump +0.1 far -0.6 % | dT pump 2.3 far 1.1 mK
+16:52:48 [63/84] pulse_d30_z250: 14 s | shape pump +0.03 far -0.47 % | height10 pump +0.2 far -2.0 % | dT pump 6.0 far 3.4 mK
+16:53:04 [64/84] pulse_d40_z250: 16 s | shape pump +0.07 far -1.09 % | height10 pump +0.3 far -4.7 % | dT pump 12.6 far 7.9 mK
+16:53:22 [65/84] pulse_d50_z250: 18 s | shape pump +0.12 far -2.20 % | height10 pump +0.6 far -9.3 % | dT pump 23.4 far 16.1 mK
+16:53:43 [66/84] pulse_d60_z250: 21 s | shape pump +0.22 far -4.18 % | height10 pump +1.0 far -17.0 % | dT pump 41.7 far 31.1 mK
+16:53:56 [67/84] pulse_d10_z400: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.1 far 0.1 mK
+16:54:09 [68/84] pulse_d20_z400: 12 s | shape pump +0.00 far -0.13 % | height10 pump +0.0 far -0.6 % | dT pump 0.4 far 0.7 mK
+16:54:22 [69/84] pulse_d30_z400: 13 s | shape pump +0.01 far -0.41 % | height10 pump +0.0 far -1.9 % | dT pump 1.1 far 2.2 mK
+16:54:38 [70/84] pulse_d40_z400: 16 s | shape pump +0.01 far -0.98 % | height10 pump +0.0 far -4.4 % | dT pump 2.2 far 5.5 mK
+16:54:55 [71/84] pulse_d50_z400: 17 s | shape pump +0.02 far -1.99 % | height10 pump +0.0 far -8.8 % | dT pump 3.9 far 11.5 mK
+16:55:13 [72/84] pulse_d60_z400: 18 s | shape pump +0.04 far -3.88 % | height10 pump +0.0 far -16.4 % | dT pump 6.7 far 23.0 mK
+16:55:29 [73/84] pulse_d10_z450: 16 s | shape pump +0.00 far -0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+16:55:48 [74/84] pulse_d20_z450: 19 s | shape pump +0.00 far -0.06 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.3 mK
+16:56:08 [75/84] pulse_d30_z450: 20 s | shape pump +0.00 far -0.23 % | height10 pump +0.0 far -1.4 % | dT pump 0.7 far 1.0 mK
+16:56:26 [76/84] pulse_d40_z450: 18 s | shape pump +0.01 far -0.58 % | height10 pump +0.0 far -3.4 % | dT pump 1.3 far 2.7 mK
+16:56:46 [77/84] pulse_d50_z450: 21 s | shape pump +0.01 far -1.23 % | height10 pump +0.0 far -6.9 % | dT pump 2.1 far 6.1 mK
+16:57:07 [78/84] pulse_d60_z450: 20 s | shape pump +0.02 far -2.51 % | height10 pump +0.0 far -13.2 % | dT pump 3.2 far 12.9 mK
+16:57:20 [79/84] pulse_d10_z480: 13 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+16:57:33 [80/84] pulse_d20_z480: 14 s | shape pump +0.00 far -0.05 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.4 mK
+16:57:49 [81/84] pulse_d30_z480: 16 s | shape pump +0.00 far -0.14 % | height10 pump +0.0 far -1.1 % | dT pump 0.6 far 0.9 mK
+16:58:07 [82/84] pulse_d40_z480: 18 s | shape pump +0.01 far -0.29 % | height10 pump +0.0 far -2.2 % | dT pump 1.1 far 1.4 mK
+16:58:24 [83/84] pulse_d50_z480: 17 s | shape pump +0.01 far -0.54 % | height10 pump +0.0 far -4.1 % | dT pump 1.7 far 2.3 mK
+16:58:37 [84/84] pulse_d60_z480: 13 s | shape pump +0.01 far -1.01 % | height10 pump +0.0 far -7.2 % | dT pump 2.5 far 4.5 mK
+16:58:41 done: 84 cases in 13.2 min -> D:\projects\ns-TTR Simulator\git\src\results\client_crosscheck\phaseB\summary.md
+17:00:03 reference via: k_eff 402.45, σ_k 0.297 %, R_out 449 µm, cells 10686
+17:00:03 [1/84] cw_d10_z20: 1 s | shape pump +0.09 far +0.00 % | height10 pump +0.5 far +0.0 % | dT pump 8.2 far 0.1 mK dk +0.00 % dφ_far -0.01° dφ_pump +0.07°
+17:00:03 [2/84] cw_d20_z20: 1 s | shape pump +0.40 far +0.01 % | height10 pump +2.0 far +0.1 % | dT pump 36.5 far 0.4 mK dk -0.05 % dφ_far -0.12° dφ_pump +0.29°
+17:00:03 [3/84] cw_d30_z20: 1 s | shape pump +0.86 far +0.02 % | height10 pump +4.3 far +0.1 % | dT pump 79.9 far 0.8 mK dk -0.18 % dφ_far -0.36° dφ_pump +0.61°
+17:00:03 [4/84] cw_d40_z20: 2 s | shape pump +1.40 far +0.04 % | height10 pump +7.0 far +0.2 % | dT pump 133.1 far 1.2 mK dk -0.41 % dφ_far -0.76° dφ_pump +1.00°
+17:00:03 [5/84] cw_d50_z20: 2 s | shape pump +2.03 far +0.05 % | height10 pump +10.1 far +0.2 % | dT pump 198.0 far 1.6 mK dk -0.80 % dφ_far -1.39° dφ_pump +1.45°
+17:00:03 [6/84] cw_d60_z20: 2 s | shape pump +2.87 far +0.06 % | height10 pump +14.3 far +0.2 % | dT pump 288.1 far 1.7 mK dk -1.55 % dφ_far -2.50° dφ_pump +2.03°
+17:00:03 [7/84] cw_d10_z50: 2 s | shape pump +0.01 far +0.00 % | height10 pump +0.1 far +0.0 % | dT pump 1.4 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.02°
+17:00:03 [8/84] cw_d20_z50: 1 s | shape pump +0.07 far +0.01 % | height10 pump +0.3 far +0.0 % | dT pump 7.0 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.08°
+17:00:03 [9/84] cw_d30_z50: 2 s | shape pump +0.17 far +0.01 % | height10 pump +0.8 far +0.0 % | dT pump 18.9 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.20°
+17:00:03 [10/84] cw_d40_z50: 2 s | shape pump +0.36 far -0.02 % | height10 pump +1.6 far -0.1 % | dT pump 39.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.44°
+17:00:03 [11/84] cw_d50_z50: 2 s | shape pump +0.66 far -0.05 % | height10 pump +2.9 far -0.5 % | dT pump 74.9 far 3.3 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.84°
+17:00:03 [12/84] cw_d60_z50: 2 s | shape pump +1.18 far -0.12 % | height10 pump +5.3 far -1.3 % | dT pump 137.0 far 7.9 mK dk -3.85 % dφ_far -5.07° dφ_pump -1.59°
+17:00:03 [13/84] cw_d10_z100: 1 s | shape pump +0.01 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 1.0 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.01°
+17:00:03 [14/84] cw_d20_z100: 1 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.1 % | dT pump 4.9 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.07°
+17:00:03 [15/84] cw_d30_z100: 1 s | shape pump +0.11 far -0.02 % | height10 pump +0.4 far -0.3 % | dT pump 13.4 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.18°
+17:00:03 [16/84] cw_d40_z100: 2 s | shape pump +0.22 far -0.06 % | height10 pump +0.9 far -0.7 % | dT pump 28.6 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.37°
+17:00:03 [17/84] cw_d50_z100: 2 s | shape pump +0.42 far -0.14 % | height10 pump +1.8 far -1.5 % | dT pump 54.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.70°
+17:00:03 [18/84] cw_d60_z100: 2 s | shape pump +0.75 far -0.30 % | height10 pump +3.3 far -3.3 % | dT pump 101.1 far 17.4 mK dk -5.36 % dφ_far -6.00° dφ_pump -1.28°
+17:00:03 [19/84] cw_d10_z250: 2 s | shape pump +0.00 far -0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.4 far 0.1 mK dk -0.03 % dφ_far -0.02° dφ_pump -0.01°
+17:00:03 [20/84] cw_d20_z250: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.1 far -0.2 % | dT pump 2.1 far 0.9 mK dk -0.19 % dφ_far -0.16° dφ_pump -0.03°
+17:00:03 [21/84] cw_d30_z250: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.2 far -0.6 % | dT pump 5.7 far 3.0 mK dk -0.60 % dφ_far -0.51° dφ_pump -0.07°
+17:00:03 [22/84] cw_d40_z250: 3 s | shape pump +0.07 far -0.12 % | height10 pump +0.3 far -1.3 % | dT pump 11.8 far 7.1 mK dk -1.38 % dφ_far -1.21° dφ_pump -0.15°
+17:00:03 [23/84] cw_d50_z250: 3 s | shape pump +0.13 far -0.25 % | height10 pump +0.6 far -2.7 % | dT pump 21.9 far 14.7 mK dk -2.75 % dφ_far -2.44° dφ_pump -0.28°
+17:00:03 [24/84] cw_d60_z250: 3 s | shape pump +0.22 far -0.51 % | height10 pump +1.1 far -5.4 % | dT pump 39.6 far 29.4 mK dk -5.14 % dφ_far -4.61° dφ_pump -0.52°
+17:00:03 [25/84] cw_d10_z400: 2 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.2 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.00°
+17:00:03 [26/84] cw_d20_z400: 1 s | shape pump +0.01 far -0.01 % | height10 pump +0.0 far -0.1 % | dT pump 0.8 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.01°
+17:00:03 [27/84] cw_d30_z400: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.0 far -0.3 % | dT pump 2.0 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.02°
+17:00:03 [28/84] cw_d40_z400: 2 s | shape pump +0.02 far -0.06 % | height10 pump +0.1 far -0.7 % | dT pump 3.8 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.05°
+17:00:03 [29/84] cw_d50_z400: 3 s | shape pump +0.04 far -0.14 % | height10 pump +0.2 far -1.5 % | dT pump 6.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.08°
+17:00:03 [30/84] cw_d60_z400: 4 s | shape pump +0.06 far -0.30 % | height10 pump +0.3 far -3.3 % | dT pump 10.6 far 17.4 mK dk -5.35 % dφ_far -6.00° dφ_pump -0.13°
+17:00:03 [31/84] cw_d10_z450: 3 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.00°
+17:00:03 [32/84] cw_d20_z450: 2 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 0.7 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.01°
+17:00:03 [33/84] cw_d30_z450: 2 s | shape pump +0.01 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 1.5 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.02°
+17:00:03 [34/84] cw_d40_z450: 2 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 2.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.03°
+17:00:03 [35/84] cw_d50_z450: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.1 far -0.5 % | dT pump 4.5 far 3.4 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.05°
+17:00:03 [36/84] cw_d60_z450: 3 s | shape pump +0.04 far -0.12 % | height10 pump +0.2 far -1.3 % | dT pump 6.7 far 7.9 mK dk -3.86 % dφ_far -5.07° dφ_pump -0.08°
+17:00:03 [37/84] cw_d10_z480: 1 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.00 % dφ_far -0.02° dφ_pump -0.00°
+17:00:03 [38/84] cw_d20_z480: 1 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.1 % | dT pump 0.6 far 0.4 mK dk -0.05 % dφ_far -0.13° dφ_pump -0.01°
+17:00:03 [39/84] cw_d30_z480: 1 s | shape pump +0.01 far +0.02 % | height10 pump +0.0 far +0.1 % | dT pump 1.4 far 0.8 mK dk -0.19 % dφ_far -0.37° dφ_pump -0.02°
+17:00:03 [40/84] cw_d40_z480: 1 s | shape pump +0.02 far +0.04 % | height10 pump +0.1 far +0.2 % | dT pump 2.5 far 1.2 mK dk -0.42 % dφ_far -0.77° dφ_pump -0.03°
+17:00:03 [41/84] cw_d50_z480: 2 s | shape pump +0.03 far +0.05 % | height10 pump +0.1 far +0.2 % | dT pump 3.9 far 1.6 mK dk -0.81 % dφ_far -1.40° dφ_pump -0.05°
+17:00:03 [42/84] cw_d60_z480: 3 s | shape pump +0.04 far +0.06 % | height10 pump +0.1 far +0.2 % | dT pump 5.7 far 1.7 mK dk -1.55 % dφ_far -2.51° dφ_pump -0.07°
+17:00:03 [43/84] pulse_d10_z20: 14 s | shape pump +0.26 far +0.01 % | height10 pump +1.2 far +0.0 % | dT pump 80.1 far 0.1 mK
+17:00:03 [44/84] pulse_d20_z20: 13 s | shape pump +1.18 far -0.04 % | height10 pump +5.6 far -0.3 % | dT pump 354.1 far 0.4 mK
+17:00:03 [45/84] pulse_d30_z20: 16 s | shape pump +2.55 far -0.14 % | height10 pump +12.5 far -1.0 % | dT pump 769.3 far 0.9 mK
+17:00:03 [46/84] pulse_d40_z20: 17 s | shape pump +4.16 far -0.29 % | height10 pump +21.3 far -2.2 % | dT pump 1271.2 far 1.4 mK
+17:00:03 [47/84] pulse_d50_z20: 16 s | shape pump +6.01 far -0.54 % | height10 pump +32.3 far -4.0 % | dT pump 1870.8 far 2.3 mK
+17:00:03 [48/84] pulse_d60_z20: 19 s | shape pump +8.39 far -1.00 % | height10 pump +47.8 far -7.2 % | dT pump 2684.4 far 4.5 mK
+17:00:03 [49/84] pulse_d10_z50: 13 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.0 % | dT pump 10.1 far 0.1 mK
+17:00:03 [50/84] pulse_d20_z50: 17 s | shape pump +0.20 far -0.06 % | height10 pump +1.2 far -0.4 % | dT pump 49.5 far 0.3 mK
+17:00:03 [51/84] pulse_d30_z50: 17 s | shape pump +0.52 far -0.23 % | height10 pump +3.1 far -1.4 % | dT pump 130.9 far 1.0 mK
+17:00:03 [52/84] pulse_d40_z50: 17 s | shape pump +1.08 far -0.57 % | height10 pump +6.5 far -3.4 % | dT pump 270.2 far 2.7 mK
+17:00:03 [53/84] pulse_d50_z50: 21 s | shape pump +1.96 far -1.23 % | height10 pump +12.0 far -6.9 % | dT pump 494.1 far 6.1 mK
+17:00:03 [54/84] pulse_d60_z50: 26 s | shape pump +3.39 far -2.51 % | height10 pump +21.5 far -13.2 % | dT pump 865.0 far 12.9 mK
+17:00:03 [55/84] pulse_d10_z100: 14 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 3.7 far 0.1 mK
+17:00:03 [56/84] pulse_d20_z100: 15 s | shape pump +0.08 far -0.13 % | height10 pump +0.6 far -0.6 % | dT pump 18.0 far 0.7 mK
+17:00:03 [57/84] pulse_d30_z100: 18 s | shape pump +0.22 far -0.41 % | height10 pump +1.7 far -1.9 % | dT pump 47.8 far 2.2 mK
+17:00:03 [58/84] pulse_d40_z100: 20 s | shape pump +0.45 far -0.98 % | height10 pump +3.6 far -4.4 % | dT pump 99.2 far 5.5 mK
+17:00:03 [59/84] pulse_d50_z100: 19 s | shape pump +0.83 far -1.99 % | height10 pump +6.8 far -8.8 % | dT pump 182.1 far 11.5 mK
+17:00:03 [60/84] pulse_d60_z100: 20 s | shape pump +1.45 far -3.88 % | height10 pump +12.3 far -16.4 % | dT pump 317.7 far 23.0 mK
+17:00:03 [61/84] pulse_d10_z250: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.5 far 0.2 mK
+17:00:03 [62/84] pulse_d20_z250: 13 s | shape pump +0.01 far -0.15 % | height10 pump +0.1 far -0.6 % | dT pump 2.3 far 1.1 mK
+17:00:03 [63/84] pulse_d30_z250: 14 s | shape pump +0.03 far -0.47 % | height10 pump +0.2 far -2.0 % | dT pump 6.0 far 3.4 mK
+17:00:03 [64/84] pulse_d40_z250: 16 s | shape pump +0.07 far -1.09 % | height10 pump +0.3 far -4.7 % | dT pump 12.6 far 7.9 mK
+17:00:03 [65/84] pulse_d50_z250: 18 s | shape pump +0.12 far -2.20 % | height10 pump +0.6 far -9.3 % | dT pump 23.4 far 16.1 mK
+17:00:03 [66/84] pulse_d60_z250: 21 s | shape pump +0.22 far -4.18 % | height10 pump +1.0 far -17.0 % | dT pump 41.7 far 31.1 mK
+17:00:03 [67/84] pulse_d10_z400: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.1 far 0.1 mK
+17:00:03 [68/84] pulse_d20_z400: 12 s | shape pump +0.00 far -0.13 % | height10 pump +0.0 far -0.6 % | dT pump 0.4 far 0.7 mK
+17:00:03 [69/84] pulse_d30_z400: 13 s | shape pump +0.01 far -0.41 % | height10 pump +0.0 far -1.9 % | dT pump 1.1 far 2.2 mK
+17:00:03 [70/84] pulse_d40_z400: 16 s | shape pump +0.01 far -0.98 % | height10 pump +0.0 far -4.4 % | dT pump 2.2 far 5.5 mK
+17:00:03 [71/84] pulse_d50_z400: 17 s | shape pump +0.02 far -1.99 % | height10 pump +0.0 far -8.8 % | dT pump 3.9 far 11.5 mK
+17:00:03 [72/84] pulse_d60_z400: 18 s | shape pump +0.04 far -3.88 % | height10 pump +0.0 far -16.4 % | dT pump 6.7 far 23.0 mK
+17:00:03 [73/84] pulse_d10_z450: 16 s | shape pump +0.00 far -0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+17:00:03 [74/84] pulse_d20_z450: 19 s | shape pump +0.00 far -0.06 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.3 mK
+17:00:03 [75/84] pulse_d30_z450: 20 s | shape pump +0.00 far -0.23 % | height10 pump +0.0 far -1.4 % | dT pump 0.7 far 1.0 mK
+17:00:03 [76/84] pulse_d40_z450: 18 s | shape pump +0.01 far -0.58 % | height10 pump +0.0 far -3.4 % | dT pump 1.3 far 2.7 mK
+17:00:03 [77/84] pulse_d50_z450: 21 s | shape pump +0.01 far -1.23 % | height10 pump +0.0 far -6.9 % | dT pump 2.1 far 6.1 mK
+17:00:03 [78/84] pulse_d60_z450: 20 s | shape pump +0.02 far -2.51 % | height10 pump +0.0 far -13.2 % | dT pump 3.2 far 12.9 mK
+17:00:03 [79/84] pulse_d10_z480: 13 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+17:00:03 [80/84] pulse_d20_z480: 14 s | shape pump +0.00 far -0.05 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.4 mK
+17:00:03 [81/84] pulse_d30_z480: 16 s | shape pump +0.00 far -0.14 % | height10 pump +0.0 far -1.1 % | dT pump 0.6 far 0.9 mK
+17:00:03 [82/84] pulse_d40_z480: 18 s | shape pump +0.01 far -0.29 % | height10 pump +0.0 far -2.2 % | dT pump 1.1 far 1.4 mK
+17:00:03 [83/84] pulse_d50_z480: 17 s | shape pump +0.01 far -0.54 % | height10 pump +0.0 far -4.1 % | dT pump 1.7 far 2.3 mK
+17:00:03 [84/84] pulse_d60_z480: 13 s | shape pump +0.01 far -1.01 % | height10 pump +0.0 far -7.2 % | dT pump 2.5 far 4.5 mK
+17:00:07 done: 84 cases in 0.1 min -> D:\projects\ns-TTR Simulator\git\src\results\client_crosscheck\phaseB\summary.md
+17:00:24 reference via: k_eff 402.45, σ_k 0.297 %, R_out 449 µm, cells 10686
+17:00:24 [1/84] cw_d10_z20: 1 s | shape pump +0.09 far +0.00 % | height10 pump +0.5 far +0.0 % | dT pump 8.2 far 0.1 mK dk +0.00 % dφ_far -0.01° dφ_pump +0.07°
+17:00:24 [2/84] cw_d20_z20: 1 s | shape pump +0.40 far +0.01 % | height10 pump +2.0 far +0.1 % | dT pump 36.5 far 0.4 mK dk -0.05 % dφ_far -0.12° dφ_pump +0.29°
+17:00:24 [3/84] cw_d30_z20: 1 s | shape pump +0.86 far +0.02 % | height10 pump +4.3 far +0.1 % | dT pump 79.9 far 0.8 mK dk -0.18 % dφ_far -0.36° dφ_pump +0.61°
+17:00:24 [4/84] cw_d40_z20: 2 s | shape pump +1.40 far +0.04 % | height10 pump +7.0 far +0.2 % | dT pump 133.1 far 1.2 mK dk -0.41 % dφ_far -0.76° dφ_pump +1.00°
+17:00:24 [5/84] cw_d50_z20: 2 s | shape pump +2.03 far +0.05 % | height10 pump +10.1 far +0.2 % | dT pump 198.0 far 1.6 mK dk -0.80 % dφ_far -1.39° dφ_pump +1.45°
+17:00:24 [6/84] cw_d60_z20: 2 s | shape pump +2.87 far +0.06 % | height10 pump +14.3 far +0.2 % | dT pump 288.1 far 1.7 mK dk -1.55 % dφ_far -2.50° dφ_pump +2.03°
+17:00:24 [7/84] cw_d10_z50: 2 s | shape pump +0.01 far +0.00 % | height10 pump +0.1 far +0.0 % | dT pump 1.4 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.02°
+17:00:24 [8/84] cw_d20_z50: 1 s | shape pump +0.07 far +0.01 % | height10 pump +0.3 far +0.0 % | dT pump 7.0 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.08°
+17:00:24 [9/84] cw_d30_z50: 2 s | shape pump +0.17 far +0.01 % | height10 pump +0.8 far +0.0 % | dT pump 18.9 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.20°
+17:00:24 [10/84] cw_d40_z50: 2 s | shape pump +0.36 far -0.02 % | height10 pump +1.6 far -0.1 % | dT pump 39.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.44°
+17:00:24 [11/84] cw_d50_z50: 2 s | shape pump +0.66 far -0.05 % | height10 pump +2.9 far -0.5 % | dT pump 74.9 far 3.3 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.84°
+17:00:24 [12/84] cw_d60_z50: 2 s | shape pump +1.18 far -0.12 % | height10 pump +5.3 far -1.3 % | dT pump 137.0 far 7.9 mK dk -3.85 % dφ_far -5.07° dφ_pump -1.59°
+17:00:24 [13/84] cw_d10_z100: 1 s | shape pump +0.01 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 1.0 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.01°
+17:00:24 [14/84] cw_d20_z100: 1 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.1 % | dT pump 4.9 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.07°
+17:00:24 [15/84] cw_d30_z100: 1 s | shape pump +0.11 far -0.02 % | height10 pump +0.4 far -0.3 % | dT pump 13.4 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.18°
+17:00:24 [16/84] cw_d40_z100: 2 s | shape pump +0.22 far -0.06 % | height10 pump +0.9 far -0.7 % | dT pump 28.6 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.37°
+17:00:24 [17/84] cw_d50_z100: 2 s | shape pump +0.42 far -0.14 % | height10 pump +1.8 far -1.5 % | dT pump 54.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.70°
+17:00:24 [18/84] cw_d60_z100: 2 s | shape pump +0.75 far -0.30 % | height10 pump +3.3 far -3.3 % | dT pump 101.1 far 17.4 mK dk -5.36 % dφ_far -6.00° dφ_pump -1.28°
+17:00:24 [19/84] cw_d10_z250: 2 s | shape pump +0.00 far -0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.4 far 0.1 mK dk -0.03 % dφ_far -0.02° dφ_pump -0.01°
+17:00:24 [20/84] cw_d20_z250: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.1 far -0.2 % | dT pump 2.1 far 0.9 mK dk -0.19 % dφ_far -0.16° dφ_pump -0.03°
+17:00:24 [21/84] cw_d30_z250: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.2 far -0.6 % | dT pump 5.7 far 3.0 mK dk -0.60 % dφ_far -0.51° dφ_pump -0.07°
+17:00:24 [22/84] cw_d40_z250: 3 s | shape pump +0.07 far -0.12 % | height10 pump +0.3 far -1.3 % | dT pump 11.8 far 7.1 mK dk -1.38 % dφ_far -1.21° dφ_pump -0.15°
+17:00:24 [23/84] cw_d50_z250: 3 s | shape pump +0.13 far -0.25 % | height10 pump +0.6 far -2.7 % | dT pump 21.9 far 14.7 mK dk -2.75 % dφ_far -2.44° dφ_pump -0.28°
+17:00:24 [24/84] cw_d60_z250: 3 s | shape pump +0.22 far -0.51 % | height10 pump +1.1 far -5.4 % | dT pump 39.6 far 29.4 mK dk -5.14 % dφ_far -4.61° dφ_pump -0.52°
+17:00:24 [25/84] cw_d10_z400: 2 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.2 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.00°
+17:00:24 [26/84] cw_d20_z400: 1 s | shape pump +0.01 far -0.01 % | height10 pump +0.0 far -0.1 % | dT pump 0.8 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.01°
+17:00:24 [27/84] cw_d30_z400: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.0 far -0.3 % | dT pump 2.0 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.02°
+17:00:24 [28/84] cw_d40_z400: 2 s | shape pump +0.02 far -0.06 % | height10 pump +0.1 far -0.7 % | dT pump 3.8 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.05°
+17:00:24 [29/84] cw_d50_z400: 3 s | shape pump +0.04 far -0.14 % | height10 pump +0.2 far -1.5 % | dT pump 6.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.08°
+17:00:24 [30/84] cw_d60_z400: 4 s | shape pump +0.06 far -0.30 % | height10 pump +0.3 far -3.3 % | dT pump 10.6 far 17.4 mK dk -5.35 % dφ_far -6.00° dφ_pump -0.13°
+17:00:24 [31/84] cw_d10_z450: 3 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.00°
+17:00:24 [32/84] cw_d20_z450: 2 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 0.7 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.01°
+17:00:24 [33/84] cw_d30_z450: 2 s | shape pump +0.01 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 1.5 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.02°
+17:00:24 [34/84] cw_d40_z450: 2 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 2.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.03°
+17:00:24 [35/84] cw_d50_z450: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.1 far -0.5 % | dT pump 4.5 far 3.4 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.05°
+17:00:24 [36/84] cw_d60_z450: 3 s | shape pump +0.04 far -0.12 % | height10 pump +0.2 far -1.3 % | dT pump 6.7 far 7.9 mK dk -3.86 % dφ_far -5.07° dφ_pump -0.08°
+17:00:24 [37/84] cw_d10_z480: 1 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.00 % dφ_far -0.02° dφ_pump -0.00°
+17:00:24 [38/84] cw_d20_z480: 1 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.1 % | dT pump 0.6 far 0.4 mK dk -0.05 % dφ_far -0.13° dφ_pump -0.01°
+17:00:24 [39/84] cw_d30_z480: 1 s | shape pump +0.01 far +0.02 % | height10 pump +0.0 far +0.1 % | dT pump 1.4 far 0.8 mK dk -0.19 % dφ_far -0.37° dφ_pump -0.02°
+17:00:24 [40/84] cw_d40_z480: 1 s | shape pump +0.02 far +0.04 % | height10 pump +0.1 far +0.2 % | dT pump 2.5 far 1.2 mK dk -0.42 % dφ_far -0.77° dφ_pump -0.03°
+17:00:24 [41/84] cw_d50_z480: 2 s | shape pump +0.03 far +0.05 % | height10 pump +0.1 far +0.2 % | dT pump 3.9 far 1.6 mK dk -0.81 % dφ_far -1.40° dφ_pump -0.05°
+17:00:24 [42/84] cw_d60_z480: 3 s | shape pump +0.04 far +0.06 % | height10 pump +0.1 far +0.2 % | dT pump 5.7 far 1.7 mK dk -1.55 % dφ_far -2.51° dφ_pump -0.07°
+17:00:24 [43/84] pulse_d10_z20: 14 s | shape pump +0.26 far +0.01 % | height10 pump +1.2 far +0.0 % | dT pump 80.1 far 0.1 mK
+17:00:24 [44/84] pulse_d20_z20: 13 s | shape pump +1.18 far -0.04 % | height10 pump +5.6 far -0.3 % | dT pump 354.1 far 0.4 mK
+17:00:24 [45/84] pulse_d30_z20: 16 s | shape pump +2.55 far -0.14 % | height10 pump +12.5 far -1.0 % | dT pump 769.3 far 0.9 mK
+17:00:24 [46/84] pulse_d40_z20: 17 s | shape pump +4.16 far -0.29 % | height10 pump +21.3 far -2.2 % | dT pump 1271.2 far 1.4 mK
+17:00:24 [47/84] pulse_d50_z20: 16 s | shape pump +6.01 far -0.54 % | height10 pump +32.3 far -4.0 % | dT pump 1870.8 far 2.3 mK
+17:00:24 [48/84] pulse_d60_z20: 19 s | shape pump +8.39 far -1.00 % | height10 pump +47.8 far -7.2 % | dT pump 2684.4 far 4.5 mK
+17:00:24 [49/84] pulse_d10_z50: 13 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.0 % | dT pump 10.1 far 0.1 mK
+17:00:24 [50/84] pulse_d20_z50: 17 s | shape pump +0.20 far -0.06 % | height10 pump +1.2 far -0.4 % | dT pump 49.5 far 0.3 mK
+17:00:24 [51/84] pulse_d30_z50: 17 s | shape pump +0.52 far -0.23 % | height10 pump +3.1 far -1.4 % | dT pump 130.9 far 1.0 mK
+17:00:24 [52/84] pulse_d40_z50: 17 s | shape pump +1.08 far -0.57 % | height10 pump +6.5 far -3.4 % | dT pump 270.2 far 2.7 mK
+17:00:24 [53/84] pulse_d50_z50: 21 s | shape pump +1.96 far -1.23 % | height10 pump +12.0 far -6.9 % | dT pump 494.1 far 6.1 mK
+17:00:24 [54/84] pulse_d60_z50: 26 s | shape pump +3.39 far -2.51 % | height10 pump +21.5 far -13.2 % | dT pump 865.0 far 12.9 mK
+17:00:24 [55/84] pulse_d10_z100: 14 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 3.7 far 0.1 mK
+17:00:24 [56/84] pulse_d20_z100: 15 s | shape pump +0.08 far -0.13 % | height10 pump +0.6 far -0.6 % | dT pump 18.0 far 0.7 mK
+17:00:24 [57/84] pulse_d30_z100: 18 s | shape pump +0.22 far -0.41 % | height10 pump +1.7 far -1.9 % | dT pump 47.8 far 2.2 mK
+17:00:24 [58/84] pulse_d40_z100: 20 s | shape pump +0.45 far -0.98 % | height10 pump +3.6 far -4.4 % | dT pump 99.2 far 5.5 mK
+17:00:24 [59/84] pulse_d50_z100: 19 s | shape pump +0.83 far -1.99 % | height10 pump +6.8 far -8.8 % | dT pump 182.1 far 11.5 mK
+17:00:24 [60/84] pulse_d60_z100: 20 s | shape pump +1.45 far -3.88 % | height10 pump +12.3 far -16.4 % | dT pump 317.7 far 23.0 mK
+17:00:24 [61/84] pulse_d10_z250: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.5 far 0.2 mK
+17:00:24 [62/84] pulse_d20_z250: 13 s | shape pump +0.01 far -0.15 % | height10 pump +0.1 far -0.6 % | dT pump 2.3 far 1.1 mK
+17:00:24 [63/84] pulse_d30_z250: 14 s | shape pump +0.03 far -0.47 % | height10 pump +0.2 far -2.0 % | dT pump 6.0 far 3.4 mK
+17:00:24 [64/84] pulse_d40_z250: 16 s | shape pump +0.07 far -1.09 % | height10 pump +0.3 far -4.7 % | dT pump 12.6 far 7.9 mK
+17:00:24 [65/84] pulse_d50_z250: 18 s | shape pump +0.12 far -2.20 % | height10 pump +0.6 far -9.3 % | dT pump 23.4 far 16.1 mK
+17:00:24 [66/84] pulse_d60_z250: 21 s | shape pump +0.22 far -4.18 % | height10 pump +1.0 far -17.0 % | dT pump 41.7 far 31.1 mK
+17:00:24 [67/84] pulse_d10_z400: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.1 far 0.1 mK
+17:00:24 [68/84] pulse_d20_z400: 12 s | shape pump +0.00 far -0.13 % | height10 pump +0.0 far -0.6 % | dT pump 0.4 far 0.7 mK
+17:00:24 [69/84] pulse_d30_z400: 13 s | shape pump +0.01 far -0.41 % | height10 pump +0.0 far -1.9 % | dT pump 1.1 far 2.2 mK
+17:00:24 [70/84] pulse_d40_z400: 16 s | shape pump +0.01 far -0.98 % | height10 pump +0.0 far -4.4 % | dT pump 2.2 far 5.5 mK
+17:00:24 [71/84] pulse_d50_z400: 17 s | shape pump +0.02 far -1.99 % | height10 pump +0.0 far -8.8 % | dT pump 3.9 far 11.5 mK
+17:00:24 [72/84] pulse_d60_z400: 18 s | shape pump +0.04 far -3.88 % | height10 pump +0.0 far -16.4 % | dT pump 6.7 far 23.0 mK
+17:00:24 [73/84] pulse_d10_z450: 16 s | shape pump +0.00 far -0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+17:00:24 [74/84] pulse_d20_z450: 19 s | shape pump +0.00 far -0.06 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.3 mK
+17:00:24 [75/84] pulse_d30_z450: 20 s | shape pump +0.00 far -0.23 % | height10 pump +0.0 far -1.4 % | dT pump 0.7 far 1.0 mK
+17:00:24 [76/84] pulse_d40_z450: 18 s | shape pump +0.01 far -0.58 % | height10 pump +0.0 far -3.4 % | dT pump 1.3 far 2.7 mK
+17:00:24 [77/84] pulse_d50_z450: 21 s | shape pump +0.01 far -1.23 % | height10 pump +0.0 far -6.9 % | dT pump 2.1 far 6.1 mK
+17:00:24 [78/84] pulse_d60_z450: 20 s | shape pump +0.02 far -2.51 % | height10 pump +0.0 far -13.2 % | dT pump 3.2 far 12.9 mK
+17:00:24 [79/84] pulse_d10_z480: 13 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+17:00:24 [80/84] pulse_d20_z480: 14 s | shape pump +0.00 far -0.05 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.4 mK
+17:00:24 [81/84] pulse_d30_z480: 16 s | shape pump +0.00 far -0.14 % | height10 pump +0.0 far -1.1 % | dT pump 0.6 far 0.9 mK
+17:00:24 [82/84] pulse_d40_z480: 18 s | shape pump +0.01 far -0.29 % | height10 pump +0.0 far -2.2 % | dT pump 1.1 far 1.4 mK
+17:00:24 [83/84] pulse_d50_z480: 17 s | shape pump +0.01 far -0.54 % | height10 pump +0.0 far -4.1 % | dT pump 1.7 far 2.3 mK
+17:00:24 [84/84] pulse_d60_z480: 13 s | shape pump +0.01 far -1.01 % | height10 pump +0.0 far -7.2 % | dT pump 2.5 far 4.5 mK
+17:00:28 done: 84 cases in 0.1 min -> D:\projects\ns-TTR Simulator\git\src\results\client_crosscheck\phaseB\summary.md
+13:22:15 reference via: k_eff 402.45, σ_k 0.297 %, R_out 449 µm, cells 10686
+13:22:15 [1/84] cw_d10_z20: 1 s | shape pump +0.09 far +0.00 % | height10 pump +0.5 far +0.0 % | dT pump 8.2 far 0.1 mK dk +0.00 % dφ_far -0.01° dφ_pump +0.07°
+13:22:15 [2/84] cw_d20_z20: 1 s | shape pump +0.40 far +0.01 % | height10 pump +2.0 far +0.1 % | dT pump 36.5 far 0.4 mK dk -0.05 % dφ_far -0.12° dφ_pump +0.29°
+13:22:15 [3/84] cw_d30_z20: 1 s | shape pump +0.86 far +0.02 % | height10 pump +4.3 far +0.1 % | dT pump 79.9 far 0.8 mK dk -0.18 % dφ_far -0.36° dφ_pump +0.61°
+13:22:15 [4/84] cw_d40_z20: 2 s | shape pump +1.40 far +0.04 % | height10 pump +7.0 far +0.2 % | dT pump 133.1 far 1.2 mK dk -0.41 % dφ_far -0.76° dφ_pump +1.00°
+13:22:15 [5/84] cw_d50_z20: 2 s | shape pump +2.03 far +0.05 % | height10 pump +10.1 far +0.2 % | dT pump 198.0 far 1.6 mK dk -0.80 % dφ_far -1.39° dφ_pump +1.45°
+13:22:15 [6/84] cw_d60_z20: 2 s | shape pump +2.87 far +0.06 % | height10 pump +14.3 far +0.2 % | dT pump 288.1 far 1.7 mK dk -1.55 % dφ_far -2.50° dφ_pump +2.03°
+13:22:15 [7/84] cw_d10_z50: 2 s | shape pump +0.01 far +0.00 % | height10 pump +0.1 far +0.0 % | dT pump 1.4 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.02°
+13:22:15 [8/84] cw_d20_z50: 1 s | shape pump +0.07 far +0.01 % | height10 pump +0.3 far +0.0 % | dT pump 7.0 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.08°
+13:22:15 [9/84] cw_d30_z50: 2 s | shape pump +0.17 far +0.01 % | height10 pump +0.8 far +0.0 % | dT pump 18.9 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.20°
+13:22:15 [10/84] cw_d40_z50: 2 s | shape pump +0.36 far -0.02 % | height10 pump +1.6 far -0.1 % | dT pump 39.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.44°
+13:22:15 [11/84] cw_d50_z50: 2 s | shape pump +0.66 far -0.05 % | height10 pump +2.9 far -0.5 % | dT pump 74.9 far 3.3 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.84°
+13:22:15 [12/84] cw_d60_z50: 2 s | shape pump +1.18 far -0.12 % | height10 pump +5.3 far -1.3 % | dT pump 137.0 far 7.9 mK dk -3.85 % dφ_far -5.07° dφ_pump -1.59°
+13:22:15 [13/84] cw_d10_z100: 1 s | shape pump +0.01 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 1.0 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.01°
+13:22:15 [14/84] cw_d20_z100: 1 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.1 % | dT pump 4.9 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.07°
+13:22:15 [15/84] cw_d30_z100: 1 s | shape pump +0.11 far -0.02 % | height10 pump +0.4 far -0.3 % | dT pump 13.4 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.18°
+13:22:15 [16/84] cw_d40_z100: 2 s | shape pump +0.22 far -0.06 % | height10 pump +0.9 far -0.7 % | dT pump 28.6 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.37°
+13:22:15 [17/84] cw_d50_z100: 2 s | shape pump +0.42 far -0.14 % | height10 pump +1.8 far -1.5 % | dT pump 54.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.70°
+13:22:15 [18/84] cw_d60_z100: 2 s | shape pump +0.75 far -0.30 % | height10 pump +3.3 far -3.3 % | dT pump 101.1 far 17.4 mK dk -5.36 % dφ_far -6.00° dφ_pump -1.28°
+13:22:15 [19/84] cw_d10_z250: 2 s | shape pump +0.00 far -0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.4 far 0.1 mK dk -0.03 % dφ_far -0.02° dφ_pump -0.01°
+13:22:15 [20/84] cw_d20_z250: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.1 far -0.2 % | dT pump 2.1 far 0.9 mK dk -0.19 % dφ_far -0.16° dφ_pump -0.03°
+13:22:15 [21/84] cw_d30_z250: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.2 far -0.6 % | dT pump 5.7 far 3.0 mK dk -0.60 % dφ_far -0.51° dφ_pump -0.07°
+13:22:15 [22/84] cw_d40_z250: 3 s | shape pump +0.07 far -0.12 % | height10 pump +0.3 far -1.3 % | dT pump 11.8 far 7.1 mK dk -1.38 % dφ_far -1.21° dφ_pump -0.15°
+13:22:15 [23/84] cw_d50_z250: 3 s | shape pump +0.13 far -0.25 % | height10 pump +0.6 far -2.7 % | dT pump 21.9 far 14.7 mK dk -2.75 % dφ_far -2.44° dφ_pump -0.28°
+13:22:15 [24/84] cw_d60_z250: 3 s | shape pump +0.22 far -0.51 % | height10 pump +1.1 far -5.4 % | dT pump 39.6 far 29.4 mK dk -5.14 % dφ_far -4.61° dφ_pump -0.52°
+13:22:15 [25/84] cw_d10_z400: 2 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far -0.0 % | dT pump 0.2 far 0.0 mK dk -0.03 % dφ_far -0.04° dφ_pump -0.00°
+13:22:15 [26/84] cw_d20_z400: 1 s | shape pump +0.01 far -0.01 % | height10 pump +0.0 far -0.1 % | dT pump 0.8 far 0.4 mK dk -0.19 % dφ_far -0.23° dφ_pump -0.01°
+13:22:15 [27/84] cw_d30_z400: 2 s | shape pump +0.01 far -0.02 % | height10 pump +0.0 far -0.3 % | dT pump 2.0 far 1.5 mK dk -0.61 % dφ_far -0.70° dφ_pump -0.02°
+13:22:15 [28/84] cw_d40_z400: 2 s | shape pump +0.02 far -0.06 % | height10 pump +0.1 far -0.7 % | dT pump 3.8 far 3.8 mK dk -1.41 % dφ_far -1.60° dφ_pump -0.05°
+13:22:15 [29/84] cw_d50_z400: 3 s | shape pump +0.04 far -0.14 % | height10 pump +0.2 far -1.5 % | dT pump 6.5 far 8.3 mK dk -2.83 % dφ_far -3.19° dφ_pump -0.08°
+13:22:15 [30/84] cw_d60_z400: 4 s | shape pump +0.06 far -0.30 % | height10 pump +0.3 far -3.3 % | dT pump 10.6 far 17.4 mK dk -5.35 % dφ_far -6.00° dφ_pump -0.13°
+13:22:15 [31/84] cw_d10_z450: 3 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.01 % dφ_far -0.02° dφ_pump -0.00°
+13:22:15 [32/84] cw_d20_z450: 2 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 0.7 far 0.3 mK dk -0.10 % dφ_far -0.17° dφ_pump -0.01°
+13:22:15 [33/84] cw_d30_z450: 2 s | shape pump +0.01 far +0.01 % | height10 pump +0.0 far +0.0 % | dT pump 1.5 far 0.4 mK dk -0.37 % dφ_far -0.54° dφ_pump -0.02°
+13:22:15 [34/84] cw_d40_z450: 2 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 2.8 far 1.3 mK dk -0.92 % dφ_far -1.28° dφ_pump -0.03°
+13:22:15 [35/84] cw_d50_z450: 2 s | shape pump +0.03 far -0.05 % | height10 pump +0.1 far -0.5 % | dT pump 4.5 far 3.4 mK dk -1.94 % dφ_far -2.61° dφ_pump -0.05°
+13:22:15 [36/84] cw_d60_z450: 3 s | shape pump +0.04 far -0.12 % | height10 pump +0.2 far -1.3 % | dT pump 6.7 far 7.9 mK dk -3.86 % dφ_far -5.07° dφ_pump -0.08°
+13:22:15 [37/84] cw_d10_z480: 1 s | shape pump +0.00 far +0.00 % | height10 pump +0.0 far +0.0 % | dT pump 0.2 far 0.1 mK dk -0.00 % dφ_far -0.02° dφ_pump -0.00°
+13:22:15 [38/84] cw_d20_z480: 1 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far +0.1 % | dT pump 0.6 far 0.4 mK dk -0.05 % dφ_far -0.13° dφ_pump -0.01°
+13:22:15 [39/84] cw_d30_z480: 1 s | shape pump +0.01 far +0.02 % | height10 pump +0.0 far +0.1 % | dT pump 1.4 far 0.8 mK dk -0.19 % dφ_far -0.37° dφ_pump -0.02°
+13:22:15 [40/84] cw_d40_z480: 1 s | shape pump +0.02 far +0.04 % | height10 pump +0.1 far +0.2 % | dT pump 2.5 far 1.2 mK dk -0.42 % dφ_far -0.77° dφ_pump -0.03°
+13:22:15 [41/84] cw_d50_z480: 2 s | shape pump +0.03 far +0.05 % | height10 pump +0.1 far +0.2 % | dT pump 3.9 far 1.6 mK dk -0.81 % dφ_far -1.40° dφ_pump -0.05°
+13:22:15 [42/84] cw_d60_z480: 3 s | shape pump +0.04 far +0.06 % | height10 pump +0.1 far +0.2 % | dT pump 5.7 far 1.7 mK dk -1.55 % dφ_far -2.51° dφ_pump -0.07°
+13:22:15 [43/84] pulse_d10_z20: 14 s | shape pump +0.26 far +0.01 % | height10 pump +1.2 far +0.0 % | dT pump 80.1 far 0.1 mK
+13:22:15 [44/84] pulse_d20_z20: 13 s | shape pump +1.18 far -0.04 % | height10 pump +5.6 far -0.3 % | dT pump 354.1 far 0.4 mK
+13:22:15 [45/84] pulse_d30_z20: 16 s | shape pump +2.55 far -0.14 % | height10 pump +12.5 far -1.0 % | dT pump 769.3 far 0.9 mK
+13:22:15 [46/84] pulse_d40_z20: 17 s | shape pump +4.16 far -0.29 % | height10 pump +21.3 far -2.2 % | dT pump 1271.2 far 1.4 mK
+13:22:15 [47/84] pulse_d50_z20: 16 s | shape pump +6.01 far -0.54 % | height10 pump +32.3 far -4.0 % | dT pump 1870.8 far 2.3 mK
+13:22:15 [48/84] pulse_d60_z20: 19 s | shape pump +8.39 far -1.00 % | height10 pump +47.8 far -7.2 % | dT pump 2684.4 far 4.5 mK
+13:22:15 [49/84] pulse_d10_z50: 13 s | shape pump +0.04 far -0.01 % | height10 pump +0.2 far -0.0 % | dT pump 10.1 far 0.1 mK
+13:22:15 [50/84] pulse_d20_z50: 17 s | shape pump +0.20 far -0.06 % | height10 pump +1.2 far -0.4 % | dT pump 49.5 far 0.3 mK
+13:22:15 [51/84] pulse_d30_z50: 17 s | shape pump +0.52 far -0.23 % | height10 pump +3.1 far -1.4 % | dT pump 130.9 far 1.0 mK
+13:22:15 [52/84] pulse_d40_z50: 17 s | shape pump +1.08 far -0.57 % | height10 pump +6.5 far -3.4 % | dT pump 270.2 far 2.7 mK
+13:22:15 [53/84] pulse_d50_z50: 21 s | shape pump +1.96 far -1.23 % | height10 pump +12.0 far -6.9 % | dT pump 494.1 far 6.1 mK
+13:22:15 [54/84] pulse_d60_z50: 26 s | shape pump +3.39 far -2.51 % | height10 pump +21.5 far -13.2 % | dT pump 865.0 far 12.9 mK
+13:22:15 [55/84] pulse_d10_z100: 14 s | shape pump +0.02 far -0.02 % | height10 pump +0.1 far -0.1 % | dT pump 3.7 far 0.1 mK
+13:22:15 [56/84] pulse_d20_z100: 15 s | shape pump +0.08 far -0.13 % | height10 pump +0.6 far -0.6 % | dT pump 18.0 far 0.7 mK
+13:22:15 [57/84] pulse_d30_z100: 18 s | shape pump +0.22 far -0.41 % | height10 pump +1.7 far -1.9 % | dT pump 47.8 far 2.2 mK
+13:22:15 [58/84] pulse_d40_z100: 20 s | shape pump +0.45 far -0.98 % | height10 pump +3.6 far -4.4 % | dT pump 99.2 far 5.5 mK
+13:22:15 [59/84] pulse_d50_z100: 19 s | shape pump +0.83 far -1.99 % | height10 pump +6.8 far -8.8 % | dT pump 182.1 far 11.5 mK
+13:22:15 [60/84] pulse_d60_z100: 20 s | shape pump +1.45 far -3.88 % | height10 pump +12.3 far -16.4 % | dT pump 317.7 far 23.0 mK
+13:22:15 [61/84] pulse_d10_z250: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.5 far 0.2 mK
+13:22:15 [62/84] pulse_d20_z250: 13 s | shape pump +0.01 far -0.15 % | height10 pump +0.1 far -0.6 % | dT pump 2.3 far 1.1 mK
+13:22:15 [63/84] pulse_d30_z250: 14 s | shape pump +0.03 far -0.47 % | height10 pump +0.2 far -2.0 % | dT pump 6.0 far 3.4 mK
+13:22:15 [64/84] pulse_d40_z250: 16 s | shape pump +0.07 far -1.09 % | height10 pump +0.3 far -4.7 % | dT pump 12.6 far 7.9 mK
+13:22:15 [65/84] pulse_d50_z250: 18 s | shape pump +0.12 far -2.20 % | height10 pump +0.6 far -9.3 % | dT pump 23.4 far 16.1 mK
+13:22:15 [66/84] pulse_d60_z250: 21 s | shape pump +0.22 far -4.18 % | height10 pump +1.0 far -17.0 % | dT pump 41.7 far 31.1 mK
+13:22:15 [67/84] pulse_d10_z400: 14 s | shape pump +0.00 far -0.02 % | height10 pump +0.0 far -0.1 % | dT pump 0.1 far 0.1 mK
+13:22:15 [68/84] pulse_d20_z400: 12 s | shape pump +0.00 far -0.13 % | height10 pump +0.0 far -0.6 % | dT pump 0.4 far 0.7 mK
+13:22:15 [69/84] pulse_d30_z400: 13 s | shape pump +0.01 far -0.41 % | height10 pump +0.0 far -1.9 % | dT pump 1.1 far 2.2 mK
+13:22:15 [70/84] pulse_d40_z400: 16 s | shape pump +0.01 far -0.98 % | height10 pump +0.0 far -4.4 % | dT pump 2.2 far 5.5 mK
+13:22:15 [71/84] pulse_d50_z400: 17 s | shape pump +0.02 far -1.99 % | height10 pump +0.0 far -8.8 % | dT pump 3.9 far 11.5 mK
+13:22:15 [72/84] pulse_d60_z400: 18 s | shape pump +0.04 far -3.88 % | height10 pump +0.0 far -16.4 % | dT pump 6.7 far 23.0 mK
+13:22:15 [73/84] pulse_d10_z450: 16 s | shape pump +0.00 far -0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+13:22:15 [74/84] pulse_d20_z450: 19 s | shape pump +0.00 far -0.06 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.3 mK
+13:22:15 [75/84] pulse_d30_z450: 20 s | shape pump +0.00 far -0.23 % | height10 pump +0.0 far -1.4 % | dT pump 0.7 far 1.0 mK
+13:22:15 [76/84] pulse_d40_z450: 18 s | shape pump +0.01 far -0.58 % | height10 pump +0.0 far -3.4 % | dT pump 1.3 far 2.7 mK
+13:22:15 [77/84] pulse_d50_z450: 21 s | shape pump +0.01 far -1.23 % | height10 pump +0.0 far -6.9 % | dT pump 2.1 far 6.1 mK
+13:22:15 [78/84] pulse_d60_z450: 20 s | shape pump +0.02 far -2.51 % | height10 pump +0.0 far -13.2 % | dT pump 3.2 far 12.9 mK
+13:22:15 [79/84] pulse_d10_z480: 13 s | shape pump +0.00 far +0.01 % | height10 pump +0.0 far -0.0 % | dT pump 0.1 far 0.1 mK
+13:22:15 [80/84] pulse_d20_z480: 14 s | shape pump +0.00 far -0.05 % | height10 pump +0.0 far -0.4 % | dT pump 0.3 far 0.4 mK
+13:22:15 [81/84] pulse_d30_z480: 16 s | shape pump +0.00 far -0.14 % | height10 pump +0.0 far -1.1 % | dT pump 0.6 far 0.9 mK
+13:22:15 [82/84] pulse_d40_z480: 18 s | shape pump +0.01 far -0.29 % | height10 pump +0.0 far -2.2 % | dT pump 1.1 far 1.4 mK
+13:22:15 [83/84] pulse_d50_z480: 17 s | shape pump +0.01 far -0.54 % | height10 pump +0.0 far -4.1 % | dT pump 1.7 far 2.3 mK
+13:22:15 [84/84] pulse_d60_z480: 13 s | shape pump +0.01 far -1.01 % | height10 pump +0.0 far -7.2 % | dT pump 2.5 far 4.5 mK
+13:22:19 done: 84 cases in 0.1 min -> D:\projects\ns-TTR Simulator\git\src\results\client_crosscheck\phaseB\summary.md

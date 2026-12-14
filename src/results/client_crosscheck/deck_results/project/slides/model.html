@@ -1,0 +1,28 @@
+<section id="model" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">모델과 검증</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:36px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#1F3A5F">시뮬레이터 (ns-TTR Simulator)</h3>
+<ul style="font-size:27px;line-height:1.45;color:#3F4B5C">
+<li>2-D 축대칭 (r, z) 유한체적, Crank–Nicolson 시간 적분, 소스 불연속 뒤 Rannacher 감쇠, SuperLU 직접 풀이</li>
+<li>격자: 표면층·void 영역·반대면층은 균일 Δz, 나머지는 기하급수적으로 성장 (물리량으로 자동 결정)</li>
+<li>투과 기하: 펌프 z = 0, 양면 프로브, 반대면 공기 (단열). CW 스텝과 100 µs 사각 펄스를 같은 격자 규칙으로</li>
+<li>출력: 양면 프로브 온도 상승 ΔT(t) → 높이 비교·모양 비교 (순수 함수, 측정 곡선에도 그대로 적용)</li>
+</ul>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:36px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#1F3A5F">검증 (tests/test_cw.py, 78개 통과)</h3>
+<ul style="font-size:27px;line-height:1.45;color:#3F4B5C">
+<li>단열 구리 막대의 CW·펄스 반대면 응답 = Carslaw–Jaeger 슬랩 해와 RMS &lt; 2 %</li>
+<li>에너지 보존 &lt; 1e-6, 스텝 절편 L²/6α (0.36 ms) 3 % 안, 펄스 반상승 0.30–0.42 ms (Parker)</li>
+<li>대류 경계: 1-D 정상상태 해와 2 % 안, 기본 off 에서 참조 곡선 6개 비트 동일</li>
+<li>지표 함수: 배율만 다른 곡선 → 높이비 일정, 모양 차 0; 합성 범프 → 정의대로 (테스트로 고정)</li>
+</ul>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;background:#EEF3F9;padding:30px 36px;border-radius:16px">
+<p style="font-size:27px;line-height:1.45;color:#3F4B5C">계산량: CW 케이스 1만 셀 / 219 스텝 (1–2 s), 펄스 케이스 1.7만 셀 / 3930 스텝 (25 s), 2000 s 포화 8.7천 셀 / 456 스텝 (2 s). 전체 84 + 22 + 8 케이스, 각각 같은 격자의 기준 포함, 약 20 분.</p>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">5 / 12 · 코드: ttr_sim/solver.py, transmission.py, analysis.py · 스터디 studies/client_crosscheck*.py</p>
+<aside>모델은 기존 CW 투과 코어 그대로이고, 펄스 빌더와 시간 영역 지표, 대류 경계 옵션을 더했습니다. 해석해와의 비교가 테스트로 고정되어 있습니다.</aside>
+</section>

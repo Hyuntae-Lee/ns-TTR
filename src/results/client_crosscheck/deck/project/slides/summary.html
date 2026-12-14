@@ -1,0 +1,25 @@
+<section id="summary" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:40px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">한 장 요약: 비교 시뮬레이션 결과는 재현된다</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:40px;border:1px solid #D9DFE8;border-radius:16px">
+<p style="font-size:28px;font-weight:700;color:#C8552B">A단계 · 12항목 전부 일치</p>
+<p style="font-size:30px;line-height:1.4;color:#3F4B5C">구성 ①–④ × 깊이 20/250/480 µm 의 비교 시뮬레이션 수치가 모두 같은 부호·같은 자리수. 결론 "CW 부적합, 펄스 ③+④로 두께 전체 커버"도 같다.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:40px;border:1px solid #D9DFE8;border-radius:16px">
+<p style="font-size:28px;font-weight:700;color:#C8552B">차이는 1.3–1.5배, 원인은 void 형상</p>
+<p style="font-size:30px;line-height:1.4;color:#3F4B5C">우리 효과가 일관되게 크다. void 단면을 상자에서 타원으로 바꾸면 비교 시뮬레이션 값에 가까워진다. 펌프 프로파일·유리 ρc 는 2 % 미만.</p>
+</div>
+</div>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:40px;border:1px solid #D9DFE8;border-radius:16px">
+<p style="font-size:28px;font-weight:700;color:#1F3A5F">B단계 · 지도 재현 + lock-in 의 답</p>
+<p style="font-size:30px;line-height:1.4;color:#3F4B5C">비교 시뮬레이션 2 % 판정 한계 26/50/50/49/50/50/26 µm (비교 시뮬레이션 32/55/55/53/55/55/32). 비교 시뮬레이션이 안 다룬 CW lock-in 위상 경로는 가운데 깊이에서 34 µm 까지 낮춘다.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:40px;border:1px solid #D9DFE8;border-radius:16px">
+<p style="font-size:28px;font-weight:700;color:#1F3A5F">C단계 · 2000 s 포화 재현</p>
+<p style="font-size:30px;line-height:1.4;color:#3F4B5C">대류 경계 옵션 추가 (기본 off, 비트 보존·pytest 78개 통과). h = 12: 1 s 11.7 K, 끝 16.4 K, 90 % 9.8 s (비교 시뮬레이션 11.9 K, 16.3 K, 8 s).</p>
+</div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">2 / 12 · 수치는 보고서 4–6절, 전체 케이스는 results/client_crosscheck/*.csv</p>
+<aside>네 가지 메시지입니다. 재현된다, 차이는 void 형상 쪽, 지도도 재현되며 lock-in 경로가 CW 한계를 낮춘다, 포화도 맞다.</aside>
+</section>

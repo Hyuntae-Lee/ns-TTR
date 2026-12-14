@@ -1,0 +1,27 @@
+<section id="conclusion" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">결론과 비교 시뮬레이션 측에 확인할 것</h2>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:36px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#C8552B">결론</h3>
+<ul style="font-size:27px;line-height:1.45;color:#3F4B5C">
+<li>비교 시뮬레이션의 네 구성 결과는 독립 코어로 재현된다: 12개 수치, 크기 한계표, 2000 s 포화표 모두 같은 부호·자리수.</li>
+<li>우리가 1.3–1.5배 큰 체계적 차이는 void 형상·격자 쪽이 유력하다 — 비교 시뮬레이션의 void 모델링을 확인하면 닫힌다.</li>
+<li>비교 시뮬레이션이 쓰지 않은 CW lock-in 위상·k_eff 경로는 가운데 깊이에서 34 µm 까지 찾는다. 펄스(면 근처)와 합치면 두께 전체 34–40 µm.</li>
+<li>솔버 기본 동작은 바뀌지 않았다. 커밋 전 검토 요청.</li>
+</ul>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:14px;background:#FFFFFF;padding:36px;border:1px solid #D9DFE8;border-radius:16px">
+<h3 style="font-size:32px;font-weight:700;color:#1F3A5F">확인 요청 [괄호 = 이 검증의 가정]</h3>
+<ul style="font-size:27px;line-height:1.45;color:#3F4B5C">
+<li>void 단면 형상과 격자 [직각 원판, 두께 8셀 이상] — 1순위 차이 원인</li>
+<li>void 깊이의 정의 [중심] — 윗면이면 20 µm 항목 20–25 % 감소</li>
+<li>모양 비교의 정의와 시간창 [펄스 최고점 1, CW 창 끝값, t ≥ 10 µs] — ① 20 µm 의 2 % 판정이 갈림</li>
+<li>펌프 프로파일 [가우시안 5 µm], 유리 ρ·c_p [소다라임] — 2 % 미만</li>
+<li>'흡수 10 mW / 0.1 W' = 구리에 들어간 파워 [예]; 비아 배열판의 평균 물성 (미수행)</li>
+</ul>
+</div>
+</div>
+<p style="font-size:26px;line-height:1.4;color:#3F4B5C;width:1664px">보고서: results/client_crosscheck/report/client_crosscheck_report.docx (14쪽, PDF 동봉). 스크립트 studies/client_crosscheck*.py, 케이스 캐시 results/client_crosscheck/{cases, phaseB, phaseC}. 다시 실행하면 완료된 케이스는 재계산하지 않는다.</p>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">12 / 12 · ns-TTR Simulator · 2026-10-29</p>
+<aside>마무리입니다. 재현된다는 결론과 함께, 남은 차이를 닫기 위해 비교 시뮬레이션 측에 물을 다섯 가지를 가정과 함께 제시합니다.</aside>
+</section>

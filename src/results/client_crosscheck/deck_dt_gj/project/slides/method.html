@@ -1,0 +1,26 @@
+<section id="method" data-transition="fade" style="background:#EAEEF3;color:#1A1F26;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<p style="font-size:24px;font-weight:500;color:#1F6FB2;letter-spacing:2px">조건과 방법 · DT 시뮬레이터</p>
+<h2 style="font-size:56px;font-weight:700;line-height:1.2">DT: 2-D 축대칭 유한체적 코어, 해석해로 검증, 기준은 케이스마다 같은 격자로 재계산</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;padding:30px 36px;border:1px solid #CBD3DC;border-radius:14px">
+<h3 style="font-size:30px;font-weight:700;color:#14213D">수치 방법</h3>
+<p style="font-size:25px;line-height:1.5;color:#3A4654">(r, z) 유한체적, Crank–Nicolson 시간 적분 (소스 불연속 뒤 Rannacher 감쇠), 직접 풀이. 표면층·void 영역·반대면층은 Δz 2.5 µm 균일, 나머지는 기하급수 격자.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;padding:30px 36px;border:1px solid #CBD3DC;border-radius:14px">
+<h3 style="font-size:30px;font-weight:700;color:#14213D">투과 모드</h3>
+<p style="font-size:25px;line-height:1.5;color:#3A4654">펌프 z = 0, 프로브 양면, 반대면 단열(공기). CW 스텝과 같은 기하의 단일 사각 펄스(100 µs) 빌더. 어떤 레이저 모드든 반대면을 기록하므로 솔버 변경 없음.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;padding:30px 36px;border:1px solid #CBD3DC;border-radius:14px">
+<h3 style="font-size:30px;font-weight:700;color:#14213D">검증</h3>
+<p style="font-size:25px;line-height:1.5;color:#3A4654">단열 구리 막대의 반대면 응답을 Carslaw–Jaeger 슬랩 해와 비교: 열 도착 뒤 RMS &lt; 2 %, 에너지 보존 &lt; 1e-6, 반상승 시각 0.30–0.42 ms (Parker). 테스트로 고정.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;padding:30px 36px;border:1px solid #CBD3DC;border-radius:14px">
+<h3 style="font-size:30px;font-weight:700;color:#14213D">기준(void 없음)의 취급</h3>
+<p style="font-size:25px;line-height:1.5;color:#3A4654">케이스마다 같은 격자로 기준을 다시 계산. 다른 격자의 기준은 t = 0 부터 이산화 오프셋을 가져 작은 void 신호를 덮는다. 에너지 오차 &lt; 1e-9.</p>
+</div>
+</div>
+<p style="font-size:24px;color:#6B7682">A단계 규모: CW 10686 셀 / 219 스텝, 펄스 17472 셀 / 3930 스텝, 외곽 껍질 반경 449 µm. 22 런(기본 6 + 민감도 16), 총 5 분.</p>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6B7682">DT vs GJ 교차 비교 · 2026-11-02</p>
+<p style="position:absolute;right:128px;bottom:64px;font-size:24px;color:#6B7682">7</p>
+<aside>GJ 의 수치 방법은 덱에 상세히 나와 있지 않다. 이 슬라이드는 DT 쪽의 방법만 적는다.</aside>
+</section>

@@ -1,0 +1,17 @@
+<section id="a-table" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:32px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">A단계: 비교 시뮬레이션 수치표 12항목이 모두 같은 부호·자리수</h2>
+<table style="font-size:25px;color:#1A2433">
+<tr style="background:#E6ECF4"><th style="width:20%">구성</th><th style="width:9%">깊이 [µm]</th><th style="width:19%">높이 비교, 우리 [%]</th><th style="width:19%">높이 비교, 비교 시뮬레이션 [%]</th><th style="width:12%">모양, 우리 [%]</th><th style="width:12%">모양, 비교 시뮬레이션 [%]</th><th style="width:9%">판정</th></tr>
+<tr><td>① CW · 같은 면</td><td>20</td><td>+14.3 @ 0.06 ms</td><td>+11 @ 0.06 ms</td><td>2.9</td><td>1.6</td><td style="color:#2A7F62">일치</td></tr>
+<tr style="background:#F3F5F8"><td>① CW · 같은 면</td><td>250 / 480</td><td>+1.1 / +0.1</td><td>+0.8 / +0.1</td><td>0.2 / 0.0</td><td>0.2 / 0.0</td><td style="color:#2A7F62">일치</td></tr>
+<tr><td>② CW · 반대 면</td><td>20 / 480</td><td>+0.1 @ 1 ms</td><td>≤ 0.1</td><td>0.1</td><td>0.0</td><td style="color:#2A7F62">≈ 0</td></tr>
+<tr style="background:#F3F5F8"><td>② CW · 반대 면</td><td>250</td><td>−5.4 @ 1 ms (최대 −5.4)</td><td>−4 @ 1 ms (최대 −4.5)</td><td>0.5</td><td>0.2</td><td style="color:#2A7F62">일치</td></tr>
+<tr><td>③ 펄스 · 같은 면</td><td>20</td><td>펄스 중 +14, 끈 직후 +48</td><td>펄스 중 +11, 끈 직후 +36</td><td>8.4</td><td>6.5</td><td style="color:#2A7F62">일치</td></tr>
+<tr style="background:#F3F5F8"><td>③ 펄스 · 같은 면</td><td>250 / 480</td><td>+4.1 @ 0.5 ms / +0.1</td><td>+3 @ 0.5 ms / 0.1</td><td>0.2 / 0.0</td><td>0.2 / –</td><td style="color:#2A7F62">일치</td></tr>
+<tr><td>④ 펄스 · 반대 면</td><td>20 / 480</td><td>초반 −7.2</td><td>초반 −7</td><td>1.0</td><td>0.8</td><td style="color:#2A7F62">일치</td></tr>
+<tr style="background:#F3F5F8"><td>④ 펄스 · 반대 면</td><td>250</td><td>초반 −17, 최고점 −3.3</td><td>초반 −14, 최고점 −2</td><td>4.2</td><td>3.0</td><td style="color:#2A7F62">일치</td></tr>
+</table>
+<p style="font-size:27px;line-height:1.4;color:#3F4B5C;width:1664px">비교 시뮬레이션 수치는 덱 18장(요약표)과 20–23장(곡선 설명)에서 읽은 값. ④ 의 모양 차 최대 시각 0.35 ms (비교 시뮬레이션 ≈ 0.3 ms, 깊이 무관) 와 반대면의 z-대칭 (20 µm 과 480 µm 가 같은 값) 도 재현된다. 유일한 판정선 불일치는 ① 20 µm 의 모양 2.9 % vs 1.6 % — CW 모양 비교의 정의 확인이 필요하다.</p>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">6 / 12 · 지름 60 µm 원판 · 전체 표는 보고서 4.1절</p>
+<aside>표의 모든 행이 일치입니다. 비교 시뮬레이션이 시각을 적은 항목은 그 시각의 값끼리, 아니면 측정 가능한 구간의 최대값끼리 비교했습니다.</aside>
+</section>

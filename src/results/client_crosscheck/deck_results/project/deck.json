@@ -1,0 +1,17 @@
+{
+  "v": 4,
+  "createdOnFiles": {"v": 1, "at": "2026-10-30T09:30:00Z"},
+  "lists": "css",
+  "title": "TTR(CW) Void 검출 시뮬레이션 결과",
+  "order": ["cover", "summary", "configs", "conditions", "model", "r-baseline", "r-disc60", "r-curves", "r-map", "r-sensitivity", "r-saturation", "conclusion"],
+  "sections": {
+    "intro": {"description": "측정 구성, 판정 지표, 시뮬레이션 조건과 모델", "start": "cover"},
+    "results-ms": {"description": "ms 영역 결과: 기준 via 응답, 지름 60 µm 원판의 네 구성, 곡선", "start": "r-baseline"},
+    "results-map": {"description": "크기·깊이 지도와 민감도", "start": "r-map"},
+    "results-long": {"description": "2000 s 포화와 결론", "start": "r-saturation"}
+  },
+  "faces": {
+    "noto-sans-kr": {"family": "Noto Sans KR", "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"}
+  },
+  "designSystems": []
+}

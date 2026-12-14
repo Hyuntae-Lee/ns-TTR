@@ -1,0 +1,17 @@
+<section id="conditions" data-transition="fade" style="background:#FBFBF8;color:#1A2433;font-family:'Noto Sans KR', 'Malgun Gothic', sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:36px">
+<h2 style="font-size:64px;font-weight:700;line-height:1.15">시뮬레이션 조건</h2>
+<table style="font-size:27px;color:#1A2433">
+<tr style="background:#E6ECF4"><th style="width:18%">항목</th><th style="width:50%">값</th><th style="width:32%">비고</th></tr>
+<tr><td>비아</td><td>구리 ⌀80 × 500 µm, k 400 W/mK, ρ 8960 kg/m³, c_p 385 J/kgK</td><td>α 1.16e-4 m²/s</td></tr>
+<tr style="background:#F3F5F8"><td>유리</td><td>k 1.1 W/mK, ρ 2500, c_p 840 (소다라임)</td><td>α 5.2e-7 m²/s; fused silica ρc 와 차이 &lt; 2 %</td></tr>
+<tr><td>펌프</td><td>가우시안 1/e² 반경 5 µm, 흡수 10 mW (CW) / 0.1 W × 100 µs = 10 µJ (펄스)</td><td>플랫 5 µm 와 차이 &lt; 2 %</td></tr>
+<tr style="background:#F3F5F8"><td>프로브</td><td>1/e² 반경 4 µm, 양면; ΔR/R = 1.5e-4 /K</td><td>비율 지표에는 영향 없음</td></tr>
+<tr><td>void</td><td>축 위 원기둥(상자 단면), 두께 10 µm, 지름 10–60 µm, 중심 깊이 20–480 µm, k 0.026 (공기)</td><td>타원 단면이면 효과 20–25 % 감소</td></tr>
+<tr style="background:#F3F5F8"><td>경계 (≤ 20 ms)</td><td>양면 단열, 외곽 단열 껍질 (자동 반경 ≈ 450 µm)</td><td>20 ms 안에서는 대류와 같다</td></tr>
+<tr><td>경계 (2000 s)</td><td>유리판 반지름 50 mm, 양면·가장자리 대류 h 6 / 12 / 24 W/m²K, 주변 고정</td><td>이번에 추가한 솔버 옵션</td></tr>
+<tr style="background:#F3F5F8"><td>격자·시간</td><td>Δz 2.5 µm (void 두께 8셀 이상), 펄스 중 Δt 27 ns 일정, 이후 5 %/스텝 성장</td><td>CW 1만 셀 · 펄스 1.7만 셀</td></tr>
+</table>
+<p style="font-size:27px;line-height:1.4;color:#3F4B5C;width:1664px">기준(void 없는 via)은 케이스마다 같은 격자로 다시 계산한다. 다른 격자의 기준은 t = 0 부터 이산화 오프셋을 가져 작은 void 신호를 덮는다. 에너지 수지 오차 &lt; 1e-9.</p>
+<p style="position:absolute;left:128px;bottom:64px;font-size:24px;color:#6A7179">4 / 12</p>
+<aside>조건 표입니다. 유리 ρc 와 펌프 프로파일은 결과에 거의 영향이 없고, void 단면 형상과 깊이 정의는 20 % 수준으로 영향이 있어 민감도 장에서 따로 보입니다.</aside>
+</section>

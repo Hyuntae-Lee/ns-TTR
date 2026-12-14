@@ -1,0 +1,17 @@
+{
+  "v": 4,
+  "createdOnFiles": {"v": 1, "at": "2026-10-29T18:30:00Z"},
+  "lists": "css",
+  "title": "TTR(CW) Void 검출 시뮬레이션 결과 - 비교",
+  "order": ["cover", "summary", "background", "conditions", "method", "a-table", "a-curves", "a-sensitivity", "b-map", "b-lockin", "c-saturation", "conclusion"],
+  "sections": {
+    "intro": {"description": "비교 시뮬레이션 덱의 네 구성과 이 검증의 목적, 조건, 방법", "start": "cover"},
+    "phase-a": {"description": "A단계: 비교 시뮬레이션 수치표 12항목의 재현과 차이의 원인", "start": "a-table"},
+    "phase-b": {"description": "B단계: 크기·깊이 지도와 lock-in 위상 경로의 답", "start": "b-map"},
+    "phase-c": {"description": "C단계: 2000 s 포화 재현과 결론, 확인 사항", "start": "c-saturation"}
+  },
+  "faces": {
+    "noto-sans-kr": {"family": "Noto Sans KR", "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"}
+  },
+  "designSystems": []
+}

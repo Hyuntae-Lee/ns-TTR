@@ -1,0 +1,7 @@
+h6_base: 2 s, 8686 cells, 456 steps | pump 1 s 11.70 K, end 17.37 K (67 % at 1 s), t90 18 s, t99 121 s | far end 14.82 K | E_out/E_in 0.956 | err -2.0e-11
+h12_base: 2 s, 8686 cells, 456 steps | pump 1 s 11.68 K, end 16.36 K (71 % at 1 s), t90 9.84 s, t99 62.1 s | far end 13.82 K | E_out/E_in 0.978 | err -1.5e-11
+h24_base: 2 s, 8686 cells, 456 steps | pump 1 s 11.65 K, end 15.36 K (76 % at 1 s), t90 5.38 s, t99 32 s | far end 12.82 K | E_out/E_in 0.989 | err -9.4e-12
+h12_base_g1.1: time-step check, end 16.364 K vs 16.364 K
+h12_z20: 6 s | pump max +14.33 %, end +1.70 % | far max +0.09 %, end -0.05 %
+h12_z250: 10 s | pump max +1.05 %, end +0.21 % | far max -1.80 %, end -0.25 %
+done -> D:\projects\ns-TTR Simulator\git\src\results\client_crosscheck\phaseC\summary.md
