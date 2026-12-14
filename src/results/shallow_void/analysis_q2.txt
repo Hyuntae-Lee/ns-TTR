@@ -1,0 +1,183 @@
+== tau_half band -> depth range of every library case with max r >= limit (5/4)
+1e-5 (0, 0.15) n 65 on-axis depth [1] [3] off-axis [2] [2] nearest 1-3 (10-90 %: 1-3)
+1e-5 (0.15, 0.5) n 43 on-axis depth [2] [7] off-axis [2] [5] nearest 2-7 (10-90 %: 3-7)
+1e-5 (0.5, 1.2) n 26 on-axis depth [5] [10] off-axis [2] [10] nearest 5-10 (10-90 %: 5-10)
+1e-5 (1.2, 4) n 23 on-axis depth [7] [20] off-axis [2] [10] nearest 7-20 (10-90 %: 10-15)
+1e-5 (4, 9) n 8 on-axis depth [10] [20] off-axis [20] [20] nearest 10-20 (10-90 %: 14-20)
+1e-5 (9, 20) n 5 on-axis depth [15] [30] off-axis [] [] nearest 15-30 (10-90 %: 17-30)
+1e-5 (20, 40) n 10 on-axis depth [15] [50] off-axis [] [] nearest 15-50 (10-90 %: 20-41)
+1e-5 (40, 200) n 10 on-axis depth [30] [60] off-axis [] [] nearest 30-60 (10-90 %: 39-60)
+1e-6 (0, 0.15) n 66 on-axis depth [1] [3] off-axis [2] [2] nearest 1-3 (10-90 %: 1-3)
+1e-6 (0.15, 0.5) n 55 on-axis depth [2] [10] off-axis [2] [5] nearest 2-10 (10-90 %: 3-7)
+1e-6 (0.5, 1.2) n 39 on-axis depth [5] [15] off-axis [2] [10] nearest 5-15 (10-90 %: 6-11)
+1e-6 (1.2, 4) n 48 on-axis depth [7] [20] off-axis [2] [20] nearest 7-21 (10-90 %: 10-20)
+1e-6 (4, 9) n 19 on-axis depth [10] [20] off-axis [5] [20] nearest 10-24 (10-90 %: 15-22)
+1e-6 (9, 20) n 20 on-axis depth [15] [30] off-axis [20] [30] nearest 15-32 (10-90 %: 20-30)
+1e-6 (20, 40) n 36 on-axis depth [15] [50] off-axis [30] [45] nearest 15-50 (10-90 %: 30-50)
+1e-6 (40, 200) n 23 on-axis depth [30] [60] off-axis [] [] nearest 30-60 (10-90 %: 40-60)
+== on-axis: depth 90 % range, sphere known / shape unknown (9 widths), noise sigma
+0.07% d2 D5 sphere: sphere-lib 2.0 [1.9-2.0] | any-shape 2.0 [1.9-2.0]
+0.07% d2 D5 flat: sphere-lib 1.6 [1.6-1.7] | any-shape 2.0 [2.0-2.0]
+0.07% d2 D5 tall: sphere-lib 2.7 [2.6-3.0] | any-shape 2.0 [1.7-2.7]
+0.07% d5 D7 sphere: sphere-lib 5.0 [4.6-5.2] | any-shape 5.2 [4.6-5.7]
+0.07% d5 D7 flat: sphere-lib 4.2 [4.1-4.3] | any-shape 5.0 [4.7-5.0]
+0.07% d5 D7 tall: sphere-lib 6.1 [5.2-7.1] | any-shape 5.3 [3.9-7.2]
+0.07% d5 D14 sphere: sphere-lib 5.0 [4.8-5.1] | any-shape 5.0 [4.8-5.1]
+0.07% d5 D14 flat: sphere-lib 4.3 [4.2-4.3] | any-shape 5.0 [4.9-5.0]
+0.07% d5 D14 tall: sphere-lib 6.1 [5.8-6.7] | any-shape 4.9 [4.5-5.8]
+0.07% d10 D10 sphere: sphere-lib 9.8 [8.6-10.8] | any-shape 9.9 [7.3-11.6]
+0.07% d10 D10 flat: sphere-lib 8.5 [8.2-8.8] | any-shape 9.5 [8.4-10.2]
+0.0007 10 10 tall not detected
+0.07% d10 D20 sphere: sphere-lib 10.0 [9.5-10.3] | any-shape 10.1 [9.5-11.1]
+0.07% d10 D20 flat: sphere-lib 7.8 [7.8-7.8] | any-shape 10.0 [9.9-10.1]
+0.07% d10 D20 tall: sphere-lib 14.3 [12.2-16.0] | any-shape 10.6 [8.7-15.7]
+0.07% d15 D20 sphere: sphere-lib 14.6 [13.5-15.8] | any-shape 15.6 [13.9-18.5]
+0.07% d15 D20 flat: sphere-lib 11.8 [11.5-11.9] | any-shape 14.8 [14.3-15.4]
+0.07% d15 D20 tall: sphere-lib 21.3 [17.6-27.8] | any-shape 18.7 [12.9-29.1]
+0.07% d20 D20 sphere: sphere-lib 19.7 [17.4-21.9] | any-shape 20.7 [13.6-26.1]
+0.07% d20 D20 flat: sphere-lib 16.2 [15.5-16.8] | any-shape 19.5 [16.1-20.4]
+0.07% d20 D20 tall: sphere-lib 29.1 [21.0-44.2] | any-shape 28.5 [17.2-45.5]
+0.07% d30 D20 sphere: sphere-lib 35.2 [26.1-47.8] | any-shape 28.9 [17.5-44.2]
+0.07% d30 D20 flat: sphere-lib 25.0 [22.6-28.3] | any-shape 28.3 [23.3-33.3]
+0.07% d30 D20 tall: sphere-lib 32.3 [18.1-53.1] | any-shape 36.4 [19.6-56.3]
+0.07% d40 D28 sphere: sphere-lib 36.0 [31.7-41.9] | any-shape 40.3 [30.1-53.0]
+0.07% d40 D28 flat: sphere-lib 22.3 [21.9-23.4] | any-shape 38.2 [35.3-41.1]
+0.07% d40 D28 tall: sphere-lib 50.1 [37.1-58.5] | any-shape 46.1 [27.8-58.4]
+0.07% d50 D28 sphere: sphere-lib 45.4 [37.3-55.1] | any-shape 46.5 [25.6-57.7]
+0.07% d50 D28 flat: sphere-lib 27.4 [25.9-30.1] | any-shape 47.6 [44.2-51.5]
+0.07% d50 D28 tall: sphere-lib 48.8 [34.2-58.6] | any-shape 47.4 [29.4-58.6]
+0.20% d2 D5 sphere: sphere-lib 1.9 [1.8-2.0] | any-shape 2.0 [1.8-2.4]
+0.20% d2 D5 flat: sphere-lib 1.6 [1.6-1.6] | any-shape 2.0 [1.9-2.0]
+0.20% d2 D5 tall: sphere-lib 2.8 [2.6-3.3] | any-shape 2.0 [1.5-3.1]
+0.20% d5 D7 sphere: sphere-lib 4.7 [4.1-5.4] | any-shape 4.5 [3.3-5.8]
+0.20% d5 D7 flat: sphere-lib 4.1 [3.9-4.3] | any-shape 4.8 [4.0-5.2]
+0.002 5 7 tall not detected
+0.20% d5 D14 sphere: sphere-lib 4.9 [4.7-5.1] | any-shape 5.0 [4.6-5.6]
+0.20% d5 D14 flat: sphere-lib 4.2 [4.2-4.3] | any-shape 5.0 [4.9-5.1]
+0.20% d5 D14 tall: sphere-lib 6.4 [5.2-7.5] | any-shape 5.1 [3.7-7.3]
+0.20% d10 D10 sphere: sphere-lib 8.9 [6.7-11.7] | any-shape 9.4 [6.2-14.9]
+0.20% d10 D10 flat: sphere-lib 8.3 [7.6-9.2] | any-shape 8.9 [7.7-10.3]
+0.002 10 10 tall not detected
+0.20% d10 D20 sphere: sphere-lib 10.1 [9.0-10.7] | any-shape 10.4 [9.0-11.9]
+0.20% d10 D20 flat: sphere-lib 7.5 [7.5-7.5] | any-shape 9.8 [9.5-10.1]
+0.20% d10 D20 tall: sphere-lib 15.1 [9.2-20.4] | any-shape 12.9 [8.0-20.9]
+0.20% d15 D20 sphere: sphere-lib 14.5 [12.0-17.6] | any-shape 13.9 [8.5-19.3]
+0.20% d15 D20 flat: sphere-lib 11.6 [11.0-11.9] | any-shape 14.6 [11.4-15.5]
+0.002 15 20 tall not detected
+0.20% d20 D20 sphere: sphere-lib 19.8 [13.1-29.8] | any-shape 17.5 [10.2-30.5]
+0.20% d20 D20 flat: sphere-lib 16.0 [14.3-17.5] | any-shape 18.8 [14.8-21.6]
+0.002 20 20 tall not detected
+0.002 30 20 sphere not detected
+0.20% d30 D20 flat: sphere-lib 23.0 [17.6-31.8] | any-shape 25.9 [13.4-38.0]
+0.002 30 20 tall not detected
+0.20% d40 D28 sphere: sphere-lib 31.7 [18.5-49.7] | any-shape 32.1 [14.3-54.8]
+0.20% d40 D28 flat: sphere-lib 22.3 [20.3-25.4] | any-shape 35.5 [31.8-41.9]
+0.002 40 28 tall not detected
+0.20% d50 D28 sphere: sphere-lib 36.2 [18.8-55.5] | any-shape 31.4 [13.3-54.6]
+0.20% d50 D28 flat: sphere-lib 26.7 [22.5-32.6] | any-shape 42.8 [32.3-55.1]
+0.002 50 28 tall not detected
+0.70% d2 D5 sphere: sphere-lib 1.9 [1.6-2.3] | any-shape 2.0 [1.3-2.7]
+0.70% d2 D5 flat: sphere-lib 1.5 [1.4-1.6] | any-shape 1.9 [1.5-2.0]
+0.007 2 5 tall not detected
+0.70% d5 D7 sphere: sphere-lib 4.4 [2.8-7.2] | any-shape 4.7 [2.5-7.6]
+0.70% d5 D7 flat: sphere-lib 4.2 [3.6-4.8] | any-shape 4.4 [3.7-5.4]
+0.007 5 7 tall not detected
+0.70% d5 D14 sphere: sphere-lib 4.8 [4.0-5.6] | any-shape 5.4 [4.1-6.2]
+0.70% d5 D14 flat: sphere-lib 4.1 [3.9-4.2] | any-shape 4.8 [4.2-5.1]
+0.007 5 14 tall not detected
+0.007 10 10 sphere not detected
+0.70% d10 D10 flat: sphere-lib 8.4 [6.3-11.2] | any-shape 7.1 [4.2-11.9]
+0.007 10 10 tall not detected
+0.70% d10 D20 sphere: sphere-lib 10.3 [7.7-12.5] | any-shape 10.7 [6.0-14.9]
+0.70% d10 D20 flat: sphere-lib 7.4 [7.0-7.7] | any-shape 10.2 [8.9-11.0]
+0.007 10 20 tall not detected
+0.007 15 20 sphere not detected
+0.70% d15 D20 flat: sphere-lib 10.6 [8.5-12.1] | any-shape 13.7 [10.0-18.0]
+0.007 15 20 tall not detected
+0.007 20 20 sphere not detected
+0.007 20 20 flat not detected
+0.007 20 20 tall not detected
+0.007 30 20 sphere not detected
+0.007 30 20 flat not detected
+0.007 30 20 tall not detected
+0.007 40 28 sphere not detected
+0.007 40 28 flat not detected
+0.007 40 28 tall not detected
+0.007 50 28 sphere not detected
+0.007 50 28 flat not detected
+0.007 50 28 tall not detected
+== blind, shape-marginalised
+9 widths sg 0.07% 1 beam: n 19 | zone5 53% (±1 74%) zone3 61% | depth x1.86/2.78 in90 83% | nearest x1.22/1.60 | D x1.13/1.30 | lat 16.2/20.8 shape 41%
+9 widths sg 0.07% 3 beams: n 22 | zone5 58% (±1 90%) zone3 75% | depth x1.43/1.92 in90 67% | nearest x1.16/1.46 | D x1.15/1.26 | lat 5.3/8.8 shape 49%
+9 widths sg 0.07% 5 beams: n 24 | zone5 70% (±1 100%) zone3 89% | depth x1.45/2.03 in90 53% | nearest x1.20/1.38 | D x1.13/1.28 | lat 3.0/4.9 shape 56%
+9 widths sg 0.20% 1 beam: n 6 | zone5 50% (±1 67%) zone3 67% | depth x1.65/2.61 in90 79% | nearest x1.54/1.92 | D x1.09/1.28 | lat 13.5/20.7 shape 67%
+9 widths sg 0.20% 3 beams: n 11 | zone5 57% (±1 82%) zone3 61% | depth x1.51/2.37 in90 64% | nearest x1.19/1.73 | D x1.15/1.28 | lat 4.4/9.0 shape 55%
+9 widths sg 0.20% 5 beams: n 16 | zone5 62% (±1 97%) zone3 81% | depth x1.67/2.23 in90 52% | nearest x1.14/1.45 | D x1.21/1.31 | lat 3.3/5.3 shape 59%
+5 beams spheres: n 7 | zone5 82% (±1 100%) zone3 75% | depth x1.23/1.56 in90 82% | nearest x1.10/1.22 | D x1.07/1.22 | lat 2.6/5.5 shape 50%
+5 beams flat: n 9 | zone5 69% (±1 100%) zone3 86% | depth x1.55/2.07 in90 8% | nearest x1.18/1.31 | D x1.17/1.28 | lat 3.0/4.4 shape 56%
+5 beams tall: n 8 | zone5 69% (±1 100%) zone3 94% | depth x1.57/1.99 in90 72% | nearest x1.37/1.61 | D x1.14/1.19 | lat 2.4/4.7 shape 44%
+widths all 1 beam sg .07%: n 19 | zone5 51% (±1 75%) zone3 63% | depth x1.80/2.71 in90 86% | nearest x1.18/1.59 | D x1.13/1.26 | lat 16.3/21.0 shape 43%
+widths all 5 beams sg .07%: n 24 | zone5 73% (±1 100%) zone3 85% | depth x1.43/1.89 in90 46% | nearest x1.19/1.44 | D x1.15/1.24 | lat 2.4/3.6 shape 52%
+widths 9 1 beam sg .07%: n 19 | zone5 51% (±1 74%) zone3 59% | depth x1.76/2.65 in90 88% | nearest x1.18/1.59 | D x1.16/1.34 | lat 16.1/20.9 shape 37%
+widths 9 5 beams sg .07%: n 24 | zone5 68% (±1 99%) zone3 84% | depth x1.49/2.03 in90 54% | nearest x1.18/1.42 | D x1.15/1.28 | lat 2.7/5.1 shape 58%
+widths 7 1 beam sg .07%: n 19 | zone5 46% (±1 68%) zone3 58% | depth x1.83/2.80 in90 86% | nearest x1.22/1.59 | D x1.18/1.32 | lat 16.2/20.8 shape 45%
+widths 7 5 beams sg .07%: n 24 | zone5 68% (±1 99%) zone3 84% | depth x1.46/2.03 in90 54% | nearest x1.19/1.42 | D x1.13/1.27 | lat 2.8/5.9 shape 51%
+widths 6 1 beam sg .07%: n 19 | zone5 55% (±1 78%) zone3 64% | depth x1.93/2.73 in90 89% | nearest x1.21/1.61 | D x1.15/1.30 | lat 16.1/21.0 shape 37%
+widths 6 5 beams sg .07%: n 24 | zone5 66% (±1 100%) zone3 81% | depth x1.45/2.04 in90 51% | nearest x1.19/1.52 | D x1.11/1.26 | lat 2.8/6.0 shape 48%
+widths 5 1 beam sg .07%: n 19 | zone5 51% (±1 75%) zone3 62% | depth x1.89/2.57 in90 88% | nearest x1.19/1.59 | D x1.17/1.39 | lat 16.2/20.9 shape 42%
+widths 5 5 beams sg .07%: n 24 | zone5 72% (±1 100%) zone3 86% | depth x1.45/1.89 in90 54% | nearest x1.18/1.37 | D x1.16/1.35 | lat 2.8/5.3 shape 59%
+widths 4 1 beam sg .07%: n 19 | zone5 49% (±1 74%) zone3 61% | depth x1.79/2.93 in90 88% | nearest x1.31/1.65 | D x1.17/1.32 | lat 16.1/20.9 shape 50%
+widths 4 5 beams sg .07%: n 24 | zone5 73% (±1 99%) zone3 81% | depth x1.47/1.96 in90 56% | nearest x1.19/1.40 | D x1.16/1.29 | lat 3.1/5.4 shape 53%
+widths 3 1 beam sg .07%: n 19 | zone5 53% (±1 72%) zone3 62% | depth x1.92/2.60 in90 89% | nearest x1.22/1.61 | D x1.18/1.33 | lat 16.2/20.9 shape 38%
+widths 3 5 beams sg .07%: n 24 | zone5 64% (±1 99%) zone3 76% | depth x1.58/2.26 in90 58% | nearest x1.19/1.50 | D x1.15/1.28 | lat 3.0/6.1 shape 52%
+widths 2 1 beam sg .07%: n 17 | zone5 43% (±1 71%) zone3 54% | depth x1.45/2.73 in90 93% | nearest x1.38/1.71 | D x1.24/1.35 | lat 16.0/20.7 shape 47%
+widths 2 5 beams sg .07%: n 24 | zone5 61% (±1 99%) zone3 78% | depth x1.55/2.24 in90 54% | nearest x1.22/1.54 | D x1.16/1.35 | lat 3.3/6.5 shape 48%
+widths 1 1 beam sg .07%: n 16 | zone5 44% (±1 62%) zone3 50% | depth x1.90/3.79 in90 94% | nearest x1.45/2.10 | D x1.16/1.37 | lat 15.5/20.8 shape 48%
+widths 1 5 beams sg .07%: n 23 | zone5 50% (±1 88%) zone3 67% | depth x1.85/2.56 in90 60% | nearest x1.30/1.68 | D x1.19/1.47 | lat 4.4/6.7 shape 50%
+widths report5 1 beam sg .07%: n 19 | zone5 50% (±1 71%) zone3 61% | depth x1.85/2.51 in90 89% | nearest x1.28/1.56 | D x1.16/1.38 | lat 16.2/20.9 shape 50%
+widths report5 5 beams sg .07%: n 24 | zone5 66% (±1 98%) zone3 86% | depth x1.50/2.00 in90 57% | nearest x1.18/1.41 | D x1.14/1.28 | lat 3.2/5.4 shape 58%
+  2 tall D6.81 d2.44 rho7 -> d 4.5 [2.4-9.9] near 5->6 D 11.1 lat 0.5
+  5 flat D10.52 d4.69 rho21 -> d 2.3 [1.8-4.1] near 17->19 D 8.4 lat 2.7
+  6 flat D13.57 d9.43 rho19 -> d 5.6 [2.9-7.8] near 16->17 D 12.0 lat 2.6
+  7 tall D15.19 d12.54 rho18 -> d 16.2 [8.4-27.8] near 16->22 D 14.2 lat 6.4
+  8 tall D7.56 d5.69 rho19 -> d 4.9 [1.5-11.8] near 16->19 D 8.0 lat 6.2
+  9 flat D20.22 d7.47 rho21 -> d 5.2 [4.2-5.2] near 13->11 D 16.6 lat 3.4
+  10 tall D20.78 d2.18 rho21 -> d 4.5 [3.1-7.9] near 11->15 D 20.3 lat 1.9
+  11 tall D9.02 d1.58 rho20 -> d 2.4 [1.4-4.0] near 16->15 D 10.3 lat 2.2
+  12 sphere D18.56 d2.02 rho24 -> d 3.3 [1.7-3.9] near 15->14 D 17.6 lat 1.6
+  13 sphere D13.57 d8.41 rho17 -> d 7.7 [4.1-11.2] near 13->16 D 14.8 lat 4.3
+  14 flat D20.01 d2.79 rho21 -> d 1.3 [1.3-1.3] near 11->3 D 19.7 lat 7.7
+  15 tall D16.41 d3.45 rho12 -> d 7.0 [4.2-10.3] near 5->10 D 13.9 lat 1.5
+  16 sphere D17.06 d28.97 rho5 -> d 29.6 [17.9-53.1] near 29->32 D 17.8 lat 3.6
+  17 sphere D8.66 d4.05 rho16 -> d 3.4 [1.2-5.4] near 12->13 D 8.9 lat 1.2
+  18 tall D16.49 d10.32 rho13 -> d 18.3 [11.5-21.6] near 12->20 D 13.0 lat 2.0
+  19 flat D22.06 d11.61 rho1 -> d 9.8 [9.8-10.0] near 12->10 D 22.4 lat 0.9
+  20 flat D15.85 d17.53 rho15 -> d 12.7 [10.2-14.7] near 19->15 D 19.6 lat 3.5
+  21 sphere D9.21 d11.18 rho18 -> d 6.8 [1.7-14.9] near 17->19 D 10.2 lat 3.8
+  22 flat D10.39 d6.35 rho20 -> d 1.6 [1.3-4.0] near 17->16 D 13.3 lat 2.0
+  23 sphere D11.21 d3.23 rho8 -> d 2.4 [2.4-2.4] near 4->2 D 22.2 lat 0.6
+  24 sphere D14.99 d23.48 rho19 -> d 16.4 [8.9-27.3] near 26->23 D 15.1 lat 1.9
+  27 flat D8.24 d16.55 rho4 -> d 13.0 [8.3-19.7] near 17->13 D 10.4 lat 1.8
+  28 flat D10.53 d15.17 rho16 -> d 11.5 [6.3-15.1] near 19->20 D 11.7 lat 6.2
+  29 tall D13.83 d2.83 rho19 -> d 4.9 [2.0-9.6] near 13->16 D 14.3 lat 2.4
+verbose 5: n 24 | zone5 75% (±1 100%) zone3 83% | depth x1.46/1.92 in90 50% | nearest x1.19/1.38 | D x1.11/1.26 | lat 2.3/4.0 shape 58%
+  2 tall D6.81 d2.44 rho7 -> d 2.5 [1.3-5.9] near 5->5 D 8.6 lat 7.9
+  5 flat D10.52 d4.69 rho21 -> d 3.5 [1.3-11.7] near 17->14 D 9.8 lat 21.0
+  6 flat D13.57 d9.43 rho19 -> d 4.8 [1.4-15.9] near 16->16 D 15.9 lat 19.2
+  9 flat D20.22 d7.47 rho21 -> d 3.9 [1.4-10.6] near 13->10 D 18.2 lat 21.1
+  10 tall D20.78 d2.18 rho21 -> d 7.2 [1.5-20.8] near 11->18 D 16.2 lat 21.0
+  12 sphere D18.56 d2.02 rho24 -> d 4.1 [1.4-14.0] near 15->15 D 15.1 lat 24.5
+  13 sphere D13.57 d8.41 rho17 -> d 5.5 [1.4-18.1] near 13->17 D 14.7 lat 16.9
+  14 flat D20.01 d2.79 rho21 -> d 2.8 [1.3-6.6] near 11->6 D 15.5 lat 20.7
+  15 tall D16.41 d3.45 rho12 -> d 3.8 [1.4-10.2] near 5->10 D 13.2 lat 11.9
+  16 sphere D17.06 d28.97 rho5 -> d 18.0 [2.2-48.7] near 29->24 D 16.7 lat 5.1
+  17 sphere D8.66 d4.05 rho16 -> d 4.3 [1.4-15.5] near 12->15 D 11.6 lat 16.2
+  18 tall D16.49 d10.32 rho13 -> d 7.3 [1.5-26.3] near 12->18 D 14.3 lat 13.3
+  19 flat D22.06 d11.61 rho1 -> d 4.4 [1.4-9.9] near 12->7 D 23.2 lat 1.7
+  20 flat D15.85 d17.53 rho15 -> d 4.9 [1.4-14.7] near 19->15 D 17.1 lat 14.9
+  22 flat D10.39 d6.35 rho20 -> d 5.1 [1.4-21.3] near 17->17 D 11.7 lat 20.4
+  23 sphere D11.21 d3.23 rho8 -> d 2.2 [1.3-4.5] near 4->4 D 11.9 lat 7.8
+  27 flat D8.24 d16.55 rho4 -> d 4.4 [1.4-14.9] near 17->15 D 13.3 lat 3.8
+  28 flat D10.53 d15.17 rho16 -> d 4.9 [1.4-20.6] near 19->16 D 11.8 lat 16.1
+  29 tall D13.83 d2.83 rho19 -> d 5.0 [1.4-19.4] near 13->16 D 12.3 lat 19.1
+verbose 1: n 19 | zone5 53% (±1 74%) zone3 63% | depth x1.61/2.82 in90 84% | nearest x1.22/1.59 | D x1.13/1.27 | lat 16.2/20.8 shape 42%

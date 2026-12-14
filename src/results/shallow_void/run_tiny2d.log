@@ -1,0 +1,12 @@
+tiny2d.jsonl: 216 cases, 216 to run
+  20/216  0.6 min, 0 failed
+  40/216  1.5 min, 0 failed
+  60/216  2.7 min, 0 failed
+  80/216  3.9 min, 0 failed
+  100/216  5.0 min, 0 failed
+  120/216  6.5 min, 0 failed
+  140/216  8.4 min, 0 failed
+  160/216  11.7 min, 0 failed
+  180/216  15.7 min, 0 failed
+  200/216  18.4 min, 0 failed
+  216/216  20.9 min, 0 failed

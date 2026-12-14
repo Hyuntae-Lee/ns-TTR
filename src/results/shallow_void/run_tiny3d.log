@@ -1,0 +1,11 @@
+shallowcheck.jsonl: 18 cases, 18 to run
+  18/18  0.2 min, 0 failed
+tiny3d.jsonl: 132 cases, 132 to run
+  20/132  29.2 min, 0 failed
+  40/132  62.2 min, 0 failed
+  60/132  99.5 min, 0 failed
+tiny3d.jsonl: 132 cases, 68 to run
+  20/68  39.4 min, 0 failed
+  40/68  87.9 min, 0 failed
+  60/68  148.3 min, 0 failed
+  68/68  171.3 min, 0 failed
