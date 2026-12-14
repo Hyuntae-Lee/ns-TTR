@@ -1,0 +1,50 @@
+[2d] standard: 148 steps, 8505 cells, worst peak deviation 0.304 % (same instant 0.160 %)
+   tau   0.01724 us  pump +0.250 (-0.160) % far -0.301 (+0.064) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.121 %  t_far_peak 0.741 ms
+   tau   0.06897 us  pump +0.289 (+0.009) % far -0.302 (+0.054) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.121 %  t_far_peak 0.741 ms
+   tau     0.431 us  pump +0.133 (+0.016) % far -0.300 (+0.046) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.121 %  t_far_peak 0.742 ms
+   tau     1.724 us  pump +0.067 (+0.008) % far -0.289 (+0.023) %  r_pump d/s +0.087/+0.090 %  r_far +0.120/+0.121 %  t_far_peak 0.743 ms
+   tau     6.897 us  pump +0.061 (+0.002) % far -0.246 (-0.001) %  r_pump d/s +0.948/+0.956 %  r_far +0.120/+0.121 %  t_far_peak 0.748 ms
+   tau     27.59 us  pump +0.096 (+0.003) % far -0.111 (+0.021) %  r_pump d/s +1.932/+1.938 %  r_far +0.120/+0.121 %  t_far_peak 0.769 ms
+   tau     172.4 us  pump +0.007 (+0.007) % far -0.079 (-0.029) %  r_pump d/s +2.228/+2.228 %  r_far +0.118/+0.121 %  t_far_peak 0.834 ms
+   tau     689.7 us  pump +0.005 (+0.005) % far +0.032 (+0.033) %  r_pump d/s +1.887/+1.887 %  r_far +0.108/+0.108 %  t_far_peak 1.208 ms
+   tau      2759 us  pump +0.008 (+0.008) % far +0.173 (+0.152) %  r_pump d/s +1.395/+1.395 %  r_far +0.059/+0.059 %  t_far_peak 3.061 ms
+[2d] growth1.05: 273 steps, 8505 cells, worst peak deviation 0.278 % (same instant 0.179 %)
+   tau   0.01724 us  pump +0.231 (-0.179) % far -0.040 (+0.000) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.118 %  t_far_peak 0.783 ms
+   tau   0.06897 us  pump +0.278 (+0.000) % far -0.041 (+0.005) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.118 %  t_far_peak 0.783 ms
+   tau     0.431 us  pump +0.123 (+0.006) % far -0.041 (+0.009) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.118 %  t_far_peak 0.783 ms
+   tau     1.724 us  pump +0.062 (+0.003) % far -0.037 (+0.014) %  r_pump d/s +0.087/+0.090 %  r_far +0.120/+0.119 %  t_far_peak 0.783 ms
+   tau     6.897 us  pump +0.061 (+0.001) % far -0.021 (+0.015) %  r_pump d/s +0.948/+0.956 %  r_far +0.120/+0.119 %  t_far_peak 0.783 ms
+   tau     27.59 us  pump +0.095 (+0.002) % far +0.004 (+0.004) %  r_pump d/s +1.932/+1.937 %  r_far +0.120/+0.120 %  t_far_peak 0.783 ms
+   tau     172.4 us  pump +0.003 (+0.003) % far +0.001 (-0.000) %  r_pump d/s +2.228/+2.228 %  r_far +0.118/+0.119 %  t_far_peak 0.859 ms
+   tau     689.7 us  pump +0.004 (+0.004) % far +0.014 (+0.015) %  r_pump d/s +1.887/+1.887 %  r_far +0.108/+0.108 %  t_far_peak 1.213 ms
+   tau      2759 us  pump +0.004 (+0.004) % far +0.168 (+0.152) %  r_pump d/s +1.395/+1.395 %  r_far +0.059/+0.059 %  t_far_peak 3.066 ms
+[2d] growth1.03: 431 steps, 8505 cells, worst peak deviation 0.274 % (same instant 0.183 %)
+   tau   0.01724 us  pump +0.227 (-0.183) % far -0.016 (-0.003) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.120 %  t_far_peak 0.761 ms
+   tau   0.06897 us  pump +0.274 (-0.003) % far -0.018 (-0.001) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.120 %  t_far_peak 0.761 ms
+   tau     0.431 us  pump +0.121 (+0.004) % far -0.018 (+0.001) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.120 %  t_far_peak 0.761 ms
+   tau     1.724 us  pump +0.061 (+0.002) % far -0.016 (+0.001) %  r_pump d/s +0.087/+0.090 %  r_far +0.120/+0.120 %  t_far_peak 0.763 ms
+   tau     6.897 us  pump +0.060 (+0.001) % far -0.006 (-0.004) %  r_pump d/s +0.948/+0.956 %  r_far +0.120/+0.120 %  t_far_peak 0.768 ms
+   tau     27.59 us  pump +0.094 (+0.001) % far -0.005 (-0.006) %  r_pump d/s +1.932/+1.937 %  r_far +0.120/+0.120 %  t_far_peak 0.782 ms
+   tau     172.4 us  pump +0.002 (+0.002) % far -0.003 (-0.004) %  r_pump d/s +2.228/+2.228 %  r_far +0.118/+0.119 %  t_far_peak 0.860 ms
+   tau     689.7 us  pump +0.003 (+0.003) % far +0.011 (+0.011) %  r_pump d/s +1.887/+1.887 %  r_far +0.108/+0.108 %  t_far_peak 1.209 ms
+   tau      2759 us  pump +0.003 (+0.003) % far +0.170 (+0.150) %  r_pump d/s +1.395/+1.395 %  r_far +0.059/+0.059 %  t_far_peak 3.060 ms
+[2d] dz_face_half: 148 steps, 10395 cells, worst peak deviation 0.304 % (same instant 0.382 %)
+   tau   0.01724 us  pump +0.028 (-0.382) % far -0.301 (+0.064) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.121 %  t_far_peak 0.741 ms
+   tau   0.06897 us  pump +0.173 (-0.107) % far -0.302 (+0.054) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.121 %  t_far_peak 0.741 ms
+   tau     0.431 us  pump +0.053 (-0.064) % far -0.300 (+0.046) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.121 %  t_far_peak 0.742 ms
+   tau     1.724 us  pump -0.004 (-0.063) % far -0.289 (+0.023) %  r_pump d/s +0.087/+0.089 %  r_far +0.120/+0.121 %  t_far_peak 0.743 ms
+   tau     6.897 us  pump -0.005 (-0.064) % far -0.246 (-0.001) %  r_pump d/s +0.948/+0.957 %  r_far +0.120/+0.121 %  t_far_peak 0.748 ms
+   tau     27.59 us  pump +0.037 (-0.056) % far -0.111 (+0.021) %  r_pump d/s +1.932/+1.939 %  r_far +0.120/+0.121 %  t_far_peak 0.769 ms
+   tau     172.4 us  pump -0.041 (-0.041) % far -0.079 (-0.029) %  r_pump d/s +2.228/+2.229 %  r_far +0.118/+0.121 %  t_far_peak 0.834 ms
+   tau     689.7 us  pump -0.033 (-0.033) % far +0.032 (+0.032) %  r_pump d/s +1.887/+1.888 %  r_far +0.108/+0.108 %  t_far_peak 1.208 ms
+   tau      2759 us  pump -0.020 (-0.020) % far +0.173 (+0.152) %  r_pump d/s +1.395/+1.395 %  r_far +0.059/+0.059 %  t_far_peak 3.061 ms
+[2d] dt0_0.5ns: 156 steps, 8505 cells, worst peak deviation 0.389 % (same instant 0.170 %)
+   tau   0.01724 us  pump +0.389 (-0.019) % far -0.249 (-0.096) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.117 %  t_far_peak 0.794 ms
+   tau   0.06897 us  pump +0.299 (+0.021) % far -0.251 (-0.086) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.117 %  t_far_peak 0.794 ms
+   tau     0.431 us  pump +0.133 (+0.016) % far -0.249 (-0.079) %  r_pump d/s +0.000/+0.000 %  r_far +0.119/+0.117 %  t_far_peak 0.794 ms
+   tau     1.724 us  pump +0.066 (+0.006) % far -0.243 (-0.063) %  r_pump d/s +0.087/+0.089 %  r_far +0.120/+0.117 %  t_far_peak 0.794 ms
+   tau     6.897 us  pump +0.062 (+0.002) % far -0.216 (-0.050) %  r_pump d/s +0.948/+0.956 %  r_far +0.120/+0.118 %  t_far_peak 0.794 ms
+   tau     27.59 us  pump +0.096 (+0.004) % far -0.133 (-0.071) %  r_pump d/s +1.932/+1.938 %  r_far +0.120/+0.119 %  t_far_peak 0.794 ms
+   tau     172.4 us  pump +0.006 (+0.006) % far -0.020 (-0.020) %  r_pump d/s +2.228/+2.228 %  r_far +0.118/+0.119 %  t_far_peak 0.868 ms
+   tau     689.7 us  pump +0.008 (+0.008) % far +0.027 (+0.035) %  r_pump d/s +1.887/+1.887 %  r_far +0.108/+0.108 %  t_far_peak 1.199 ms
+   tau      2759 us  pump +0.008 (+0.008) % far +0.188 (+0.170) %  r_pump d/s +1.395/+1.395 %  r_far +0.059/+0.059 %  t_far_peak 3.061 ms

@@ -1,0 +1,417 @@
+2026-11-03 11:16:09 3 vias, 3 to run, 3 workers
+2026-11-03 11:29:14   173419_r2c3 top target: N 357,552 (14898x24), 148 steps, 13.1 min, energy error -3.1e-13
+2026-11-03 11:32:36   173419_r6c3 top target: N 719,304 (16728x43), 148 steps, 16.4 min, energy error 1.8e-13
+2026-11-03 11:36:24   144619_r1c4 top target: N 788,970 (26299x30), 148 steps, 20.2 min, energy error -2.4e-15
+2026-11-03 11:41:24   173419_r2c3 top base: N 357,552 (14898x24), 148 steps, 12.2 min, energy error -3.1e-13
+2026-11-03 11:48:10   173419_r6c3 top base: N 719,304 (16728x43), 148 steps, 15.6 min, energy error 1.2e-13
+2026-11-03 11:56:08   173419_r2c3 bottom target: N 357,552 (14898x24), 148 steps, 14.7 min, energy error 1.1e-13
+2026-11-03 11:56:11   144619_r1c4 top base: N 788,970 (26299x30), 148 steps, 19.8 min, energy error -2.0e-13
+2026-11-03 12:04:49   173419_r6c3 bottom target: N 726,356 (16892x43), 148 steps, 16.6 min, energy error 1.2e-13
+2026-11-03 12:11:07   173419_r2c3 bottom base: N 357,552 (14898x24), 148 steps, 15.0 min, energy error 1.1e-13
+2026-11-03 12:11:08 173419_r2c3 done: 592 steps total, 55.0 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-03 12:16:08   144619_r1c4 bottom target: N 788,970 (26299x30), 148 steps, 19.9 min, energy error -2.6e-13
+2026-11-03 12:21:17   173419_r6c3 bottom base: N 726,356 (16892x43), 148 steps, 16.5 min, energy error 1.7e-13
+2026-11-03 12:21:18 173419_r6c3 done: 592 steps total, 65.1 min | max |r| 3.30 % (a, tau 27.59 us)
+2026-11-03 12:34:43   [3d-c] 173419_r2c3 top (pump 4 um): N 357,552 (14898x24), 148 steps, 13.3 min, energy error -3.3e-13
+2026-11-03 12:37:14   144619_r1c4 bottom base: N 788,970 (26299x30), 148 steps, 21.1 min, energy error -3.8e-13
+2026-11-03 12:37:15 144619_r1c4 done: 592 steps total, 81.1 min | max |r| 1.98 % (d, tau 27.59 us)
+2026-11-03 12:37:15 runs done in 81.1 min
+2026-11-03 12:51:41 [3d-b] 173419_r6c3 tau 0.01724 us: pump +0.903 % (same t -0.134 %), far -0.209 % (same t +0.063 %) (35.0 min)
+2026-11-03 12:55:39   [3d-c] 173419_r2c3 bottom (pump 4 um): N 357,552 (14898x24), 148 steps, 20.9 min, energy error 1.3e-13
+2026-11-03 12:55:39 [3d-c] 173419_r2c3: step far max dev 0.004 %, pulse peaks d/b - 1: -0.004, -0.004, -0.004, -0.004, -0.004, -0.004, -0.004, -0.004, -0.005
+2026-11-03 13:02:52   [3d-d] 173419_r2c3 dz/2: N 409,968 (17082x24), 148 steps, 25.4 min, energy error 8.2e-14
+2026-11-03 13:02:52 [3d-d] 173419_r2c3: peak std/fine - 1 pump: +0.218, +0.110, +0.076, +0.068, +0.064, +0.053, +0.030, +0.017, +0.007 | far: -0.025, -0.025, -0.025, -0.025, -0.025, -0.025, -0.025, -0.024, -0.020
+2026-11-03 13:06:05 [3d-b] 173419_r6c3 tau 2759 us: pump +0.652 % (same t +0.024 %), far +0.687 % (same t +0.636 %) (14.1 min)
+2026-11-03 13:16:11 [3d-b] 173419_r6c3 tau 27.59 us: pump +0.009 % (same t +0.009 %), far -0.030 % (same t +0.018 %) (24.2 min)
+2026-11-03 13:31:35 81 vias, 78 to run, 3 workers
+2026-11-03 14:00:29   144619_r5c2 top target: N 1,168,500 (20500x57), 148 steps, 28.9 min, energy error -7.8e-13
+2026-11-03 14:01:49   144619_r3c4 top target: N 1,295,168 (21952x59), 148 steps, 30.2 min, energy error -1.5e-12
+2026-11-03 14:08:37   144619_r2c3 top target: N 1,456,533 (24687x59), 148 steps, 37.0 min, energy error 2.3e-13
+2026-11-03 14:30:49   144619_r5c2 top base: N 1,168,500 (20500x57), 148 steps, 30.3 min, energy error -8.5e-13
+2026-11-03 14:33:55   144619_r3c4 top base: N 1,295,168 (21952x59), 148 steps, 32.1 min, energy error -1.5e-12
+2026-11-03 14:48:37   144619_r2c3 top base: N 1,456,533 (24687x59), 148 steps, 40.0 min, energy error 3.0e-13
+2026-11-03 14:59:24   144619_r5c2 bottom target: N 1,070,264 (20582x52), 148 steps, 28.6 min, energy error -7.4e-13
+2026-11-03 15:07:33   144619_r3c4 bottom target: N 1,295,168 (21952x59), 148 steps, 33.6 min, energy error 9.4e-13
+2026-11-03 15:27:32   144619_r5c2 bottom base: N 1,070,264 (20582x52), 148 steps, 28.1 min, energy error -7.5e-13
+2026-11-03 15:27:33 144619_r5c2 done: 592 steps total, 115.9 min | max |r| 1.48 % (a, tau 1.724 us)
+2026-11-03 15:29:24   144619_r2c3 bottom target: N 1,463,436 (24804x59), 148 steps, 40.8 min, energy error 8.9e-13
+2026-11-03 15:39:45   144619_r3c4 bottom base: N 1,295,168 (21952x59), 148 steps, 32.2 min, energy error 9.8e-13
+2026-11-03 15:39:46 144619_r3c4 done: 592 steps total, 128.1 min | max |r| 0.05 % (a, tau 689.7 us)
+2026-11-03 15:57:17   144619_r5c5 top target: N 1,109,160 (24648x45), 148 steps, 29.7 min, energy error -1.6e-12
+2026-11-03 16:05:26   144619_r5c7 top target: N 1,027,208 (19754x52), 148 steps, 25.7 min, energy error -1.3e-12
+2026-11-03 16:08:04   144619_r2c3 bottom base: N 1,463,436 (24804x59), 148 steps, 38.7 min, energy error 8.5e-13
+2026-11-03 16:08:04 144619_r2c3 done: 592 steps total, 156.5 min | max |r| 0.04 % (c, tau 689.7 us)
+2026-11-03 16:28:58   144619_r5c5 top base: N 1,109,160 (24648x45), 148 steps, 31.7 min, energy error -1.6e-12
+2026-11-03 16:31:58   144619_r5c7 top base: N 1,027,208 (19754x52), 148 steps, 26.5 min, energy error -1.3e-12
+2026-11-03 16:35:14   144619_r5c3 top target: N 1,042,563 (19671x53), 148 steps, 27.2 min, energy error -8.1e-13
+2026-11-03 16:59:12   144619_r5c7 bottom target: N 1,066,052 (20501x52), 148 steps, 27.2 min, energy error -7.5e-13
+2026-11-03 17:00:06   144619_r5c5 bottom target: N 1,113,840 (24752x45), 148 steps, 31.1 min, energy error -1.7e-12
+2026-11-03 17:02:01   144619_r5c3 top base: N 1,042,563 (19671x53), 148 steps, 26.8 min, energy error -8.3e-13
+2026-11-03 17:24:16   144619_r5c7 bottom base: N 1,066,052 (20501x52), 148 steps, 25.1 min, energy error -7.4e-13
+2026-11-03 17:24:16 144619_r5c7 done: 592 steps total, 104.5 min | max |r| 0.05 % (c, tau 689.7 us)
+2026-11-03 17:26:39   144619_r5c3 bottom target: N 1,042,563 (19671x53), 148 steps, 24.6 min, energy error -3.7e-13
+2026-11-03 17:28:32   144619_r5c5 bottom base: N 1,113,840 (24752x45), 148 steps, 28.4 min, energy error -1.6e-12
+2026-11-03 17:28:33 144619_r5c5 done: 592 steps total, 121.0 min | max |r| 5.17 % (a, tau 0.431 us)
+2026-11-03 17:50:10   144619_r6c3 top target: N 1,040,088 (24764x42), 148 steps, 25.9 min, energy error 9.8e-14
+2026-11-03 17:51:50   144619_r5c3 bottom base: N 1,042,563 (19671x53), 148 steps, 25.2 min, energy error -4.5e-13
+2026-11-03 17:51:51 144619_r5c3 done: 592 steps total, 103.8 min | max |r| 0.15 % (a, tau 689.7 us)
+2026-11-03 17:53:04   173419_r5c5 top target: N 1,025,808 (18318x56), 148 steps, 24.5 min, energy error -1.0e-12
+2026-11-03 18:15:35   144619_r6c3 top base: N 1,040,088 (24764x42), 148 steps, 25.4 min, energy error 9.9e-14
+2026-11-03 18:15:43   144619_r4c2 top target: N 1,021,310 (21730x47), 148 steps, 23.9 min, energy error -1.2e-12
+2026-11-03 18:16:59   173419_r5c5 top base: N 1,025,808 (18318x56), 148 steps, 23.9 min, energy error -1.1e-12
+2026-11-03 18:38:48   144619_r4c2 top base: N 1,021,310 (21730x47), 148 steps, 23.1 min, energy error -1.2e-12
+2026-11-03 18:40:11   144619_r6c3 bottom target: N 1,040,088 (24764x42), 148 steps, 24.6 min, energy error -2.9e-13
+2026-11-03 18:40:44   173419_r5c5 bottom target: N 1,044,126 (18318x57), 148 steps, 23.7 min, energy error -3.5e-13
+2026-11-03 19:02:06   144619_r4c2 bottom target: N 1,005,894 (21402x47), 148 steps, 23.3 min, energy error -7.5e-13
+2026-11-03 19:04:26   173419_r5c5 bottom base: N 1,044,126 (18318x57), 148 steps, 23.7 min, energy error -3.6e-13
+2026-11-03 19:04:26 173419_r5c5 done: 592 steps total, 95.9 min | max |r| 0.15 % (a, tau 172.4 us)
+2026-11-03 19:04:37   144619_r6c3 bottom base: N 1,040,088 (24764x42), 148 steps, 24.4 min, energy error -3.5e-13
+2026-11-03 19:04:38 144619_r6c3 done: 592 steps total, 100.3 min | max |r| 1.14 % (b, tau 27.59 us)
+2026-11-03 19:24:47   144619_r2c4 top target: N 929,880 (17220x54), 148 steps, 20.2 min, energy error -6.1e-14
+2026-11-03 19:25:09   144619_r4c2 bottom base: N 1,005,894 (21402x47), 148 steps, 23.1 min, energy error -7.0e-13
+2026-11-03 19:25:09 144619_r4c2 done: 592 steps total, 93.3 min | max |r| 9.43 % (d, tau 2759 us)
+2026-11-03 19:28:10   173419_r4c7 top target: N 1,006,740 (21420x47), 148 steps, 23.7 min, energy error 1.0e-13
+2026-11-03 19:44:52   144619_r2c4 top base: N 929,880 (17220x54), 148 steps, 20.1 min, energy error -6.0e-14
+2026-11-03 19:45:20   144619_r3c3 top target: N 923,790 (17430x53), 148 steps, 20.2 min, energy error 8.9e-13
+2026-11-03 19:51:53   173419_r4c7 top base: N 1,006,740 (21420x47), 148 steps, 23.7 min, energy error 9.3e-14
+2026-11-03 20:05:32   144619_r3c3 top base: N 923,790 (17430x53), 148 steps, 20.2 min, energy error 8.7e-13
+2026-11-03 20:06:34   144619_r2c4 bottom target: N 993,384 (18396x54), 148 steps, 21.7 min, energy error -9.0e-14
+2026-11-03 20:15:46   173419_r4c7 bottom target: N 1,006,740 (21420x47), 148 steps, 23.9 min, energy error -6.8e-13
+2026-11-03 20:27:29   144619_r3c3 bottom target: N 980,977 (18509x53), 148 steps, 21.9 min, energy error 6.0e-13
+2026-11-03 20:28:18   144619_r2c4 bottom base: N 993,384 (18396x54), 148 steps, 21.7 min, energy error -6.7e-14
+2026-11-03 20:28:18 144619_r2c4 done: 592 steps total, 83.7 min | max |r| 0.01 % (c, tau 172.4 us)
+2026-11-03 20:39:32   173419_r4c7 bottom base: N 1,006,740 (21420x47), 148 steps, 23.8 min, energy error -6.9e-13
+2026-11-03 20:39:32 173419_r4c7 done: 592 steps total, 95.1 min | max |r| 0.22 % (a, tau 172.4 us)
+2026-11-03 20:49:16   144619_r3c3 bottom base: N 980,977 (18509x53), 148 steps, 21.8 min, energy error 5.9e-13
+2026-11-03 20:49:17 144619_r3c3 done: 592 steps total, 84.1 min | max |r| 0.14 % (c, tau 172.4 us)
+2026-11-03 20:52:36   144619_r6c4 top target: N 997,920 (23760x42), 148 steps, 24.3 min, energy error -2.8e-13
+2026-11-03 21:00:53   144619_r5c1 top target: N 910,126 (24598x37), 148 steps, 21.3 min, energy error -3.9e-14
+2026-11-03 21:09:21   144619_r2c1 top target: N 876,080 (18640x47), 148 steps, 20.1 min, energy error 8.7e-16
+2026-11-03 21:16:51   144619_r6c4 top base: N 997,920 (23760x42), 148 steps, 24.3 min, energy error -2.4e-13
+2026-11-03 21:22:08   144619_r5c1 top base: N 910,126 (24598x37), 148 steps, 21.3 min, energy error -6.8e-14
+2026-11-03 21:29:24   144619_r2c1 top base: N 876,080 (18640x47), 148 steps, 20.1 min, energy error 9.5e-15
+2026-11-03 21:37:32   144619_r6c4 bottom target: N 840,048 (22704x37), 148 steps, 20.7 min, energy error 5.2e-13
+2026-11-03 21:43:20   144619_r5c1 bottom target: N 910,126 (24598x37), 148 steps, 21.2 min, energy error 4.6e-13
+2026-11-03 21:50:29   144619_r2c1 bottom target: N 921,200 (19600x47), 148 steps, 21.1 min, energy error 4.1e-13
+2026-11-03 21:58:06   144619_r6c4 bottom base: N 840,048 (22704x37), 148 steps, 20.6 min, energy error 5.3e-13
+2026-11-03 21:58:06 144619_r6c4 done: 592 steps total, 89.8 min | max |r| 0.49 % (c, tau 172.4 us)
+2026-11-03 22:04:24   144619_r5c1 bottom base: N 910,126 (24598x37), 148 steps, 21.1 min, energy error 4.3e-13
+2026-11-03 22:04:25 144619_r5c1 done: 592 steps total, 84.9 min | max |r| 0.27 % (c, tau 172.4 us)
+2026-11-03 22:11:30   144619_r2c1 bottom base: N 921,200 (19600x47), 148 steps, 21.0 min, energy error 3.9e-13
+2026-11-03 22:11:31 144619_r2c1 done: 592 steps total, 82.2 min | max |r| 0.14 % (c, tau 172.4 us)
+2026-11-03 22:17:15   144619_r6c2 top target: N 897,237 (16929x53), 148 steps, 19.1 min, energy error 7.5e-13
+2026-11-03 22:23:38   173419_r7c3 top target: N 877,415 (16555x53), 148 steps, 19.2 min, energy error -5.6e-14
+2026-11-03 22:30:53   144619_r4c3 top target: N 867,510 (19278x45), 148 steps, 19.4 min, energy error -7.9e-13
+2026-11-03 22:36:22   144619_r6c2 top base: N 897,237 (16929x53), 148 steps, 19.1 min, energy error 7.5e-13
+2026-11-03 22:42:44   173419_r7c3 top base: N 877,415 (16555x53), 148 steps, 19.1 min, energy error -6.6e-14
+2026-11-03 22:50:11   144619_r4c3 top base: N 867,510 (19278x45), 148 steps, 19.3 min, energy error -7.4e-13
+2026-11-03 22:55:02   144619_r6c2 bottom target: N 867,186 (16362x53), 148 steps, 18.7 min, energy error 1.0e-12
+2026-11-03 23:01:38   173419_r7c3 bottom target: N 873,334 (16478x53), 148 steps, 18.9 min, energy error 4.2e-13
+2026-11-03 23:09:51   144619_r4c3 bottom target: N 863,865 (19197x45), 148 steps, 19.7 min, energy error -5.5e-13
+2026-11-03 23:13:46   144619_r6c2 bottom base: N 867,186 (16362x53), 148 steps, 18.7 min, energy error 1.0e-12
+2026-11-03 23:13:46 144619_r6c2 done: 592 steps total, 75.7 min | max |r| 0.39 % (c, tau 172.4 us)
+2026-11-03 23:20:30   173419_r7c3 bottom base: N 873,334 (16478x53), 148 steps, 18.9 min, energy error 3.8e-13
+2026-11-03 23:20:30 173419_r7c3 done: 592 steps total, 76.1 min | max |r| 0.03 % (a, tau 689.7 us)
+2026-11-03 23:29:11   144619_r4c3 bottom base: N 863,865 (19197x45), 148 steps, 19.3 min, energy error -5.3e-13
+2026-11-03 23:29:11 144619_r4c3 done: 592 steps total, 77.7 min | max |r| 1.07 % (c, tau 6.897 us)
+2026-11-03 23:33:01   144619_r5c4 top target: N 861,840 (19152x45), 148 steps, 19.2 min, energy error -1.1e-12
+2026-11-03 23:39:43   144619_r3c5 top target: N 855,400 (18200x47), 148 steps, 19.2 min, energy error -1.8e-12
+2026-11-03 23:47:21   173419_r8c3 top target: N 845,130 (15366x55), 148 steps, 18.2 min, energy error -2.8e-13
+2026-11-03 23:52:19   144619_r5c4 top base: N 861,840 (19152x45), 148 steps, 19.3 min, energy error -1.2e-12
+2026-11-03 23:58:58   144619_r3c5 top base: N 855,400 (18200x47), 148 steps, 19.2 min, energy error -1.8e-12
+2026-11-04 00:05:34   173419_r8c3 top base: N 845,130 (15366x55), 148 steps, 18.2 min, energy error -3.0e-13
+2026-11-04 00:11:35   144619_r5c4 bottom target: N 861,840 (19152x45), 148 steps, 19.3 min, energy error -1.7e-12
+2026-11-04 00:18:17   144619_r3c5 bottom target: N 859,677 (18291x47), 148 steps, 19.3 min, energy error -8.4e-13
+2026-11-04 00:23:50   173419_r8c3 bottom target: N 845,130 (15366x55), 148 steps, 18.3 min, energy error 2.2e-13
+2026-11-04 00:30:50   144619_r5c4 bottom base: N 861,840 (19152x45), 148 steps, 19.3 min, energy error -1.7e-12
+2026-11-04 00:30:51 144619_r5c4 done: 592 steps total, 77.1 min | max |r| 0.10 % (c, tau 172.4 us)
+2026-11-04 00:37:34   144619_r3c5 bottom base: N 859,677 (18291x47), 148 steps, 19.3 min, energy error -8.8e-13
+2026-11-04 00:37:35 144619_r3c5 done: 592 steps total, 77.1 min | max |r| 0.23 % (c, tau 172.4 us)
+2026-11-04 00:42:05   173419_r8c3 bottom base: N 845,130 (15366x55), 148 steps, 18.3 min, energy error 2.1e-13
+2026-11-04 00:42:06 173419_r8c3 done: 592 steps total, 72.9 min | max |r| 0.49 % (c, tau 27.59 us)
+2026-11-04 00:47:49   173419_r8c2 top target: N 805,100 (16102x50), 148 steps, 17.0 min, energy error -2.8e-14
+2026-11-04 00:55:59   144619_r1c5 top target: N 780,273 (20007x39), 148 steps, 18.4 min, energy error 6.1e-13
+2026-11-04 00:59:03   144619_r6c6 top target: N 775,054 (16849x46), 148 steps, 17.0 min, energy error -1.9e-12
+2026-11-04 01:04:43   173419_r8c2 top base: N 805,100 (16102x50), 148 steps, 16.9 min, energy error -2.8e-14
+2026-11-04 01:14:20   144619_r1c5 top base: N 780,273 (20007x39), 148 steps, 18.3 min, energy error 6.3e-13
+2026-11-04 01:15:57   144619_r6c6 top base: N 775,054 (16849x46), 148 steps, 16.9 min, energy error -1.9e-12
+2026-11-04 01:23:00   173419_r8c2 bottom target: N 863,200 (17264x50), 148 steps, 18.3 min, energy error -6.0e-13
+2026-11-04 01:31:40   144619_r6c6 bottom target: N 744,510 (16185x46), 148 steps, 15.7 min, energy error -2.8e-13
+2026-11-04 01:32:36   144619_r1c5 bottom target: N 780,273 (20007x39), 148 steps, 18.3 min, energy error -8.9e-13
+2026-11-04 01:41:16   173419_r8c2 bottom base: N 863,200 (17264x50), 148 steps, 18.3 min, energy error -6.1e-13
+2026-11-04 01:41:16 173419_r8c2 done: 592 steps total, 70.4 min | max |r| 0.05 % (c, tau 689.7 us)
+2026-11-04 01:47:21   144619_r6c6 bottom base: N 744,510 (16185x46), 148 steps, 15.7 min, energy error -3.0e-13
+2026-11-04 01:47:21 144619_r6c6 done: 592 steps total, 65.2 min | max |r| 0.13 % (c, tau 172.4 us)
+2026-11-04 01:50:52   144619_r1c5 bottom base: N 780,273 (20007x39), 148 steps, 18.3 min, energy error -9.9e-13
+2026-11-04 01:50:52 144619_r1c5 done: 592 steps total, 73.3 min | max |r| 0.54 % (c, tau 172.4 us)
+2026-11-04 01:57:36   144619_r3c7 top target: N 740,460 (17220x43), 148 steps, 16.3 min, energy error 2.7e-13
+2026-11-04 02:02:30   173419_r7c1 top target: N 736,114 (15662x47), 148 steps, 15.2 min, energy error -1.2e-12
+2026-11-04 02:06:26   173419_r3c4 top target: N 719,304 (16728x43), 148 steps, 15.6 min, energy error -8.3e-14
+2026-11-04 02:13:56   144619_r3c7 top base: N 740,460 (17220x43), 148 steps, 16.3 min, energy error 3.1e-13
+2026-11-04 02:17:39   173419_r7c1 top base: N 736,114 (15662x47), 148 steps, 15.1 min, energy error -1.2e-12
+2026-11-04 02:22:02   173419_r3c4 top base: N 719,304 (16728x43), 148 steps, 15.6 min, energy error -9.0e-14
+2026-11-04 02:30:25   144619_r3c7 bottom target: N 747,684 (17388x43), 148 steps, 16.5 min, energy error -2.7e-13
+2026-11-04 02:33:37   173419_r7c1 bottom target: N 736,114 (15662x47), 148 steps, 16.0 min, energy error -2.5e-13
+2026-11-04 02:37:33   173419_r3c4 bottom target: N 715,778 (16646x43), 148 steps, 15.5 min, energy error -1.1e-13
+2026-11-04 02:46:53   144619_r3c7 bottom base: N 747,684 (17388x43), 148 steps, 16.5 min, energy error -3.2e-13
+2026-11-04 02:46:53 144619_r3c7 done: 592 steps total, 65.6 min | max |r| 4.25 % (c, tau 1.724 us)
+2026-11-04 02:49:35   173419_r7c1 bottom base: N 736,114 (15662x47), 148 steps, 16.0 min, energy error -2.2e-13
+2026-11-04 02:49:35 173419_r7c1 done: 592 steps total, 62.2 min | max |r| 0.04 % (c, tau 172.4 us)
+2026-11-04 02:53:07   173419_r3c4 bottom base: N 715,778 (16646x43), 148 steps, 15.6 min, energy error -1.3e-13
+2026-11-04 02:53:07 173419_r3c4 done: 592 steps total, 62.2 min | max |r| 3.73 % (a, tau 0.431 us)
+2026-11-04 03:01:57   144619_r4c8 top target: N 701,520 (17538x40), 148 steps, 15.1 min, energy error -3.6e-13
+2026-11-04 03:05:02   173419_r6c1 top target: N 680,805 (16605x41), 148 steps, 15.4 min, energy error -2.1e-13
+2026-11-04 03:12:48   144619_r4c6 top target: N 893,025 (19845x45), 148 steps, 19.7 min, energy error -4.1e-13
+2026-11-04 03:17:04   144619_r4c8 top base: N 701,520 (17538x40), 148 steps, 15.1 min, energy error -3.7e-13
+2026-11-04 03:20:52   173419_r6c1 top base: N 680,805 (16605x41), 148 steps, 15.8 min, energy error -2.4e-13
+2026-11-04 03:31:43   144619_r4c8 bottom target: N 669,920 (16748x40), 148 steps, 14.6 min, energy error -1.8e-13
+2026-11-04 03:32:50   144619_r4c6 top base: N 893,025 (19845x45), 148 steps, 20.0 min, energy error -4.1e-13
+2026-11-04 03:36:23   173419_r6c1 bottom target: N 680,805 (16605x41), 148 steps, 15.5 min, energy error -1.2e-12
+2026-11-04 03:45:50   144619_r4c8 bottom base: N 669,920 (16748x40), 148 steps, 14.1 min, energy error -1.4e-13
+2026-11-04 03:45:50 144619_r4c8 done: 592 steps total, 58.9 min | max |r| 0.27 % (a, tau 172.4 us)
+2026-11-04 03:51:51   173419_r6c1 bottom base: N 680,805 (16605x41), 148 steps, 15.5 min, energy error -1.1e-12
+2026-11-04 03:51:51 173419_r6c1 done: 592 steps total, 62.3 min | max |r| 0.29 % (c, tau 172.4 us)
+2026-11-04 04:00:11   173419_r4c4 top target: N 672,400 (16400x41), 148 steps, 14.3 min, energy error -4.0e-13
+2026-11-04 04:05:48   144619_r4c4 top target: N 637,140 (15170x42), 148 steps, 13.9 min, energy error 6.8e-13
+2026-11-04 04:13:27   144619_r4c6 bottom target: N 460,728 (19197x24), 148 steps, 40.6 min, energy error -1.0e-12
+2026-11-04 04:14:30   173419_r4c4 top base: N 672,400 (16400x41), 148 steps, 14.3 min, energy error -4.1e-13
+2026-11-04 04:19:32   144619_r4c4 top base: N 637,140 (15170x42), 148 steps, 13.7 min, energy error 6.5e-13
+2026-11-04 04:28:41   173419_r4c4 bottom target: N 672,400 (16400x41), 148 steps, 14.2 min, energy error -1.2e-13
+2026-11-04 04:33:18   144619_r4c6 bottom base: N 460,728 (19197x24), 148 steps, 19.9 min, energy error -1.0e-12
+2026-11-04 04:33:19 144619_r4c6 done: 592 steps total, 100.2 min | max |r| 0.24 % (c, tau 27.59 us)
+2026-11-04 04:34:43   144619_r4c4 bottom target: N 688,800 (16400x42), 148 steps, 15.2 min, energy error 7.8e-13
+2026-11-04 04:42:58   173419_r4c4 bottom base: N 672,400 (16400x41), 148 steps, 14.3 min, energy error -9.0e-14
+2026-11-04 04:42:58 173419_r4c4 done: 592 steps total, 57.1 min | max |r| 0.09 % (b, tau 27.59 us)
+2026-11-04 04:48:04   173419_r5c0 top target: N 666,988 (16268x41), 148 steps, 14.8 min, energy error -1.1e-13
+2026-11-04 04:49:50   144619_r4c4 bottom base: N 688,800 (16400x42), 148 steps, 15.1 min, energy error 8.1e-13
+2026-11-04 04:49:50 144619_r4c4 done: 592 steps total, 58.0 min | max |r| 0.10 % (c, tau 172.4 us)
+2026-11-04 04:57:37   173419_r4c6 top target: N 656,779 (16019x41), 148 steps, 14.6 min, energy error 1.1e-12
+2026-11-04 05:02:52   173419_r5c0 top base: N 666,988 (16268x41), 148 steps, 14.8 min, energy error -9.5e-14
+2026-11-04 05:03:23   173419_r6c0 top target: N 640,953 (15633x41), 148 steps, 13.5 min, energy error -3.0e-13
+2026-11-04 05:12:16   173419_r4c6 top base: N 656,779 (16019x41), 148 steps, 14.7 min, energy error 1.0e-12
+2026-11-04 05:16:48   173419_r6c0 top base: N 640,953 (15633x41), 148 steps, 13.4 min, energy error -3.0e-13
+2026-11-04 05:17:03   173419_r5c0 bottom target: N 643,167 (15687x41), 148 steps, 14.2 min, energy error -5.3e-13
+2026-11-04 05:26:53   173419_r4c6 bottom target: N 649,973 (15853x41), 148 steps, 14.6 min, energy error 1.3e-12
+2026-11-04 05:31:04   173419_r6c0 bottom target: N 640,953 (15633x41), 148 steps, 14.3 min, energy error -3.7e-15
+2026-11-04 05:31:14   173419_r5c0 bottom base: N 643,167 (15687x41), 148 steps, 14.2 min, energy error -5.2e-13
+2026-11-04 05:31:14 173419_r5c0 done: 592 steps total, 57.9 min | max |r| 0.04 % (a, tau 689.7 us)
+2026-11-04 05:41:27   173419_r4c6 bottom base: N 649,973 (15853x41), 148 steps, 14.6 min, energy error 1.3e-12
+2026-11-04 05:41:27 173419_r4c6 done: 592 steps total, 58.5 min | max |r| 0.03 % (a, tau 27.59 us)
+2026-11-04 05:44:49   144619_r2c6 top target: N 613,833 (18601x33), 148 steps, 13.6 min, energy error 3.9e-13
+2026-11-04 05:45:13   173419_r6c0 bottom base: N 640,953 (15633x41), 148 steps, 14.1 min, energy error -5.0e-15
+2026-11-04 05:45:13 173419_r6c0 done: 592 steps total, 55.4 min | max |r| 4.99 % (c, tau 6.897 us)
+2026-11-04 05:54:36   144619_r4c5 top target: N 630,420 (15010x42), 148 steps, 13.1 min, energy error 2.0e-14
+2026-11-04 05:58:32   144619_r2c6 top base: N 613,833 (18601x33), 148 steps, 13.7 min, energy error 3.7e-13
+2026-11-04 05:59:17   144619_r2c7 top target: N 627,912 (16524x38), 148 steps, 14.1 min, energy error 2.1e-13
+2026-11-04 06:07:47   144619_r4c5 top base: N 630,420 (15010x42), 148 steps, 13.2 min, energy error -4.4e-14
+2026-11-04 06:13:17   144619_r2c7 top base: N 627,912 (16524x38), 148 steps, 14.0 min, energy error 1.6e-13
+2026-11-04 06:13:20   144619_r2c6 bottom target: N 654,951 (19847x33), 148 steps, 14.8 min, energy error 4.5e-13
+2026-11-04 06:20:50   144619_r4c5 bottom target: N 627,102 (14931x42), 148 steps, 13.1 min, energy error -3.8e-14
+2026-11-04 06:27:18   144619_r2c7 bottom target: N 627,912 (16524x38), 148 steps, 14.0 min, energy error -5.0e-13
+2026-11-04 06:28:10   144619_r2c6 bottom base: N 654,951 (19847x33), 148 steps, 14.8 min, energy error 4.6e-13
+2026-11-04 06:28:10 144619_r2c6 done: 592 steps total, 56.9 min | max |r| 0.12 % (c, tau 689.7 us)
+2026-11-04 06:33:56   144619_r4c5 bottom base: N 627,102 (14931x42), 148 steps, 13.1 min, energy error -7.7e-14
+2026-11-04 06:33:56 144619_r4c5 done: 592 steps total, 52.5 min | max |r| 0.18 % (c, tau 6.897 us)
+2026-11-04 06:41:21   144619_r2c7 bottom base: N 627,912 (16524x38), 148 steps, 14.0 min, energy error -5.2e-13
+2026-11-04 06:41:21 144619_r2c7 done: 592 steps total, 56.1 min | max |r| 0.01 % (b, tau 27.59 us)
+2026-11-04 06:41:46   173419_r7c2 top target: N 626,480 (15662x40), 148 steps, 13.6 min, energy error -2.0e-13
+2026-11-04 06:47:29   173419_r7c0 top target: N 607,608 (16878x36), 148 steps, 13.5 min, energy error -2.8e-13
+2026-11-04 06:53:31   173419_r5c2 top target: N 586,440 (14661x40), 148 steps, 12.2 min, energy error -1.2e-13
+2026-11-04 06:55:26   173419_r7c2 top base: N 626,480 (15662x40), 148 steps, 13.7 min, energy error -2.0e-13
+2026-11-04 07:01:02   173419_r7c0 top base: N 607,608 (16878x36), 148 steps, 13.6 min, energy error -2.9e-13
+2026-11-04 07:05:34   173419_r5c2 top base: N 586,440 (14661x40), 148 steps, 12.0 min, energy error -1.5e-13
+2026-11-04 07:09:05   173419_r7c2 bottom target: N 626,480 (15662x40), 148 steps, 13.6 min, energy error 3.6e-13
+2026-11-04 07:14:32   173419_r7c0 bottom target: N 607,608 (16878x36), 148 steps, 13.5 min, energy error -5.9e-14
+2026-11-04 07:17:43   173419_r5c2 bottom target: N 589,680 (14742x40), 148 steps, 12.2 min, energy error 1.3e-12
+2026-11-04 07:22:41   173419_r7c2 bottom base: N 626,480 (15662x40), 148 steps, 13.6 min, energy error 3.7e-13
+2026-11-04 07:22:41 173419_r7c2 done: 592 steps total, 54.5 min | max |r| 0.03 % (a, tau 689.7 us)
+2026-11-04 07:28:04   173419_r7c0 bottom base: N 607,608 (16878x36), 148 steps, 13.5 min, energy error -1.3e-13
+2026-11-04 07:28:04 173419_r7c0 done: 592 steps total, 54.1 min | max |r| 0.02 % (a, tau 689.7 us)
+2026-11-04 07:29:54   173419_r5c2 bottom base: N 589,680 (14742x40), 148 steps, 12.2 min, energy error 1.2e-12
+2026-11-04 07:29:54 173419_r5c2 done: 592 steps total, 48.5 min | max |r| 0.33 % (c, tau 6.897 us)
+2026-11-04 07:35:30   173419_r2c4 top target: N 582,400 (14560x40), 148 steps, 12.8 min, energy error -3.4e-13
+2026-11-04 07:40:20   173419_r7c5 top target: N 578,088 (15624x37), 148 steps, 12.3 min, energy error -2.2e-13
+2026-11-04 07:48:10   173419_r2c4 top base: N 582,400 (14560x40), 148 steps, 12.7 min, energy error -4.0e-13
+2026-11-04 07:52:43   173419_r7c5 top base: N 578,088 (15624x37), 148 steps, 12.4 min, energy error -2.4e-13
+2026-11-04 07:59:33   144619_r1c3 top target: N 514,368 (21432x24), 148 steps, 29.6 min, energy error -1.6e-12
+2026-11-04 08:00:39   173419_r2c4 bottom target: N 582,400 (14560x40), 148 steps, 12.5 min, energy error 2.7e-13
+2026-11-04 08:04:44   173419_r7c5 bottom target: N 559,440 (15120x37), 148 steps, 12.0 min, energy error 1.9e-13
+2026-11-04 08:13:23   173419_r2c4 bottom base: N 582,400 (14560x40), 148 steps, 12.7 min, energy error 2.8e-13
+2026-11-04 08:13:23 173419_r2c4 done: 592 steps total, 50.7 min | max |r| 81.17 % (c, tau 0.01724 us)
+2026-11-04 08:16:56   173419_r7c5 bottom base: N 559,440 (15120x37), 148 steps, 12.2 min, energy error 2.0e-13
+2026-11-04 08:16:56 173419_r7c5 done: 592 steps total, 48.9 min | max |r| 0.08 % (a, tau 689.7 us)
+2026-11-04 08:20:13   144619_r1c3 top base: N 514,368 (21432x24), 148 steps, 20.7 min, energy error -1.6e-12
+2026-11-04 08:27:55   173419_r2c5 top target: N 519,470 (14842x35), 148 steps, 11.0 min, energy error -9.7e-13
+2026-11-04 08:39:42   173419_r2c5 top base: N 519,470 (14842x35), 148 steps, 11.8 min, energy error -9.7e-13
+2026-11-04 08:42:18   144619_r1c3 bottom target: N 543,696 (22654x24), 148 steps, 22.1 min, energy error -2.6e-12
+2026-11-04 08:53:03   173419_r2c5 bottom target: N 519,470 (14842x35), 148 steps, 13.4 min, energy error 8.7e-13
+2026-11-04 08:56:46   144619_r3c2 top target: N 539,832 (22493x24), 148 steps, 43.4 min, energy error -4.0e-13
+2026-11-04 09:06:14   173419_r2c5 bottom base: N 519,470 (14842x35), 148 steps, 13.2 min, energy error 8.6e-13
+2026-11-04 09:06:14 173419_r2c5 done: 592 steps total, 49.3 min | max |r| 0.81 % (a, tau 1.724 us)
+2026-11-04 09:12:00   144619_r1c3 bottom base: N 543,696 (22654x24), 148 steps, 29.7 min, energy error -2.7e-12
+2026-11-04 09:12:00 144619_r1c3 done: 592 steps total, 102.1 min | max |r| 0.05 % (c, tau 689.7 us)
+2026-11-04 09:18:50   173419_r4c3 top target: N 511,434 (15498x33), 148 steps, 12.6 min, energy error -8.4e-13
+2026-11-04 09:25:06   144619_r4c7 top target: N 507,384 (17496x29), 148 steps, 13.1 min, energy error 4.0e-13
+2026-11-04 09:31:12   144619_r3c2 top base: N 539,832 (22493x24), 148 steps, 34.4 min, energy error -3.5e-13
+2026-11-04 09:31:36   173419_r4c3 top base: N 511,434 (15498x33), 148 steps, 12.8 min, energy error -8.2e-13
+2026-11-04 09:39:18   144619_r4c7 top base: N 507,384 (17496x29), 148 steps, 14.2 min, energy error 4.2e-13
+2026-11-04 09:44:36   173419_r4c3 bottom target: N 506,022 (15334x33), 148 steps, 13.0 min, energy error -1.3e-12
+2026-11-04 09:53:30   144619_r4c7 bottom target: N 507,384 (17496x29), 148 steps, 14.2 min, energy error 1.3e-12
+2026-11-04 09:57:17   173419_r4c3 bottom base: N 506,022 (15334x33), 148 steps, 12.7 min, energy error -1.3e-12
+2026-11-04 09:57:17 173419_r4c3 done: 592 steps total, 51.0 min | max |r| 0.00 % (a, tau 172.4 us)
+2026-11-04 10:06:17   144619_r4c7 bottom base: N 507,384 (17496x29), 148 steps, 12.8 min, energy error 1.3e-12
+2026-11-04 10:06:18 144619_r4c7 done: 592 steps total, 54.3 min | max |r| 0.02 % (c, tau 689.7 us)
+2026-11-04 10:10:49   144619_r5c6 top target: N 505,968 (21082x24), 148 steps, 13.5 min, energy error 1.3e-12
+2026-11-04 10:19:07   173419_r5c4 top target: N 470,960 (16240x29), 148 steps, 12.8 min, energy error 9.3e-14
+2026-11-04 10:25:28   144619_r3c2 bottom target: N 517,920 (21580x24), 148 steps, 54.3 min, energy error -1.2e-12
+2026-11-04 10:25:31   144619_r5c6 top base: N 505,968 (21082x24), 148 steps, 14.7 min, energy error 1.4e-12
+2026-11-04 10:31:22   173419_r5c4 top base: N 470,960 (16240x29), 148 steps, 12.3 min, energy error 1.3e-13
+2026-11-04 10:38:46   144619_r5c6 bottom target: N 505,968 (21082x24), 148 steps, 13.2 min, energy error 1.2e-13
+2026-11-04 10:43:22   173419_r5c4 bottom target: N 470,960 (16240x29), 148 steps, 12.0 min, energy error -3.0e-13
+2026-11-04 10:52:48   144619_r5c6 bottom base: N 505,968 (21082x24), 148 steps, 14.0 min, energy error 7.7e-14
+2026-11-04 10:52:48 144619_r5c6 done: 592 steps total, 55.5 min | max |r| 0.19 % (a, tau 689.7 us)
+2026-11-04 10:56:28   173419_r5c4 bottom base: N 470,960 (16240x29), 148 steps, 13.1 min, energy error -3.6e-13
+2026-11-04 10:56:29 173419_r5c4 done: 592 steps total, 50.2 min | max |r| 0.03 % (a, tau 689.7 us)
+2026-11-04 10:56:32   144619_r3c2 bottom base: N 517,920 (21580x24), 148 steps, 31.1 min, energy error -1.2e-12
+2026-11-04 10:56:32 144619_r3c2 done: 592 steps total, 163.1 min | max |r| 0.24 % (c, tau 27.59 us)
+2026-11-04 11:08:22   173419_r4c1 top target: N 469,860 (15662x30), 148 steps, 11.9 min, energy error 4.5e-13
+2026-11-04 11:08:57   144619_r3c6 top target: N 453,870 (16810x27), 148 steps, 12.4 min, energy error 2.2e-13
+2026-11-04 11:19:36   173419_r4c1 top base: N 469,860 (15662x30), 148 steps, 11.2 min, energy error 4.4e-13
+2026-11-04 11:20:45   144619_r3c6 top base: N 453,870 (16810x27), 148 steps, 11.8 min, energy error 2.4e-13
+2026-11-04 11:23:50   144619_r4c1 top target: N 458,784 (19116x24), 148 steps, 31.0 min, energy error 1.4e-12
+2026-11-04 11:31:12   173419_r4c1 bottom target: N 469,860 (15662x30), 148 steps, 11.6 min, energy error 1.1e-13
+2026-11-04 11:33:45   144619_r3c6 bottom target: N 478,224 (17712x27), 148 steps, 13.0 min, energy error 5.8e-13
+2026-11-04 11:42:19   173419_r4c1 bottom base: N 469,860 (15662x30), 148 steps, 11.1 min, energy error 7.1e-14
+2026-11-04 11:42:19 173419_r4c1 done: 592 steps total, 45.8 min | max |r| 0.49 % (c, tau 6.897 us)
+2026-11-04 11:46:07   144619_r3c6 bottom base: N 478,224 (17712x27), 148 steps, 12.4 min, energy error 5.9e-13
+2026-11-04 11:46:07 144619_r3c6 done: 592 steps total, 49.6 min | max |r| 0.03 % (c, tau 172.4 us)
+2026-11-04 11:52:11   144619_r4c1 top base: N 458,784 (19116x24), 148 steps, 28.4 min, energy error 1.4e-12
+2026-11-04 12:21:15   144619_r2c2 top target: N 462,672 (19278x24), 148 steps, 38.9 min, energy error 6.1e-13
+2026-11-04 12:24:44   144619_r2c8 top target: N 471,744 (19656x24), 148 steps, 38.6 min, energy error -2.2e-12
+2026-11-04 12:29:08   144619_r4c1 bottom target: N 482,112 (20088x24), 148 steps, 36.9 min, energy error -7.4e-13
+2026-11-04 12:48:23   144619_r2c2 top base: N 462,672 (19278x24), 148 steps, 27.1 min, energy error 6.2e-13
+2026-11-04 12:50:03   144619_r2c8 top base: N 471,744 (19656x24), 148 steps, 25.3 min, energy error -2.2e-12
+2026-11-04 13:00:20   144619_r4c1 bottom base: N 482,112 (20088x24), 148 steps, 31.2 min, energy error -7.6e-13
+2026-11-04 13:00:20 144619_r4c1 done: 592 steps total, 127.5 min | max |r| 0.18 % (c, tau 172.4 us)
+2026-11-04 13:23:13   144619_r2c8 bottom target: N 445,536 (18564x24), 148 steps, 33.2 min, energy error 6.5e-13
+2026-11-04 13:26:00   144619_r3c1 top target: N 424,944 (17706x24), 148 steps, 25.7 min, energy error -1.9e-14
+2026-11-04 13:34:23   144619_r2c2 bottom target: N 464,616 (19359x24), 148 steps, 46.0 min, energy error 3.1e-14
+2026-11-04 13:52:21   144619_r3c1 top base: N 424,944 (17706x24), 148 steps, 26.4 min, energy error 3.3e-14
+2026-11-04 13:52:55   144619_r2c8 bottom base: N 445,536 (18564x24), 148 steps, 29.7 min, energy error 6.9e-13
+2026-11-04 13:52:55 144619_r2c8 done: 592 steps total, 126.8 min | max |r| 0.11 % (a, tau 689.7 us)
+2026-11-04 14:10:01   144619_r2c2 bottom base: N 464,616 (19359x24), 148 steps, 35.6 min, energy error 6.2e-14
+2026-11-04 14:10:02 144619_r2c2 done: 592 steps total, 147.7 min | max |r| 19.98 % (d, tau 2759 us)
+2026-11-04 14:16:46   173419_r5c1 top target: N 405,840 (16910x24), 148 steps, 23.8 min, energy error 1.7e-12
+2026-11-04 14:22:58   144619_r3c1 bottom target: N 424,944 (17706x24), 148 steps, 30.6 min, energy error 8.4e-13
+2026-11-04 14:28:00   173419_r6c2 top target: N 399,600 (16650x24), 148 steps, 18.0 min, energy error 1.2e-12
+2026-11-04 14:32:04   173419_r5c1 top base: N 405,840 (16910x24), 148 steps, 15.3 min, energy error 1.7e-12
+2026-11-04 14:41:21   173419_r6c2 top base: N 399,600 (16650x24), 148 steps, 13.3 min, energy error 1.2e-12
+2026-11-04 14:46:39   144619_r3c1 bottom base: N 424,944 (17706x24), 148 steps, 23.7 min, energy error 8.7e-13
+2026-11-04 14:46:40 144619_r3c1 done: 592 steps total, 106.3 min | max |r| 0.22 % (a, tau 172.4 us)
+2026-11-04 14:59:04   173419_r4c2 top target: N 413,608 (15908x26), 148 steps, 12.4 min, energy error 4.5e-14
+2026-11-04 14:59:35   173419_r5c1 bottom target: N 429,336 (17889x24), 148 steps, 27.5 min, energy error -1.2e-12
+2026-11-04 15:01:17   173419_r6c2 bottom target: N 432,000 (18000x24), 148 steps, 19.9 min, energy error 1.1e-12
+2026-11-04 15:09:48   173419_r4c2 top base: N 413,608 (15908x26), 148 steps, 10.7 min, energy error 6.2e-14
+2026-11-04 15:20:32   173419_r6c2 bottom base: N 432,000 (18000x24), 148 steps, 19.3 min, energy error 1.1e-12
+2026-11-04 15:20:33 173419_r6c2 done: 592 steps total, 70.5 min | max |r| 0.29 % (c, tau 172.4 us)
+2026-11-04 15:21:41   173419_r4c2 bottom target: N 413,608 (15908x26), 148 steps, 11.9 min, energy error -1.9e-12
+2026-11-04 15:22:13   173419_r5c1 bottom base: N 429,336 (17889x24), 148 steps, 22.6 min, energy error -1.2e-12
+2026-11-04 15:22:13 173419_r5c1 done: 592 steps total, 89.3 min | max |r| 0.07 % (c, tau 172.4 us)
+2026-11-04 15:33:45   173419_r4c2 bottom base: N 413,608 (15908x26), 148 steps, 12.1 min, energy error -1.9e-12
+2026-11-04 15:33:45 173419_r4c2 done: 592 steps total, 47.1 min | max |r| 0.10 % (a, tau 689.7 us)
+2026-11-04 15:48:46   144619_r6c5 top target: N 407,232 (16968x24), 148 steps, 28.2 min, energy error -1.9e-13
+2026-11-04 15:53:11   173419_r1c4 top target: N 404,544 (16856x24), 148 steps, 31.0 min, energy error 1.2e-13
+2026-11-04 15:56:46   144619_r2c5 top target: N 396,576 (16524x24), 148 steps, 23.0 min, energy error -5.8e-13
+2026-11-04 16:10:25   173419_r1c4 top base: N 404,544 (16856x24), 148 steps, 17.2 min, energy error 1.2e-13
+2026-11-04 16:10:45   144619_r6c5 top base: N 407,232 (16968x24), 148 steps, 22.0 min, energy error -9.8e-14
+2026-11-04 16:16:47   144619_r2c5 top base: N 396,576 (16524x24), 148 steps, 20.0 min, energy error -5.0e-13
+2026-11-04 16:37:53   173419_r1c4 bottom target: N 404,544 (16856x24), 148 steps, 27.5 min, energy error 6.9e-13
+2026-11-04 16:38:57   144619_r2c5 bottom target: N 400,464 (16686x24), 148 steps, 22.2 min, energy error -2.2e-13
+2026-11-04 16:54:18   144619_r6c5 bottom target: N 411,264 (17136x24), 148 steps, 43.5 min, energy error 1.7e-12
+2026-11-04 16:54:53   173419_r1c4 bottom base: N 404,544 (16856x24), 148 steps, 17.0 min, energy error 6.9e-13
+2026-11-04 16:54:53 173419_r1c4 done: 592 steps total, 92.7 min | max |r| 24.83 % (d, tau 2759 us)
+2026-11-04 16:56:00   144619_r2c5 bottom base: N 400,464 (16686x24), 148 steps, 17.0 min, energy error -2.5e-13
+2026-11-04 16:56:00 144619_r2c5 done: 592 steps total, 82.2 min | max |r| 2.45 % (d, tau 2759 us)
+2026-11-04 17:04:39   173419_r3c2 top target: N 387,099 (14337x27), 148 steps, 9.8 min, energy error -2.3e-13
+2026-11-04 17:14:56   173419_r3c2 top base: N 387,099 (14337x27), 148 steps, 10.3 min, energy error -2.3e-13
+2026-11-04 17:16:34   144619_r6c5 bottom base: N 411,264 (17136x24), 148 steps, 22.3 min, energy error 1.7e-12
+2026-11-04 17:16:34 144619_r6c5 done: 592 steps total, 116.0 min | max |r| 1.46 % (a, tau 6.897 us)
+2026-11-04 17:17:32   173419_r9c2 top target: N 401,472 (16728x24), 148 steps, 21.5 min, energy error 2.7e-13
+2026-11-04 17:25:07   173419_r3c2 bottom target: N 406,782 (15066x27), 148 steps, 10.2 min, energy error -1.5e-12
+2026-11-04 17:33:59   173419_r9c2 top base: N 401,472 (16728x24), 148 steps, 16.5 min, energy error 2.6e-13
+2026-11-04 17:35:33   173419_r3c2 bottom base: N 406,782 (15066x27), 148 steps, 10.4 min, energy error -1.5e-12
+2026-11-04 17:35:33 173419_r3c2 done: 592 steps total, 40.7 min | max |r| 0.01 % (c, tau 172.4 us)
+2026-11-04 17:36:39   173419_r6c4 top target: N 384,912 (16038x24), 148 steps, 20.1 min, energy error 7.9e-13
+2026-11-04 17:49:53   144619_r1c7 top target: N 384,888 (16037x24), 148 steps, 14.3 min, energy error -7.7e-13
+2026-11-04 17:53:48   173419_r6c4 top base: N 384,912 (16038x24), 148 steps, 17.1 min, energy error 7.9e-13
+2026-11-04 17:57:41   173419_r9c2 bottom target: N 387,696 (16154x24), 148 steps, 23.7 min, energy error -1.2e-13
+2026-11-04 18:04:07   144619_r1c7 top base: N 384,888 (16037x24), 148 steps, 14.2 min, energy error -7.7e-13
+2026-11-04 18:12:19   173419_r6c4 bottom target: N 388,800 (16200x24), 148 steps, 18.5 min, energy error -3.3e-13
+2026-11-04 18:15:30   173419_r9c2 bottom base: N 387,696 (16154x24), 148 steps, 17.8 min, energy error -1.1e-13
+2026-11-04 18:15:30 173419_r9c2 done: 592 steps total, 79.5 min | max |r| 0.06 % (a, tau 689.7 us)
+2026-11-04 18:20:50   144619_r1c7 bottom target: N 384,888 (16037x24), 148 steps, 16.7 min, energy error -1.4e-12
+2026-11-04 18:27:06   173419_r6c4 bottom base: N 388,800 (16200x24), 148 steps, 14.8 min, energy error -2.5e-13
+2026-11-04 18:27:07 173419_r6c4 done: 592 steps total, 70.5 min | max |r| 1.50 % (c, tau 1.724 us)
+2026-11-04 18:37:22   144619_r1c6 top target: N 382,968 (15957x24), 148 steps, 21.9 min, energy error -1.6e-12
+2026-11-04 18:37:40   144619_r1c7 bottom base: N 384,888 (16037x24), 148 steps, 16.8 min, energy error -1.4e-12
+2026-11-04 18:37:40 144619_r1c7 done: 592 steps total, 62.1 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 18:42:35   173419_r5c6 top target: N 375,888 (15662x24), 148 steps, 15.5 min, energy error 1.4e-12
+2026-11-04 18:51:35   173419_r5c7 top target: N 375,888 (15662x24), 148 steps, 13.9 min, energy error 1.8e-12
+2026-11-04 18:55:11   144619_r1c6 top base: N 382,968 (15957x24), 148 steps, 17.8 min, energy error -1.6e-12
+2026-11-04 18:58:06   173419_r5c6 top base: N 375,888 (15662x24), 148 steps, 15.5 min, energy error 1.4e-12
+2026-11-04 19:05:26   173419_r5c7 top base: N 375,888 (15662x24), 148 steps, 13.8 min, energy error 1.8e-12
+2026-11-04 19:13:01   173419_r5c6 bottom target: N 375,888 (15662x24), 148 steps, 14.9 min, energy error 2.9e-13
+2026-11-04 19:14:24   144619_r1c6 bottom target: N 382,968 (15957x24), 148 steps, 19.2 min, energy error -2.0e-13
+2026-11-04 19:22:21   173419_r5c7 bottom target: N 375,888 (15662x24), 148 steps, 16.9 min, energy error 1.7e-12
+2026-11-04 19:27:47   173419_r5c6 bottom base: N 375,888 (15662x24), 148 steps, 14.8 min, energy error 2.9e-13
+2026-11-04 19:27:47 173419_r5c6 done: 592 steps total, 60.7 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 19:32:42   144619_r1c6 bottom base: N 382,968 (15957x24), 148 steps, 18.3 min, energy error -2.9e-13
+2026-11-04 19:32:42 144619_r1c6 done: 592 steps total, 77.2 min | max |r| 0.13 % (c, tau 172.4 us)
+2026-11-04 19:39:18   173419_r5c7 bottom base: N 375,888 (15662x24), 148 steps, 17.0 min, energy error 1.7e-12
+2026-11-04 19:39:18 173419_r5c7 done: 592 steps total, 61.6 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 19:42:25   173419_r6c5 top target: N 375,888 (15662x24), 148 steps, 14.6 min, energy error 6.7e-13
+2026-11-04 19:47:14   173419_r3c3 top target: N 371,304 (15471x24), 148 steps, 14.5 min, energy error -6.6e-13
+2026-11-04 19:53:51   173419_r3c6 top target: N 371,304 (15471x24), 148 steps, 14.5 min, energy error 1.3e-12
+2026-11-04 19:57:00   173419_r6c5 top base: N 375,888 (15662x24), 148 steps, 14.6 min, energy error 6.7e-13
+2026-11-04 20:01:46   173419_r3c3 top base: N 371,304 (15471x24), 148 steps, 14.5 min, energy error -6.6e-13
+2026-11-04 20:08:19   173419_r3c6 top base: N 371,304 (15471x24), 148 steps, 14.5 min, energy error 1.3e-12
+2026-11-04 20:13:18   173419_r6c5 bottom target: N 375,888 (15662x24), 148 steps, 16.3 min, energy error 1.1e-12
+2026-11-04 20:19:05   173419_r3c3 bottom target: N 371,304 (15471x24), 148 steps, 17.3 min, energy error -2.2e-13
+2026-11-04 20:24:50   173419_r3c6 bottom target: N 371,304 (15471x24), 148 steps, 16.5 min, energy error 1.4e-12
+2026-11-04 20:29:35   173419_r6c5 bottom base: N 375,888 (15662x24), 148 steps, 16.3 min, energy error 1.1e-12
+2026-11-04 20:29:35 173419_r6c5 done: 592 steps total, 61.8 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 20:36:26   173419_r3c3 bottom base: N 371,304 (15471x24), 148 steps, 17.3 min, energy error -2.2e-13
+2026-11-04 20:36:26 173419_r3c3 done: 592 steps total, 63.7 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 20:41:25   173419_r3c6 bottom base: N 371,304 (15471x24), 148 steps, 16.6 min, energy error 1.4e-12
+2026-11-04 20:41:25 173419_r3c6 done: 592 steps total, 62.1 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 20:45:38   173419_r4c5 top target: N 371,304 (15471x24), 148 steps, 16.0 min, energy error 1.1e-13
+2026-11-04 20:52:09   173419_r8c1 top target: N 371,304 (15471x24), 148 steps, 15.7 min, energy error 3.3e-12
+2026-11-04 20:56:27   173419_r5c3 top target: N 366,720 (15280x24), 148 steps, 15.0 min, energy error 2.4e-13
+2026-11-04 21:01:48   173419_r4c5 top base: N 371,304 (15471x24), 148 steps, 16.2 min, energy error 1.1e-13
+2026-11-04 21:07:53   173419_r8c1 top base: N 371,304 (15471x24), 148 steps, 15.7 min, energy error 3.3e-12
+2026-11-04 21:11:27   173419_r5c3 top base: N 366,720 (15280x24), 148 steps, 15.0 min, energy error 2.4e-13
+2026-11-04 21:12:04   173419_r4c5 bottom target: N 371,304 (15471x24), 148 steps, 10.3 min, energy error -2.6e-14
+2026-11-04 21:22:17   173419_r4c5 bottom base: N 371,304 (15471x24), 148 steps, 10.2 min, energy error -2.6e-14
+2026-11-04 21:22:17 173419_r4c5 done: 592 steps total, 52.7 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 21:25:46   173419_r5c3 bottom target: N 366,720 (15280x24), 148 steps, 14.3 min, energy error -2.2e-13
+2026-11-04 21:28:04   173419_r8c1 bottom target: N 371,304 (15471x24), 148 steps, 20.2 min, energy error 3.2e-12
+2026-11-04 21:34:59   173419_r7c4 top target: N 366,720 (15280x24), 148 steps, 12.7 min, energy error 1.1e-12
+2026-11-04 21:40:03   173419_r5c3 bottom base: N 366,720 (15280x24), 148 steps, 14.3 min, energy error -2.2e-13
+2026-11-04 21:40:03 173419_r5c3 done: 592 steps total, 58.6 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 21:48:08   173419_r7c4 top base: N 366,720 (15280x24), 148 steps, 13.2 min, energy error 1.1e-12
+2026-11-04 21:48:43   173419_r8c1 bottom base: N 371,304 (15471x24), 148 steps, 20.6 min, energy error 3.2e-12
+2026-11-04 21:48:43 173419_r8c1 done: 592 steps total, 72.3 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 21:49:16   173419_r3c5 top target: N 368,550 (14742x25), 148 steps, 9.2 min, energy error 3.6e-13
+2026-11-04 21:58:15   173419_r3c5 top base: N 368,550 (14742x25), 148 steps, 9.0 min, energy error 3.9e-13
+2026-11-04 22:02:55   173419_r7c4 bottom target: N 366,720 (15280x24), 148 steps, 14.8 min, energy error 1.3e-12
+2026-11-04 22:06:04   173419_r6c6 top target: N 364,800 (15200x24), 148 steps, 17.3 min, energy error 8.6e-13
+2026-11-04 22:07:08   173419_r3c5 bottom target: N 364,500 (14580x25), 148 steps, 8.9 min, energy error 6.9e-13
+2026-11-04 22:15:59   173419_r3c5 bottom base: N 364,500 (14580x25), 148 steps, 8.9 min, energy error 6.6e-13
+2026-11-04 22:15:59 173419_r3c5 done: 592 steps total, 35.9 min | max |r| 0.24 % (a, tau 6.897 us)
+2026-11-04 22:17:21   173419_r7c4 bottom base: N 366,720 (15280x24), 148 steps, 14.4 min, energy error 1.3e-12
+2026-11-04 22:17:21 173419_r7c4 done: 592 steps total, 55.1 min | max |r| 0.00 % (d, tau 2759 us)
+2026-11-04 22:21:02   173419_r6c6 top base: N 364,800 (15200x24), 148 steps, 15.0 min, energy error 9.0e-13
+2026-11-04 22:31:13   173419_r6c6 bottom target: N 364,800 (15200x24), 148 steps, 10.2 min, energy error 6.4e-13
+2026-11-04 22:40:28   173419_r6c6 bottom base: N 364,800 (15200x24), 148 steps, 9.3 min, energy error 7.1e-13
+2026-11-04 22:40:28 173419_r6c6 done: 592 steps total, 51.8 min | max |r| 0.03 % (b, tau 27.59 us)
+2026-11-04 22:40:29 runs done in 1988.9 min

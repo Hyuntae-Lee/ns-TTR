@@ -1,0 +1,18 @@
+3 vias, 3 to run, 3 workers
+  173419_r2c3 top target: N 357,552 (14898x24), 148 steps, 13.1 min, energy error -3.1e-13
+  173419_r6c3 top target: N 719,304 (16728x43), 148 steps, 16.4 min, energy error 1.8e-13
+  144619_r1c4 top target: N 788,970 (26299x30), 148 steps, 20.2 min, energy error -2.4e-15
+  173419_r2c3 top base: N 357,552 (14898x24), 148 steps, 12.2 min, energy error -3.1e-13
+  173419_r6c3 top base: N 719,304 (16728x43), 148 steps, 15.6 min, energy error 1.2e-13
+  173419_r2c3 bottom target: N 357,552 (14898x24), 148 steps, 14.7 min, energy error 1.1e-13
+  144619_r1c4 top base: N 788,970 (26299x30), 148 steps, 19.8 min, energy error -2.0e-13
+  173419_r6c3 bottom target: N 726,356 (16892x43), 148 steps, 16.6 min, energy error 1.2e-13
+  173419_r2c3 bottom base: N 357,552 (14898x24), 148 steps, 15.0 min, energy error 1.1e-13
+173419_r2c3 done: 592 steps total, 55.0 min | max |r| 0.00 % (d, tau 2759 us)
+  144619_r1c4 bottom target: N 788,970 (26299x30), 148 steps, 19.9 min, energy error -2.6e-13
+  173419_r6c3 bottom base: N 726,356 (16892x43), 148 steps, 16.5 min, energy error 1.7e-13
+173419_r6c3 done: 592 steps total, 65.1 min | max |r| 3.30 % (a, tau 27.59 us)
+  144619_r1c4 bottom base: N 788,970 (26299x30), 148 steps, 21.1 min, energy error -3.8e-13
+144619_r1c4 done: 592 steps total, 81.1 min | max |r| 1.98 % (d, tau 27.59 us)
+runs done in 81.1 min
+3 vias -> cases.csv (108 rows), verdict.csv; detected (default): 1

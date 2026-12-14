@@ -1,0 +1,3 @@
+  [3d-c] 173419_r2c3 top (pump 4 um): N 357,552 (14898x24), 148 steps, 13.3 min, energy error -3.3e-13
+  [3d-c] 173419_r2c3 bottom (pump 4 um): N 357,552 (14898x24), 148 steps, 20.9 min, energy error 1.3e-13
+[3d-c] 173419_r2c3: step far max dev 0.004 %, pulse peaks d/b - 1: -0.004, -0.004, -0.004, -0.004, -0.004, -0.004, -0.004, -0.004, -0.005
