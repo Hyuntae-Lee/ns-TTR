@@ -1,0 +1,6 @@
+2 vias, 2 to run, 2 workers; conditions: multi_void study defaults
+  173419_r6c1: N = 341,250 (8750 x 39), 6 zoned voids, R_cu 45.3 um
+  144619_r5c2: N = 651,168 (11628 x 56), 16 zoned voids, R_cu 44.7 um
+13:55:47  173419_r6c1      voids   6  N=  341,250  peak  0.002248 mK at 1000.0 us  ratio   0.106 %  via-ideal     5.25 mK  불가(잡음+비율)  (19.0 min)
+14:11:20  144619_r5c2      voids  20  N=  651,168  peak     2.128 mK at   27.5 us  ratio   1.592 %  via-ideal     11.5 mK  불가(비율)  (34.5 min)
+all done in 34.5 min

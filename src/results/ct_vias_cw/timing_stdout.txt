@@ -1,0 +1,2 @@
+start: 2 vias, 2 to run, workers 2, thresholds {'k': 0.8947204546081511, 'p': 20.1, 'sigma_k': 0.2982401515360504}
+done 144619_r1c3: N 416,328  Δk/k -0.055 %  pump ΔT +0.23 mK  far ΔT -0.14 mK  k filled/ideal -4.51 %  45.5 min

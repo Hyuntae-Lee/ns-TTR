@@ -1,0 +1,6 @@
+10 vias, 10 to run, 3 workers
+144619_r3c5 cw: N 711,298 (15134x47), 201 steps, 50.6 min | void signal pump h10 +0.01 % shape +0.00 % | far h10 +0.07 % shape +0.01 % | wall effect pump shape -1.76 % far shape +0.93 %
+144619_r1c5 cw: N 686,205 (17595x39), 201 steps, 51.3 min | void signal pump h10 +0.02 % shape +0.01 % | far h10 +0.07 % shape +0.01 % | wall effect pump shape +1.80 % far shape +0.99 %
+144619_r1c4 cw: N 709,650 (23655x30), 201 steps, 59.2 min | void signal pump h10 +0.94 % shape +0.21 % | far h10 -3.15 % shape -0.28 % | wall effect pump shape -1.66 % far shape +0.88 %
+144619_r3c5 pulse: N 711,298 (15134x47), 212 steps, 52.2 min | void signal pump h10 +0.00 % shape +0.00 % | far h10 +0.09 % shape -0.03 % | wall effect pump shape +4.25 % far shape -4.40 %
+144619_r1c5 pulse: N 686,205 (17595x39), 212 steps, 51.9 min | void signal pump h10 +0.01 % shape +0.00 % | far h10 -0.16 % shape -0.04 % | wall effect pump shape +4.55 % far shape -3.65 %

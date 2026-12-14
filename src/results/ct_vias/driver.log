@@ -1,0 +1,86 @@
+81 vias, 78 to run, 4 workers; conditions: multi_void study defaults
+  144619_r1c6: N = 317,856 (13244 x 24), 4 zoned voids, R_cu 44.8 um
+  144619_r1c5: N = 400,330 (10535 x 38), 13 zoned voids, R_cu 44.4 um
+  144619_r1c7: N = 197,064 (8211 x 24), 0 zoned voids, R_cu 44.4 um
+  144619_r2c1: N = 476,721 (10143 x 47), 12 zoned voids, R_cu 43.9 um
+17:36:39  144619_r1c7      voids   0  N=  197,064  peak         0 mK at    0.0 us  ratio   0.000 %  via-ideal      6.4 mK  불가(잡음+비율)  (15.1 min)
+  144619_r2c2: N = 257,040 (10710 x 24), 9 zoned voids, R_cu 44.6 um
+17:45:15  144619_r1c6      voids   4  N=  317,856  peak 0.0003838 mK at 1000.0 us  ratio   0.018 %  via-ideal     6.16 mK  불가(잡음+비율)  (23.6 min)
+  144619_r2c3: N = 579,852 (9828 x 59), 5 zoned voids, R_cu 46.4 um
+17:47:48  144619_r1c5      voids  16  N=  400,330  peak  0.001987 mK at 1000.0 us  ratio   0.093 %  via-ideal     7.03 mK  불가(잡음+비율)  (26.2 min)
+  144619_r2c4: N = 461,188 (8869 x 52), 2 zoned voids, R_cu 45.0 um
+17:51:32  144619_r2c1      voids  15  N=  476,721  peak  0.001095 mK at 1000.0 us  ratio   0.050 %  via-ideal     7.11 mK  불가(잡음+비율)  (29.9 min)
+  144619_r2c5: N = 237,888 (9912 x 24), 2 zoned voids, R_cu 45.0 um
+18:08:10  144619_r2c2      voids  11  N=  257,040  peak  0.001663 mK at 1000.0 us  ratio   0.078 %  via-ideal      6.6 mK  불가(잡음+비율)  (31.5 min)
+  144619_r2c6: N = 311,355 (9435 x 33), 3 zoned voids, R_cu 44.4 um
+18:13:13  144619_r2c5      voids   3  N=  237,888  peak 0.0002928 mK at  276.7 us  ratio   0.005 %  via-ideal     7.31 mK  불가(잡음+비율)  (21.7 min)
+  144619_r2c7: N = 307,188 (8533 x 36), 1 zoned voids, R_cu 44.4 um
+18:16:01  144619_r2c4      voids   4  N=  461,188  peak 0.0001539 mK at  381.7 us  ratio   0.003 %  via-ideal     6.66 mK  불가(잡음+비율)  (28.2 min)
+  144619_r2c8: N = 266,760 (11115 x 24), 8 zoned voids, R_cu 46.7 um
+18:23:29  144619_r2c3      voids   6  N=  579,852  peak   0.00181 mK at  485.3 us  ratio   0.045 %  via-ideal     7.05 mK  불가(잡음+비율)  (38.2 min)
+  144619_r3c1: N = 275,040 (11460 x 24), 10 zoned voids, R_cu 44.5 um
+18:26:24  144619_r2c6      voids   3  N=  311,355  peak  0.004153 mK at  485.3 us  ratio   0.104 %  via-ideal     6.46 mK  불가(잡음+비율)  (18.2 min)
+  144619_r3c2: N = 304,512 (12688 x 24), 11 zoned voids, R_cu 45.1 um
+18:30:53  144619_r2c7      voids   1  N=  307,188  peak 0.0003476 mK at  507.5 us  ratio   0.009 %  via-ideal     6.18 mK  불가(잡음+비율)  (17.6 min)
+  144619_r3c3: N = 522,474 (9858 x 53), 8 zoned voids, R_cu 46.2 um
+18:49:35  144619_r2c8      voids  14  N=  266,760  peak   0.04653 mK at   65.2 us  ratio   0.278 %  via-ideal     6.21 mK  불가(잡음+비율)  (33.5 min)
+  144619_r3c4: N = 607,936 (10304 x 59), 6 zoned voids, R_cu 45.7 um
+18:57:28  144619_r3c1      voids  13  N=  275,040  peak    0.2543 mK at   27.5 us  ratio   0.189 %  via-ideal     13.9 mK  불가(잡음+비율)  (34.0 min)
+  144619_r3c5: N = 493,856 (10736 x 46), 7 zoned voids, R_cu 45.8 um
+19:03:17  144619_r3c3      voids   9  N=  522,474  peak  0.000942 mK at 1000.0 us  ratio   0.044 %  via-ideal     6.59 mK  불가(잡음+비율)  (32.4 min)
+  144619_r3c6: N = 269,724 (10374 x 26), 5 zoned voids, R_cu 44.9 um
+19:05:29  144619_r3c2      voids  15  N=  304,512  peak   0.06817 mK at   63.1 us  ratio   0.397 %  via-ideal     5.97 mK  불가(잡음+비율)  (39.0 min)
+  144619_r3c7: N = 381,276 (9078 x 42), 3 zoned voids, R_cu 44.8 um
+19:20:33  144619_r3c6      voids   5  N=  269,724  peak 0.0001473 mK at 1000.0 us  ratio   0.007 %  via-ideal     6.88 mK  불가(잡음+비율)  (17.2 min)
+  144619_r4c1: N = 275,400 (11475 x 24), 12 zoned voids, R_cu 44.6 um
+19:27:50  144619_r3c4      voids  10  N=  607,936  peak   0.03163 mK at   47.5 us  ratio   0.150 %  via-ideal     5.69 mK  불가(잡음+비율)  (38.2 min)
+  144619_r4c2: N = 560,560 (12740 x 44), 11 zoned voids, R_cu 45.4 um
+19:28:19  144619_r3c7      voids   3  N=  381,276  peak 0.0002227 mK at 1000.0 us  ratio   0.010 %  via-ideal     5.65 mK  불가(잡음+비율)  (22.8 min)
+  144619_r4c3: N = 458,388 (10914 x 42), 11 zoned voids, R_cu 44.6 um
+19:29:34  144619_r3c5      voids   8  N=  493,856  peak 0.0009668 mK at 1000.0 us  ratio   0.045 %  via-ideal      6.5 mK  불가(잡음+비율)  (32.1 min)
+  144619_r4c4: N = 347,516 (8476 x 41), 3 zoned voids, R_cu 44.5 um
+19:50:33  144619_r4c4      voids   5  N=  347,516  peak 0.0005858 mK at 1000.0 us  ratio   0.027 %  via-ideal     6.57 mK  불가(잡음+비율)  (20.9 min)
+  144619_r4c5: N = 425,292 (10126 x 42), 4 zoned voids, R_cu 44.7 um
+19:57:47  144619_r4c3      voids  18  N=  458,388  peak   0.05646 mK at   52.3 us  ratio   0.288 %  via-ideal     5.46 mK  불가(잡음+비율)  (29.4 min)
+  144619_r4c6: N = 500,850 (11925 x 42), 13 zoned voids, R_cu 45.0 um
+19:58:09  144619_r4c1      voids  21  N=  275,400  peak   0.09665 mK at   27.7 us  ratio   0.119 %  via-ideal      6.5 mK  불가(잡음+비율)  (37.6 min)
+  144619_r4c7: N = 277,530 (9570 x 29), 2 zoned voids, R_cu 44.4 um
+20:04:07  144619_r4c2      voids  15  N=  560,560  peak   0.04904 mK at   27.9 us  ratio   0.073 %  via-ideal     6.03 mK  불가(잡음+비율)  (36.2 min)
+  144619_r4c8: N = 446,520 (11163 x 40), 2 zoned voids, R_cu 44.5 um
+20:14:37  144619_r4c7      voids   4  N=  277,530  peak 0.0003693 mK at  836.0 us  ratio   0.015 %  via-ideal     5.69 mK  불가(잡음+비율)  (16.4 min)
+  144619_r5c1: N = 444,000 (12000 x 37), 15 zoned voids, R_cu 44.1 um
+20:16:23  144619_r4c5      voids   6  N=  425,292  peak    0.1684 mK at   27.5 us  ratio   0.125 %  via-ideal     6.31 mK  불가(잡음+비율)  (25.8 min)
+  144619_r5c2: N = 651,168 (11628 x 56), 16 zoned voids, R_cu 44.7 um
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "D:\projects\ns-TTR Simulator\git\src\studies\ct_vias.py", line 168, in run_via
+    base, void, sig = run_pair(cfg, store_fields=True)
+                      ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\ns-TTR Simulator\git\src\ttr_sim\validation.py", line 47, in run_pair
+    base = run_case(base_cfg, progress=_sub_progress(progress, 0, 2, "baseline (void 없음)" + (" (3D, void 채움)" if needs_3d(base_cfg) else "")),
+                    store_fields=store_fields)
+  File "D:\projects\ns-TTR Simulator\git\src\ttr_sim\validation.py", line 27, in run_case
+    return run_simulation_3d(cfg, progress=progress, store_fields=store_fields)
+  File "D:\projects\ns-TTR Simulator\git\src\ttr_sim\solver3d.py", line 544, in run_simulation_3d
+    T = solver.solve(rhs, T)
+  File "D:\projects\ns-TTR Simulator\git\src\ttr_sim\solver3d.py", line 400, in solve
+    raise RuntimeError("3D 선형해가 수렴하지 않았습니다 (반복 솔버). Δt 성장률을 낮추거나 격자를 조정하세요.")
+RuntimeError: 3D 선형해가 수렴하지 않았습니다 (반복 솔버). Δt 성장률을 낮추거나 격자를 조정하세요.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\projects\ns-TTR Simulator\git\src\studies\ct_vias.py", line 254, in <module>
+    main()
+    ~~~~^^
+  File "D:\projects\ns-TTR Simulator\git\src\studies\ct_vias.py", line 248, in main
+    for _ in pool.imap_unordered(run_via, todo):
+             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+RuntimeError: 3D 선형해가 수렴하지 않았습니다 (반복 솔버). Δt 성장률을 낮추거나 격자를 조정하세요.

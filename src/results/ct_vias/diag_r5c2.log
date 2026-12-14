@@ -1,0 +1,8 @@
+as-is grid 51 228 56 N 651168 void cells 1120 surface row: copper 0.55 void 0.00 glass 0.45
+  C min -2.03e-08 max 5.15e-08; Lap diag min -2.18e-02 max 6.56e-01; offdiag positive? True
+  theta 1.0: setup 9 s, CG 400 it info 400, residual 1.8e+04
+  theta 0.5: setup 11 s, CG 400 it info 400, residual 7.3e+01
+filled grid 51 228 56 N 651168 void cells 0 surface row: copper 0.55 void 0.00 glass 0.45
+  C min -2.03e-08 max 5.15e-08; Lap diag min -2.18e-02 max 6.56e-01; offdiag positive? True
+  theta 1.0: setup 9 s, CG 400 it info 400, residual 2.1e+03
+  theta 0.5: setup 8 s, CG 400 it info 400, residual 9.2e+00

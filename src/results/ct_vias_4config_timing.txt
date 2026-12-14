@@ -1,0 +1,2 @@
+1 vias, 1 to run, 1 workers
+173419_r2c3 cw: N 295,200 (12300x24), 201 steps, 26.3 min | void signal pump h10 +0.00 % shape +0.00 % | far h10 +0.00 % shape +0.00 % | wall effect pump shape -1.55 % far shape +0.88 %

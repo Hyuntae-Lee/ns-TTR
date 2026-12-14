@@ -1,0 +1,2 @@
+﻿id,n_components,void_volume_um3,largest_eq_diam_um,shallowest_um,deepest_um,touches_pump_face,wall_R_min_um,wall_R_mean_um,dk_pct,detect_k,dT_pump_max_mK,detect_p,dT_far_max_mK,dT_diff_max_mK,dRR_pump_1e6,dphi_far_deg,f_dphi_far,R_th_rel_pct,k_filled,k_filled_vs_ideal_pct,unknowns,wall_min
+144619_r1c3,5,1265,10.3,178.7,470.1,False,33.5,36.3,-0.0548,False,0.229,False,-0.137,0.343,0.034,-0.046,1261,0.032,384.37,-4.51,416328,45.5

@@ -1,0 +1,121 @@
+3 vias, 3 to run, 3 workers; conditions: multi_void study defaults
+  173419_r2c3: N = 187,272 (7803 x 24), 0 zoned voids, R_cu 43.4 um
+  144619_r1c3: N = 244,800 (10200 x 24), 3 zoned voids, R_cu 44.2 um
+  144619_r1c4: N = 462,600 (15420 x 30), 11 zoned voids, R_cu 44.9 um
+  [figure failed for 173419_r2c3: ValueError('min() iterable argument is empty')]
+17:11:16  173419_r2c3      voids   0  N=  187,272  peak         0 mK at    0.0 us  ratio   0.000 %  via-ideal        5 mK  불가(잡음+비율)  (21.0 min)
+17:17:32  144619_r1c3      voids   5  N=  244,800  peak  0.001679 mK at  396.7 us  ratio   0.036 %  via-ideal     6.31 mK  불가(잡음+비율)  (27.3 min)
+\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 210, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 299, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 210, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 299, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+17:09:42  144619_r1c3      voids   5  N=  244,800  peak  0.001679 mK at  396.7 us  ratio   0.036 %  via-ideal     6.31 mK  불가(잡음+비율)  (28.7 min)
+Process SpawnPoolWorker-2:
+Traceback (most recent call last):
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 210, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 299, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 210, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 299, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+17:16:18  144619_r1c4      voids  12  N=  462,600  peak    0.1428 mK at  336.7 us  ratio   2.731 %  via-ideal     6.07 mK  불가(잡음)  (35.3 min)
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 210, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 299, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 210, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hyuntae Lee\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 299, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed

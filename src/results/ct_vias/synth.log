@@ -1,0 +1,7 @@
+components: [(2094, 70.2, 20.0, 9.99, 10.02)] analytic volume 2094
+analytic grid nr 51 nz 133 nth 18 N 122094
+voxel grid nr 51 nz 162 nth 32 N 264384
+analytic: 162 s, base peak 129.9488 mK, void-base peak 0.0994 mK at 48.5 us, ratio 0.587 %, base 3D False, energy err 4.9e-13
+voxel: 567 s, base peak 129.8110 mK, void-base peak 0.0950 mK at 48.5 us, ratio 0.559 %, base 3D True, energy err 1.1e-12
+baseline curves: max rel diff 1.81e-03
+void signal peak ratio voxel/analytic = 0.956
