@@ -43,8 +43,9 @@ def _sub_progress(progress: Progress, i: int, n: int, label: str):
 def run_pair(cfg: SimConfig, progress: Progress = None, store_fields: bool = True) -> tuple[SimResult, SimResult, dict]:
     """Run baseline (no void) and void case; return both plus the void-signal metrics.
     `store_fields=False` skips the full-field snapshots (validation re-runs never display them)."""
-    base = run_simulation(baseline_config(cfg), progress=_sub_progress(progress, 0, 2, "baseline (void 없음)"),
-                          store_fields=store_fields)
+    base_cfg = baseline_config(cfg)
+    base = run_case(base_cfg, progress=_sub_progress(progress, 0, 2, "baseline (void 없음)" + (" (3D, void 채움)" if needs_3d(base_cfg) else "")),
+                    store_fields=store_fields)
     if cfg.void.enabled:
         label = "void 포함 (3D)" if needs_3d(cfg) else "void 포함"
         void = run_case(cfg, progress=_sub_progress(progress, 1, 2, label), store_fields=store_fields)

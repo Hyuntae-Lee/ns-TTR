@@ -212,7 +212,10 @@ def setup_mpl():
     import matplotlib.pyplot as plt
     plt.rcParams["font.family"] = ["Malgun Gothic", "DejaVu Sans"]      # DejaVu as fallback for glyphs Malgun lacks (minus signs)
     plt.rcParams["axes.unicode_minus"] = False
-    plt.rcParams["mathtext.fontset"] = "dejavusans"
+    plt.rcParams["mathtext.fontset"] = "custom"                           # tick labels of log axes go through mathtext
+    plt.rcParams["mathtext.rm"] = "DejaVu Sans"
+    plt.rcParams["mathtext.it"] = "DejaVu Sans:italic"
+    plt.rcParams["mathtext.bf"] = "DejaVu Sans:bold"
     return plt
 
 
@@ -263,7 +266,7 @@ def make_case_figure(case: dict, row: dict):
 
     # ---- plan view (x, y): all voids with their depths
     ax = fig.add_subplot(gs[0, 1])
-    depths = [v["depth"] for v in voids]
+    depths = [v["depth"] for v in voids] or [70.0]
     norm = plt.Normalize(min(60.0, min(depths)), max(220.0, max(depths)))
     cm2 = plt.get_cmap("viridis_r")
     ax.add_patch(Circle((0, 0), ROD_R_UM, fill=False, color="k", lw=1.5))

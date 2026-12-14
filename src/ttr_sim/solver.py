@@ -48,7 +48,16 @@ class Geometry:
     R_out: Optional[float] = None      # outer radius of the domain, m (None: automatic shell that grows with the window;
                                        # R_out <= R_cu: no shell at all, i.e. an adiabatic rod side)
     outer_bc: str = "adiabatic"        # boundary at r = R_out: "adiabatic" (default) | "isothermal" (held at T0, e.g. a
-                                       # neighbouring via treated as a perfect heat sink, spec CW §2.1)
+                                       # neighbouring via treated as a perfect heat sink, spec CW §2.1) | "convective"
+                                       # (h = outer_h to the ambient T0; the edge of a plate in air)
+    # Convection to the ambient T0 on the faces z = 0 and z = L (transmission geometry, bottom stack disabled), W/(m^2 K).
+    # 0 (default) keeps the adiabatic faces; only matters on the ~0.1 s and longer scale (plate in air, saturation).
+    face_h: float = 0.0
+    outer_h: Optional[float] = None    # h at r = R_out for outer_bc "convective" (None: face_h)
+    # Off-centre pump and probe (3-D only): the beam stays on the axis of the grid and the rod is displaced by this much
+    # along x.  R_cu is then the rod radius + |rod_offset| (the copper region of the grid) and the voids are given
+    # relative to the beam.  0 (default): centred beam.
+    rod_offset: float = 0.0
 
 
 @dataclass
@@ -264,6 +273,13 @@ class Numerics:
                                  # used when the far-face probe matters, i.e. CW transmission)
     spot_theta_cells: int = 12   # azimuthal sectors over the half circle for a non-axisymmetric spot without voids (3-D; 24 changes nothing)
     theta_max: float = math.pi / 12   # coarsest azimuthal spacing away from the void (3-D runs)
+    # Thickness of the uniform axial surface layer (spacing dz) at the pump face, m.  None (default): derived from the
+    # pulse, 10 sqrt(alpha tau_p) (>= 5 dz).  Set it to keep one grid for runs with different pulse widths (a CW step
+    # and the direct pulses it is compared with) or for a thin fine layer graded to a coarser interior.
+    surface_layer: Optional[float] = None
+    # Spacing of the surface layer and of the far-face layer, m.  None (default): dz.  A finer value refines only the two
+    # face layers (short pulses on both faces) without refining the void zones, whose spacing follows dz.
+    dz_surface: Optional[float] = None
     max_cells: int = 600_000
     max_steps: int = 400_000
 
@@ -280,6 +296,9 @@ class SimConfig:
     # Additional voids (same k / rho_cp as `void`).  `void` stays the primary one (GUI, presets, tests);
     # several voids anywhere in the rod run in the full-circle 3-D solver.
     extra_voids: tuple = ()
+    # Voxel (CT) material (ttr_sim.voxels.VoxelMaterial): replaces the analytic copper / silica / void description
+    # inside the rod length.  `void` / `extra_voids` then only define the grid zones (see VoxelMaterial.zoning_voids).
+    voxel: Optional[object] = None
 
     @property
     def voids(self) -> list:
@@ -287,6 +306,14 @@ class SimConfig:
         if not self.void.enabled:
             return []
         return [self.void, *self.extra_voids]
+
+    @property
+    def zone_voids(self) -> list:
+        """Voids that shape the grid: the enabled ones, or, with a voxel material, all of them regardless of
+        `enabled` (the baseline must use the void run's grid)."""
+        if self.voxel is not None:
+            return [self.void, *self.extra_voids]
+        return self.voids
 
     @property
     def z_total(self) -> float:
@@ -613,12 +640,18 @@ def _zoned_axis(zones: list, total_end: float, ratio: float) -> np.ndarray:
             s2 = min(e - sp, s + (sp - zones[i - 1][2]) / (ratio - 1.0))          # coarser zone after a finer one
         if i + 1 < len(zones) and abs(zones[i + 1][0] - e) < 1e-15 and sp > 1.5 * zones[i + 1][2]:
             e2 = max(s2 + sp, e - (sp - zones[i + 1][2]) / (ratio - 1.0))        # coarser zone before a finer one
+        # a zone narrower than its spacing must not be pushed outside itself (it would overlap its neighbours
+        # and the faces would run backwards): the carved transition is confined to the zone
+        s2, e2 = max(s, s2), min(e, e2)
         if e2 - s2 > 1e-15:
             adj.append((s2, e2, sp, [p for p in bp if s2 < p < e2]))
     zones = adj
     faces = [np.array([0.0])]
     pos, prev_sp = 0.0, zones[0][2]
     for (s, e, sp, bp) in zones:
+        if e <= pos + 1e-15:                              # swallowed by what has already been laid down
+            continue
+        s = max(s, pos)
         if s > pos + 1e-15:
             faces.append(_graded_faces(pos, s, prev_sp, sp, ratio))
         faces.append(_segmented(s, bp, e, sp)[1:])
@@ -627,6 +660,8 @@ def _zoned_axis(zones: list, total_end: float, ratio: float) -> np.ndarray:
         faces.append(_stretched_faces(pos, total_end, prev_sp, ratio))
     f = np.concatenate(faces)
     f[-1] = total_end
+    if np.any(np.diff(f) <= 0):
+        raise ValueError("격자 면이 단조증가가 아닙니다 (구역 정의 오류): " + repr(zones[:6]))
     return f
 
 
@@ -649,18 +684,31 @@ def build_grid(cfg: SimConfig) -> Grid:
     void_list = [cfg.void, *cfg.extra_voids]
 
     # ---- axial zones
-    z_s = min(g.L, max(10.0 * math.sqrt(cfg.copper.alpha * la.tau_p), 5.0 * dz))
-    if dr < dz:
+    if n.surface_layer is None:
+        z_s = min(g.L, max(10.0 * math.sqrt(cfg.copper.alpha * la.tau_p), 5.0 * dz))
+    else:
+        z_s = min(g.L, float(n.surface_layer))
+    d_face = dz if n.dz_surface is None else float(n.dz_surface)
+    if n.dz_surface is not None:
+        zones_z = [(0.0, z_s, d_face, [])]
+    elif dr < dz:
         z_layer = min(2.0 * la.w, z_s)
         zones_z = [(0.0, z_layer, dr, []), (z_layer, z_s, dz, [])]
     else:
         zones_z = [(0.0, z_s, dz, [])]
+    vx = cfg.voxel
+    if vx is not None:                                # voxel material: cap the cell size everywhere inside the rod
+        zones_z = [(a, b, min(d, vx.dz_cap), bp) for (a, b, d, bp) in zones_z]
+        if z_s < g.L:
+            zones_z = _insert_zone(zones_z, (z_s, g.L, vx.dz_cap, []))
     for v in void_list:
         if v.thickness > 0 and v.depth < g.L:        # zone kept even for the baseline (same grid)
             m = min(v.thickness, 5.0 * dz_v)
             zones_z = _insert_zone(zones_z, (max(0.0, v.depth - m), min(g.L, v.z_bottom + m), dz_v, [v.depth, v.z_bottom]))
+    if n.dz_surface is not None:                      # explicit face layer: it wins over a void zone touching the face
+        zones_z = _insert_zone(zones_z, (0.0, z_s, d_face, []))
     if n.far_layer > 0:                               # far-face probe zone (CW transmission): uniform dz against z = L
-        zones_z = _insert_zone(zones_z, (max(0.0, g.L - n.far_layer), g.L, dz, []))
+        zones_z = _insert_zone(zones_z, (max(0.0, g.L - n.far_layer), g.L, d_face, []))
     b = cfg.bottom
     if b.enabled:
         # bottom stack: faces exactly at z = L and at the oxide/pad interface; thin oxide resolved by 4 cells,
@@ -675,6 +723,11 @@ def build_grid(cfg: SimConfig) -> Grid:
     # ---- radial zones inside the copper
     r_s = min(g.R_cu, 2.0 * la.w)
     zones_r = [(0.0, r_s, dr, [])]
+    if vx is not None:                                # cap inside the rod, fine band across the real copper wall
+        if r_s < g.R_cu:
+            zones_r = _insert_zone(zones_r, (r_s, g.R_cu, vx.dr_cap, []))
+        r_lo = max(r_s, float(vx.wall_radius().min()) - 3e-6)
+        zones_r = _insert_zone(zones_r, (r_lo, g.R_cu, vx.dr_wall, []))
     for v in void_list:
         if v.r_half > 0:                              # zone kept even for the baseline (same grid)
             m = min(v.r_half, 5.0 * dr_v)
@@ -819,14 +872,27 @@ def sink_conductances(cfg: SimConfig, grid: Grid, k: np.ndarray) -> np.ndarray:
     radial column when `Geometry.outer_bc` is "isothermal"; zero otherwise."""
     nr, nz = grid.nr, grid.nz
     g = np.zeros(nr * nz)
+    geo = cfg.geometry
     if cfg.bottom.enabled and cfg.bottom.sink == "isothermal":
         g[-nr:] = k[-1, :] * grid.face_area_z / (0.5 * grid.dz_c[-1])
-    if cfg.geometry.outer_bc == "isothermal":
+    if geo.outer_bc == "isothermal":
         A_side = 2.0 * math.pi * grid.r_faces[-1] * grid.dz_c                    # (nz,) outer face area per row
         g2 = g.reshape(nz, nr)
         g2[:, -1] += k[:, -1] * A_side / (grid.r_faces[-1] - grid.r_c[-1])
-    elif cfg.geometry.outer_bc != "adiabatic":
-        raise ValueError(f"Geometry.outer_bc must be 'adiabatic' or 'isothermal', got {cfg.geometry.outer_bc!r}")
+    elif geo.outer_bc == "convective":
+        h_out = geo.face_h if geo.outer_h is None else geo.outer_h
+        if h_out > 0:                                 # convective edge: h A_side per row (ambient T0), no cell resistance
+            A_side = 2.0 * math.pi * grid.r_faces[-1] * grid.dz_c
+            g2 = g.reshape(nz, nr)
+            g2[:, -1] += h_out * A_side
+    elif geo.outer_bc != "adiabatic":
+        raise ValueError(f"Geometry.outer_bc must be 'adiabatic', 'isothermal' or 'convective', got {geo.outer_bc!r}")
+    if geo.face_h > 0:                                # convective faces z = 0 and z = L (air-backed plate)
+        if cfg.bottom.enabled:
+            raise ValueError("Geometry.face_h needs the bottom stack disabled (the far face must be the domain's last row)")
+        g2 = g.reshape(nz, nr)
+        g2[0, :] += geo.face_h * grid.face_area_z
+        g2[-1, :] += geo.face_h * grid.face_area_z
     return g
 
 
@@ -843,6 +909,8 @@ def far_face_reconstructor(cfg: SimConfig, grid: Grid, k: np.ndarray, r_extra: n
         g_bottom = np.zeros(nr)                            # W/K through the domain's last face only (no side sink)
         if cfg.bottom.enabled and cfg.bottom.sink == "isothermal":
             g_bottom = k[-1, :] * grid.face_area_z / (0.5 * grid.dz_c[-1])
+        if cfg.geometry.face_h > 0 and not cfg.bottom.enabled:
+            g_bottom = g_bottom + cfg.geometry.face_h * grid.face_area_z     # convective far face (flux h T_c, first order)
         g_far = g_bottom / grid.face_area_z                # W/(m^2 K)
 
         def far_face(T2):
@@ -1031,6 +1099,8 @@ def baseline_config(cfg: SimConfig) -> SimConfig:
     grid zones (built from void and extra_voids regardless of `enabled`) stay identical.  A baseline on a
     different grid would differ from the void run by a discretisation offset present from t = 0, which for
     many small voids is as large as the void signal itself."""
+    if cfg.voxel is not None:                        # voxel material: the same via with its voids filled with copper
+        return replace(cfg, voxel=cfg.voxel.filled_copy())
     return replace(cfg, void=replace(cfg.void, enabled=False))
 
 

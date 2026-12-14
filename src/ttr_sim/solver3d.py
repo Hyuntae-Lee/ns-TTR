@@ -51,13 +51,16 @@ TWO_PI = 2.0 * math.pi
 def needs_3d(cfg: SimConfig) -> bool:
     """3-D is required as soon as one void is displaced from the axis (several on-axis voids stay 2-D), or the
     pump spot is not axisymmetric (elliptical / off-centre flat spot)."""
-    return any(v.r_center > 0.0 for v in cfg.voids) or not cfg.laser.axisymmetric
+    return (cfg.voxel is not None or any(v.r_center > 0.0 for v in cfg.voids) or not cfg.laser.axisymmetric
+            or cfg.geometry.rod_offset != 0.0)
 
 
 def full_circle(cfg: SimConfig) -> bool:
     """Full 0..2 pi domain: more than one void, or a void away from the theta = 0 half-plane.  A single
     void at theta = 0 keeps the mirror-symmetric half cylinder; so does a non-axisymmetric spot, whose
     ellipse axes and offset lie along x (theta = 0)."""
+    if cfg.voxel is not None:                        # a real via is never axisymmetric
+        return True
     voids = cfg.voids
     if len(voids) > 1:
         return True
@@ -131,7 +134,7 @@ def theta_faces(cfg: SimConfig) -> np.ndarray:
         faces[-1] = math.pi
         return faces
     zones = []
-    for v in cfg.voids:
+    for v in cfg.zone_voids:
         half = void_angular_halfwidth(v)
         d_fine = min(2.0 * half / n.void_cells, n.theta_max)
         if half >= math.pi / 2 - 1e-12:                       # the void contains the axis: seen from every theta
@@ -191,18 +194,29 @@ def material_map_3d(cfg: SimConfig, grid, th_faces: np.ndarray) -> np.ndarray:
     mat = np.full((grid.nz, grid.nr, nth), MAT_COPPER, dtype=np.int8)
     if not cfg.geometry.homogeneous_copper:
         mat[:, rc >= cfg.geometry.R_cu, :] = MAT_SILICA
+    x_rod = cfg.geometry.rod_offset
     X = rc[None, :, None] * np.cos(th_c)[None, None, :]              # (1, nr, nth)
     Y = rc[None, :, None] * np.sin(th_c)[None, None, :]
     Z = zc[:, None, None]
     in_rod = rc[None, :, None] < cfg.geometry.R_cu
-    for v in cfg.voids:
-        xc, yc = v.r_center * math.cos(v.theta), v.r_center * math.sin(v.theta)
-        rho2 = (X - xc) ** 2 + (Y - yc) ** 2                         # squared distance from the void axis
-        if v.shape == "ellipse":
-            inside = rho2 / v.r_half ** 2 + ((Z - v.z_center) / (0.5 * v.thickness)) ** 2 < 1.0
-        else:
-            inside = (rho2 < v.r_half ** 2) & (Z >= v.depth) & (Z < v.z_bottom)
-        mat[np.broadcast_to(inside & in_rod, mat.shape)] = MAT_VOID
+    if x_rod != 0.0:                                 # rod displaced along x from the beam axis (= an off-centre beam)
+        in_rod = (X - x_rod) ** 2 + Y ** 2 < (cfg.geometry.R_cu - abs(x_rod)) ** 2
+        if not cfg.geometry.homogeneous_copper:
+            mat[np.broadcast_to(~in_rod, mat.shape)] = MAT_SILICA
+    if cfg.voxel is not None:
+        # CT material: majority voxel label per cell inside the rod length (voids filled with copper for the
+        # baseline); the analytic void list only shaped the grid
+        nz_rod = int(np.searchsorted(zc, cfg.geometry.L))
+        mat[:nz_rod] = cfg.voxel.material_3d(grid, th_faces, cfg.geometry.L, (MAT_SILICA, MAT_COPPER, MAT_VOID))
+    else:
+        for v in cfg.voids:
+            xc, yc = v.r_center * math.cos(v.theta), v.r_center * math.sin(v.theta)
+            rho2 = (X - xc) ** 2 + (Y - yc) ** 2                         # squared distance from the void axis
+            if v.shape == "ellipse":
+                inside = rho2 / v.r_half ** 2 + ((Z - v.z_center) / (0.5 * v.thickness)) ** 2 < 1.0
+            else:
+                inside = (rho2 < v.r_half ** 2) & (Z >= v.depth) & (Z < v.z_bottom)
+            mat[np.broadcast_to(inside & in_rod, mat.shape)] = MAT_VOID
     b = cfg.bottom
     if b.enabled:                                    # layers below the rod span the whole radius
         z_ox = cfg.geometry.L + b.oxide_cells_thickness
@@ -356,6 +370,7 @@ class _Solver:
         # A = C/dt + theta * L  (theta = 0.5 Crank-Nicolson, 1.0 backward Euler after a source discontinuity)
         self.direct = direct
         self.n_iter = []
+        self.n_fallback = 0                                   # CG failures rescued by GMRES
         self.A = A
         if direct:
             self.kind = SOLVER_DIRECT
@@ -383,7 +398,10 @@ class _Solver:
 
         scale = float(np.max(np.abs(b))) or 1.0
         if self.kind == SOLVER_STRUCTURED:
-            x, info = spla.cg(self.A, b, x0=x0, M=self.M, rtol=1e-11, atol=1e-13 * scale, maxiter=200, callback=cb)
+            x, info = spla.cg(self.A, b, x0=x0, M=self.M, rtol=1e-11, atol=1e-13 * scale, maxiter=400, callback=cb)
+            if info != 0:                                   # CG stalled (rare: irregular voxel geometry): GMRES with the same preconditioner
+                x, info = spla.gmres(self.A, b, x0=x, M=self.M, rtol=1e-11, atol=1e-13 * scale, restart=50, maxiter=40)
+                self.n_fallback += 1
         else:
             x, info = spla.bicgstab(self.A, b, x0=x0, M=self.M, rtol=1e-11, atol=1e-13 * scale, maxiter=400, callback=cb)
             if info != 0:

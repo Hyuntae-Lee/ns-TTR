@@ -30,6 +30,10 @@ Their lateral-loss bias (results/cw_lateral_loss) is systematic and cancels in t
 
 Helpers: frequency_response_from_step, lockin (chopped-pump fundamental), tlm_response, lateral_admittance,
 analyze (everything on one curve set), compare / void_indicators (baseline-vs-void differences).
+
+Client cross-check metrics (docs/client-crosscheck-plan.md §2): height_ratio (void / reference - 1 at the same
+time) and shape_diff (difference after the curves are brought to the same height), both pure functions of two
+curves on a common time grid.
 """
 from __future__ import annotations
 
@@ -326,6 +330,62 @@ def k_eff_table(results: dict) -> dict:
     the apparent alpha * rho_cp (biased by the lateral loss, only meaningful relative to a reference); nan
     where a method gives none (two-face)."""
     return {m: float(r.get("k_eff", float("nan"))) for m, r in results.items()}
+
+
+# ----------------------------------------------------------------------------- client cross-check metrics
+def _compare_window(t, y_base, t_min: float, t_max: Optional[float], floor: float) -> tuple:
+    """Mask of the comparison window: t_min <= t (<= t_max) and y_base >= floor * max(y_base) there."""
+    t, y_base = np.asarray(t, float), np.asarray(y_base, float)
+    m = t >= t_min
+    if t_max is not None:
+        m &= t <= t_max
+    if not m.any():
+        raise ValueError("the comparison window holds no samples")
+    m &= y_base >= floor * float(np.max(y_base[m]))
+    if m.sum() < 2:
+        raise ValueError("the comparison window holds fewer than 2 samples above the floor")
+    return t, y_base, m
+
+
+def height_ratio(t, y_void, y_base, t_min: float = 10e-6, t_max: Optional[float] = None, floor: float = 0.01) -> dict:
+    """The client's "height comparison": r(t) = y_void(t) / y_base(t) - 1 at equal times, and its signed value
+    where |r| is largest in the window t >= t_min (and <= t_max), restricted to samples where the reference
+    curve is at least `floor` x its maximum in the window (the ratio of two vanishing signals before the heat
+    arrives is meaningless).  Fractions, not percent.  Returns value, t_at, ratio (nan outside the window) and
+    the window mask."""
+    t, y_base, m = _compare_window(t, y_base, t_min, t_max, floor)
+    y_void = np.asarray(y_void, float)
+    ratio = np.full(len(t), np.nan)
+    ratio[m] = y_void[m] / y_base[m] - 1.0
+    i = int(np.nanargmax(np.abs(ratio)))
+    return dict(value=float(ratio[i]), t_at=float(t[i]), ratio=ratio, mask=m)
+
+
+def shape_diff(t, y_void, y_base, t_min: float = 10e-6, t_max: Optional[float] = None, scaling: str = "peak") -> dict:
+    """The client's "shape comparison": the two curves are brought to the same height, then the largest
+    difference in the window, in units of the reference curve's maximum there (both curves normalised so that
+    the reference peaks at 1).  `scaling` = "peak": each curve divided by its own maximum (pulse responses, the
+    client's "peak = 1"); "lsq": the void curve multiplied by the least-squares factor s = <y_b y_v> / <y_v y_v>
+    over the window (monotonic CW curves without a peak).  Fractions, not percent.  Returns value (signed,
+    scaled void minus reference where |diff| is largest), t_at, scale (the factor applied to y_void), diff
+    (nan outside the window) and the window mask."""
+    t, y_base, m = _compare_window(t, y_base, t_min, t_max, 0.0)
+    y_void = np.asarray(y_void, float)
+    yb, yv = y_base[m], y_void[m]
+    b_max = float(np.max(yb))
+    if scaling == "peak":
+        v_max = float(np.max(yv))
+        if v_max <= 0:
+            raise ValueError("the void curve has no positive maximum in the window")
+        scale = b_max / v_max
+    elif scaling == "lsq":
+        scale = float(np.dot(yb, yv) / np.dot(yv, yv))
+    else:
+        raise ValueError("scaling must be 'peak' or 'lsq'")
+    diff = np.full(len(t), np.nan)
+    diff[m] = (scale * yv - yb) / b_max
+    i = int(np.nanargmax(np.abs(diff)))
+    return dict(value=float(diff[i]), t_at=float(t[i]), scale=scale, diff=diff, mask=m)
 
 
 def compare(base: dict, void: dict) -> dict:

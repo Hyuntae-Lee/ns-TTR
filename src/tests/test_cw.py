@@ -15,7 +15,8 @@ from ttr_sim import BottomStack, DEPTH_PRESETS, Geometry, Laser, Numerics, SimCo
 from ttr_sim.materials import COPPER, FUSED_SILICA  # noqa: E402
 from ttr_sim.solver import build_grid  # noqa: E402
 from ttr_sim.transmission import (  # noqa: E402
-    PROBE_RADIUS, PUMP_SPOT_RADIUS, cw_config, run_step_response, slab_far_face_step, slab_intercept, slab_step_response,
+    PROBE_RADIUS, PUMP_SPOT_RADIUS, cw_config, pulse_config, run_pulse_response, run_step_response, slab_far_face_step,
+    slab_intercept, slab_step_response,
 )
 
 L_ROD, R_CU = 500e-6, 40e-6
@@ -187,6 +188,126 @@ def test_far_face_is_recorded_for_pulse_runs_too():
     sink = run_simulation(replace(base, bottom=BottomStack(enabled=True, sink="isothermal")))
     assert np.all(np.isfinite(sink.T_far)) and sink.dT_probe_far.min() >= -1e-12
     assert sink.dT_probe_far.max() <= sink.dT_probe.max()
+
+
+# ----------------------------------------------------------------------------- pulsed transmission (client cross-check plan §3.1)
+def test_pulse_config_and_beam_argument():
+    cfg = pulse_config(tau_p=100e-6, energy=10e-6, reflectivity=0.0, beam="gaussian", pump_radius=5e-6)
+    la = cfg.laser
+    assert la.mode == "pulse" and la.profile == "square" and la.tau_p == 100e-6 and la.energy == 10e-6
+    assert la.beam == "gaussian" and la.w == 5e-6 and la.reflectivity == 0.0 and la.power == 0.0
+    assert not cfg.bottom.enabled and cfg.t_end == 20e-3 and cfg.numerics.far_layer > 0
+    assert la.I0 == pytest.approx(10e-6 / (0.5 * math.pi * 25e-12 * 100e-6))
+    # the surface layer follows the pulse width: 10 sqrt(alpha tau_p) > L, so the whole rod is at dz
+    grid = build_grid(cfg)
+    assert np.max(np.diff(grid.z_faces)) == pytest.approx(cfg.numerics.dz, rel=1e-6)
+    assert cw_config(beam="gaussian").laser.beam == "gaussian" and cw_config().laser.beam == "flat"
+    with pytest.raises(ValueError):
+        cw_config(beam="ring")
+    with pytest.raises(TypeError):
+        pulse_config(power=1e-3)
+    with pytest.raises(ValueError):
+        run_pulse_response(cw_config())
+    with pytest.raises(ValueError):
+        run_pulse_response(SimConfig(geometry=Geometry(), void=VoidSpec(enabled=False), laser=Laser(tau_p=1e-7), numerics=Numerics(dz=1e-6)))
+
+
+def test_pulse_far_face_matches_slab_solution_and_conserves_energy():
+    tau = 100e-6
+    cfg = pulse_config(tau_p=tau, energy=1e-6, t_end=3e-3, homogeneous_copper=True, R_out=R_CU, L=L_ROD, R_cu=R_CU)
+    resp = run_pulse_response(cfg, store_fields=False)
+    assert resp.E_abs == pytest.approx(0.4e-6) and resp.E_inc == 1e-6 and resp.P_abs == pytest.approx(4e-3)
+    assert abs(resp.energy_error) < 1e-6 and resp.energy_error_max < 1e-6
+    assert resp.E_in[-1] == pytest.approx(resp.E_abs, rel=1e-9)
+    assert resp.warnings == []
+    # square pulse = step on at 0 minus step on at tau_p (linear problem)
+    q = resp.P_abs / (math.pi * R_CU ** 2)
+    ana = slab_far_face_step(resp.t, q, L_ROD) - slab_far_face_step(resp.t - tau, q, L_ROD)
+    i0 = int(np.argmax(ana >= 0.01 * ana[-1]))
+    num, ref = resp.dT_far[i0:], ana[i0:]
+    rms = math.sqrt(np.mean((num - ref) ** 2)) / math.sqrt(np.mean(ref ** 2))
+    assert rms < 0.02, f"relative RMS {rms:.2%}"
+    # the adiabatic rod ends at the uniform temperature E_abs / (rho c V) on both faces
+    T_inf = resp.E_abs / (COPPER.rho_cp * math.pi * R_CU ** 2 * L_ROD)
+    assert resp.dT_far[-1] == pytest.approx(T_inf, rel=0.01) and resp.dT_pump[-1] == pytest.approx(T_inf, rel=0.01)
+    # far-face half rise ~ Parker's 0.1388 L^2 / alpha (+ half the pulse width): ~0.35 ms
+    t_half = float(np.interp(0.5 * T_inf, resp.dT_far, resp.t))
+    assert 0.30e-3 < t_half < 0.42e-3
+    # pump face peaks at the end of the pulse
+    assert resp.t[int(np.argmax(resp.dT_pump))] == pytest.approx(tau, rel=0.05)
+
+
+def test_pulse_far_face_with_glass_shell_peaks_near_one_millisecond():
+    resp = run_pulse_response(pulse_config(tau_p=100e-6, energy=10e-6, reflectivity=0.0, pump_radius=5e-6, beam="gaussian"),
+                              store_fields=False)
+    assert resp.warnings == [] and abs(resp.energy_error) < 1e-6
+    i = int(np.argmax(resp.dT_far))
+    assert 0.5e-3 < resp.t[i] < 1.5e-3                       # heat arrival peak (plan §3.1: ~0.8 ms)
+    assert resp.dT_far[-1] < 0.9 * resp.dT_far[i]            # then the glass takes the heat
+    assert resp.dT_pump.max() > 5.0 * resp.dT_far.max()      # spreading resistance of the 5 um spot
+    assert np.allclose(resp.dRR_far, resp.c_tr * resp.dT_far)
+
+
+# ----------------------------------------------------------------------------- convective boundaries (client cross-check plan §5)
+def test_convective_boundaries_default_off_and_steady_state():
+    from ttr_sim.solver import _property_arrays, material_map, sink_conductances
+    # default off: no conductance to the ambient in any default configuration (reflection, CW, pulse)
+    refl = SimConfig(geometry=Geometry(), void=VoidSpec(enabled=False), laser=Laser(tau_p=1e-7), numerics=Numerics(dz=1e-6),
+                     bottom=BottomStack(enabled=False))
+    for cfg in (cw_config(), pulse_config(), refl):
+        grid = build_grid(cfg)
+        k, _ = _property_arrays(cfg, material_map(cfg, grid))
+        assert not sink_conductances(cfg, grid, k).any()
+        assert cfg.geometry.face_h == 0.0 and cfg.geometry.outer_h is None
+    # homogeneous rod, adiabatic side, h on both faces: 1-D steady state q = h T0 + (k/L)(T0 - TL), (k/L)(T0 - TL) = h TL
+    h = 1e5
+    cfg = adiabatic_rod(0.2, face_h=h, pump_radius=R_CU)          # flat spot over the whole rod: 1-D
+    resp = run_step_response(cfg, store_fields=False)
+    k, L = cfg.copper.k, cfg.geometry.L
+    q = resp.P_abs / (math.pi * R_CU ** 2)
+    TL = q / (h * (2.0 + h * L / k))
+    T0 = TL * (1.0 + h * L / k)
+    assert math.exp(-resp.t[-1] * 2.0 * h / (cfg.copper.rho_cp * L)) < 1e-6          # lumped time constant rho c L / 2h ~ 9 ms
+    assert resp.dT_far[-1] == pytest.approx(TL, rel=0.02) and resp.dT_pump[-1] == pytest.approx(T0, rel=0.02)
+    assert abs(resp.energy_error) < 1e-6 and resp.E_out[-1] > 0.9 * resp.E_in[-1]
+    assert np.all(np.diff(resp.dT_far) >= -1e-12)
+    # convective edge of a glass plate: loses heat, conserves energy, cools the far face below the adiabatic plate
+    plate = cw_config(t_end=20e-3, outer="convective", R_out=R_CU + 60e-6, outer_h=1e5)
+    assert plate.geometry.outer_bc == "convective" and plate.geometry.outer_h == 1e5 and plate.geometry.face_h == 0.0
+    conv = run_step_response(plate, store_fields=False)
+    adia = run_step_response(cw_config(t_end=20e-3, R_out=R_CU + 60e-6), store_fields=False)
+    assert abs(conv.energy_error) < 1e-6 and conv.E_out[-1] > 0.0 and conv.dT_far[-1] < adia.dT_far[-1]
+    with pytest.raises(ValueError):
+        cw_config(outer="convective")                      # plate radius missing
+    with pytest.raises(ValueError):
+        run_simulation(SimConfig(geometry=Geometry(face_h=10.0), void=VoidSpec(enabled=False), laser=Laser(tau_p=1e-7), numerics=Numerics(dz=1e-6)))
+
+
+# ----------------------------------------------------------------------------- client comparison metrics (plan §3.2)
+def test_height_ratio_and_shape_diff():
+    from ttr_sim.analysis import height_ratio, shape_diff
+    t = np.linspace(0.0, 2e-3, 2001)
+    base = np.sin(np.pi * t / 2e-3) ** 2 * 1e-3 * (t > 0)       # peak 1 mK at 1 ms, zero at both ends
+    # pure scale change: 10 % higher everywhere -> height +10 %, no shape difference with either scaling
+    hr = height_ratio(t, 1.1 * base, base)
+    assert hr["value"] == pytest.approx(0.1) and np.nanmax(np.abs(hr["ratio"] - 0.1)) < 1e-12
+    assert np.isnan(hr["ratio"][0]) and not hr["mask"][t < 10e-6].any()
+    for sc in ("peak", "lsq"):
+        sd = shape_diff(t, 1.1 * base, base, scaling=sc)
+        assert abs(sd["value"]) < 1e-12 and sd["scale"] == pytest.approx(1.0 / 1.1)
+    # a bump of 5 % of the peak where the reference is at half height (t = 0.5 ms)
+    bump = 0.05e-3 * np.exp(-0.5 * ((t - 0.5e-3) / 20e-6) ** 2)
+    hr = height_ratio(t, base + bump, base)
+    assert hr["value"] == pytest.approx(0.1, rel=1e-2) and hr["t_at"] == pytest.approx(0.5e-3, abs=1e-5)
+    sd = shape_diff(t, base + bump, base, scaling="peak")
+    assert sd["value"] == pytest.approx(0.05, rel=1e-2) and sd["t_at"] == pytest.approx(0.5e-3, abs=1e-5)
+    # windows: t_max cuts the bump away; a floor keeps the vanishing tails out of the ratio
+    assert abs(height_ratio(t, base + bump, base, t_max=0.3e-3)["value"]) < 1e-9
+    assert height_ratio(t, base + bump, base, floor=0.6)["mask"].sum() < hr["mask"].sum()
+    with pytest.raises(ValueError):
+        shape_diff(t, base, base, scaling="rms")
+    with pytest.raises(ValueError):
+        height_ratio(t, base, base, t_min=5e-3)
 
 
 # ============================================================================= step 3: analysis methods
@@ -520,3 +641,89 @@ def test_off_axis_void_runs_in_3d_and_inverts_from_the_step_fft():
     r2 = run_step_response(cfg2, store_fields=False)
     assert r2.result.is_3d and r2.result.diagnostics["full_circle"] and abs(r2.energy_error) < 1e-6
     assert r2.dT_far[-1] < resp.dT_far[-1] * 1.001 and r2.dT_pump[-1] > resp.dT_pump[-1] * 0.999
+
+
+# ============================================================================= pulses from the step response (CT vias, both faces)
+def test_surface_layer_option_is_off_by_default_and_fixes_the_grid():
+    """Numerics.surface_layer: None keeps the pulse-derived layer; a set value gives the step and a pulse of any
+    width the same grid (the comparison of docs/ct-vias-dual-side-pulse-plan.md §5)."""
+    from ttr_sim.transmission import pulse_from_step  # noqa: F401
+    kw = dict(L=100e-6, R_cu=20e-6, t_end=200e-6, dz=0.5e-6, far_layer=2e-6, dr=1e-6)
+    g0 = build_grid(pulse_config(tau_p=1e-6, **kw))
+    g1 = build_grid(pulse_config(tau_p=1e-6, surface_layer=None, **kw))
+    assert np.array_equal(g0.z_faces, g1.z_faces)
+    gs = build_grid(cw_config(surface_layer=2e-6, **kw))
+    for tau in (17.2e-9, 1e-6, 50e-6):
+        gp = build_grid(pulse_config(tau_p=tau, surface_layer=2e-6, **kw))
+        assert np.array_equal(gp.z_faces, gs.z_faces) and np.array_equal(gp.r_faces, gs.r_faces)
+    dz = np.diff(gs.z_faces)
+    assert np.allclose(dz[:4], 0.5e-6) and np.allclose(dz[-4:], 0.5e-6) and dz.max() > 4 * 0.5e-6
+    # dz_surface: only the two face layers are fine, the void zone keeps its dz-derived spacing; None changes nothing
+    v = VoidSpec(enabled=True, depth=40e-6, thickness=10e-6, r_half=10e-6, k=0.026)
+    kw2 = dict(kw, dz=2e-6, void=v)
+    assert np.array_equal(build_grid(cw_config(**kw2)).z_faces, build_grid(cw_config(dz_surface=None, **kw2)).z_faces)
+    gf = build_grid(cw_config(surface_layer=2e-6, dz_surface=0.25e-6, **kw2))
+    dzf = np.diff(gf.z_faces)
+    assert np.allclose(dzf[:8], 0.25e-6) and np.allclose(dzf[-8:], 0.25e-6)
+    in_void = (gf.z_c > 40e-6) & (gf.z_c < 50e-6)
+    assert np.allclose(np.diff(gf.z_faces)[in_void], 10e-6 / 8)
+    # a void touching the face does not override the explicit face layer
+    vt = replace(v, depth=0.0)
+    gt = build_grid(cw_config(surface_layer=2e-6, dz_surface=0.25e-6, **dict(kw2, void=vt)))
+    assert np.allclose(np.diff(gt.z_faces)[:8], 0.25e-6)
+
+
+def test_pulse_from_step_equals_the_direct_pulse():
+    """Linearity: S(t) - S(t - tau) of the step response reproduces the directly computed square pulse on both
+    faces (same grid), for a short and a long pulse, with a void."""
+    from ttr_sim.transmission import pulse_from_step
+    v = VoidSpec(enabled=True, depth=10e-6, thickness=5e-6, r_half=10e-6, k=0.026, shape="ellipse")
+    kw = dict(L=100e-6, R_cu=20e-6, t_end=400e-6, dz=0.25e-6, far_layer=2e-6, surface_layer=2e-6, dr=1e-6, void=v,
+              pump_radius=5e-6, probe_w=4e-6, beam="gaussian")
+    step = run_step_response(cw_config(power=1.0, fo=1e-9 * COPPER.alpha / 0.25e-6 ** 2, dt_growth=1.05, **kw), store_fields=False)
+    for tau in (20e-9, 20e-6):
+        d = run_pulse_response(pulse_config(tau_p=tau, energy=tau, fo=(tau / 50) * COPPER.alpha / 0.25e-6 ** 2, dt_growth=1.03, **kw),
+                               store_fields=False)
+        for face in ("pump", "far"):
+            yd = getattr(d, f"dT_{face}")
+            _, y = pulse_from_step(step.t, getattr(step, f"dT_{face}"), tau, t_out=d.t)      # same instants
+            i = int(np.argmax(yd))
+            assert y[i] == pytest.approx(yd[i], rel=5e-3)
+            # pointwise away from the two edges (the first ns after each edge is not resolved by the step grid)
+            late = ((d.t >= 0.5 * tau) & (d.t < tau)) | (d.t >= 2.0 * tau)
+            assert np.max(np.abs(y - yd)[late]) < 0.01 * yd[i]
+    # the switch-off instant is an output point and the response before t = 0 is zero
+    t, y = pulse_from_step(step.t, step.dT_pump, 20e-6)
+    assert np.any(np.isclose(t, 20e-6, rtol=0, atol=1e-15)) and t[0] == 0.0
+
+
+def test_flipped_via_is_reciprocal():
+    """A voxel via pumped from either face (stack flipped as VoxelMaterial.from_npz(pump_at_end=...) does): with the
+    pump spot equal to the probe spot the operator's symmetry makes the far-face rise per absorbed power the same
+    for both directions, although the void sits next to one face."""
+    from ttr_sim.solver3d import fit_resolution
+    from ttr_sim.voxels import VoxelMaterial
+    sp = (2.0e-6, 2.0e-6, 2.0e-6)
+    nz, ny, nx = 40, 20, 20
+    cy = cx = 9.5
+    y = (np.arange(ny) - cy) * sp[1]
+    x = (np.arange(nx) - cx) * sp[2]
+    Y, X = np.meshgrid(y, x, indexing="ij")
+    lab = np.zeros((nz, ny, nx), dtype=np.uint8)
+    lab[:, np.hypot(X, Y) <= 16e-6] = 1
+    lab[4:8][:, (np.hypot(X - 4e-6, Y) <= 7e-6)] = 2                  # void 8-16 um below the "top" face, off axis
+    out = {}
+    for side, labels in (("top", lab), ("bottom", lab[::-1].copy())):
+        vx = VoxelMaterial(labels=labels, spacing=sp, centre=(cy, cx), name=side, dz_cap=4e-6, dr_cap=3e-6, min_component_volume=1e-18)
+        cfg = cw_config(power=1.0, L=vx.length, R_cu=18e-6, t_end=200e-6, dz=1e-6, far_layer=2e-6, surface_layer=2e-6, dr=1e-6,
+                        pump_radius=4e-6, probe_w=4e-6, beam="gaussian", dt_growth=1.10, void_cells=3, theta_max=math.pi / 6)
+        prim, extra = vx.zoning_voids(VoidSpec(enabled=True, k=0.026, shape="ellipse"), cfg.numerics.void_cells)
+        cfg = fit_resolution(replace(cfg, void=prim, extra_voids=extra, voxel=vx))
+        out[side] = run_step_response(cfg, store_fields=False)
+    b = out["top"].dT_far / out["top"].P_abs
+    d = np.interp(out["top"].t, out["bottom"].t, out["bottom"].dT_far) / out["bottom"].P_abs
+    assert np.max(np.abs(b - d)) < 0.02 * np.max(b)
+    # the reflection signals differ: the void is under the top face only
+    a = out["top"].dT_pump / out["top"].P_abs
+    c = np.interp(out["top"].t, out["bottom"].t, out["bottom"].dT_pump) / out["bottom"].P_abs
+    assert np.max(np.abs(a - c)) > 0.005 * np.max(a)

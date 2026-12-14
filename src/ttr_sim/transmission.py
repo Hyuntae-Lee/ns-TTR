@@ -10,11 +10,17 @@ Geometry / conventions
     "neighbor_sink"     : isothermal (ambient) boundary at r = pitch - R_cu: the neighbouring vias as perfect heat
                           sinks, the LOWER bound of the DC / low-frequency signal.
     "neighbor_adiabatic": adiabatic boundary at r = pitch / 2 (the symmetry cell of the array), the UPPER bound.
+    "convective"        : the plate's edge at r = R_out (required) losing heat to the ambient with `outer_h` (default
+                          `face_h`); with `face_h` > 0 both faces lose heat too (plate in air, long-time saturation,
+                          client cross-check plan §5).  Default off: nothing changes below ~0.1 s.
   The truth lies between the two neighbour options; their spread measures how much the late-time signal is
   governed by the array rather than by the via.
 * Pump: CW, switched on at t = 0, incident power `power`, flat-top spot of equivalent circular radius
   a = sqrt(6 um * 5 um) ~ 5.5 um (12 x 10 um ellipse), absorbed fraction 1 - reflectivity.
 * Probes: Gaussian weights, 1/e^2 radius 4 um on both faces.
+* `pulse_config` / `run_pulse_response`: the same geometry driven by a single square pulse (`tau_p`, `energy`)
+  instead of the CW step, for the pulsed transmission configurations of the client cross-check
+  (docs/client-crosscheck-plan.md §2); the core records both faces for any laser mode.
 
 Grid / time stepping (all through the existing `SimConfig` machinery, nothing CW-specific in the solver)
 * `Laser.tau_p` is not a pulse width in CW mode; it only sets the surface-layer refinement 10 sqrt(alpha tau_p)
@@ -48,7 +54,7 @@ PROBE_RADIUS = 4e-6                         # 1/e^2 radius of the 8 um probe spo
 DEFAULT_WINDOW = 20e-3                      # observation window, s (~10 L^2/alpha for the 500 um copper via)
 DEFAULT_POWER = 10e-3                       # incident pump power, W
 DEFAULT_REFLECTIVITY = 0.6                  # Cu reflectivity at 532 nm after CMP (spec §6, unconfirmed)
-OUTER_OPTIONS = ("far", "neighbor_sink", "neighbor_adiabatic")
+OUTER_OPTIONS = ("far", "neighbor_sink", "neighbor_adiabatic", "convective")
 
 
 def null_void() -> VoidSpec:
@@ -80,6 +86,9 @@ def cw_config(
     copper: Material = COPPER,
     silica: Material = FUSED_SILICA,
     c_tr: float = -1.5e-4,
+    beam: str = "flat",
+    face_h: float = 0.0,
+    outer_h: Optional[float] = None,
     **numerics,
 ) -> SimConfig:
     """SimConfig for the CW transmission measurement (pump at z = 0, probes on both faces, far face adiabatic).
@@ -93,8 +102,13 @@ def cw_config(
     `spot_axes` = (diameter along x, diameter along y) replaces the equivalent circular spot by the true flat
     ellipse and `spot_offset` displaces its centre along x (alignment error); either makes the step response
     run in the 3-D solver (spec step 7; the frequency-domain solve stays axisymmetric).
+    `beam` is the spatial profile of the spot: "flat" (spec §6, default) or "gaussian" (`pump_radius` is then
+    the 1/e^2 radius).  `face_h` [W/(m^2 K)] adds convection to the ambient on both faces (0: adiabatic, default)
+    and `outer` = "convective" on the edge r = `R_out` with `outer_h` (default `face_h`).
     `**numerics` are forwarded to `Numerics`.
     """
+    if beam not in ("flat", "gaussian"):
+        raise ValueError(f"beam must be 'flat' or 'gaussian', got {beam!r}")
     if outer not in OUTER_OPTIONS:
         raise ValueError(f"outer must be one of {OUTER_OPTIONS}, got {outer!r}")
     outer_bc = "adiabatic"
@@ -106,6 +120,10 @@ def cw_config(
         if pitch is None or pitch <= 2.0 * R_cu:
             raise ValueError("neighbor_adiabatic needs pitch > 2 R_cu")
         R_out = 0.5 * pitch
+    elif outer == "convective":
+        if R_out is None or R_out <= R_cu:
+            raise ValueError("convective needs the plate radius R_out > R_cu")
+        outer_bc = "convective"
     elif R_out is None and f_min is not None and f_min > 0:
         shell_mat = copper if homogeneous_copper else silica
         R_auto = R_cu + max(2.0 * R_cu, 4.0 * math.sqrt(shell_mat.alpha * t_end))     # build_grid's automatic shell
@@ -120,7 +138,7 @@ def cw_config(
     laser = Laser(
         tau_p=max(pump_radius, w_b or 0.0) ** 2 / copper.alpha,     # grid surface layer = 10 spot radii (module docstring)
         profile="square", mode="cw", power=power,
-        w=pump_radius, w_b=w_b, x_offset=float(spot_offset), beam="flat", reflectivity=reflectivity,
+        w=pump_radius, w_b=w_b, x_offset=float(spot_offset), beam=beam, reflectivity=reflectivity,
         probe_w=probe_w, probe_w_far=probe_w, c_tr=c_tr,
     )
     num = Numerics(
@@ -129,7 +147,8 @@ def cw_config(
         dt_growth=dt_growth, stretch=stretch, **numerics,
     )
     return SimConfig(
-        geometry=Geometry(R_cu=R_cu, L=L, homogeneous_copper=homogeneous_copper, R_out=R_out, outer_bc=outer_bc),
+        geometry=Geometry(R_cu=R_cu, L=L, homogeneous_copper=homogeneous_copper, R_out=R_out, outer_bc=outer_bc,
+                          face_h=float(face_h), outer_h=outer_h),
         void=(null_void() if void is None else void),
         extra_voids=tuple(extra_voids),
         laser=laser, numerics=num, copper=copper, silica=silica,
@@ -137,21 +156,27 @@ def cw_config(
     )
 
 
-@dataclass
-class StepResponse:
-    """Step response of the CW transmission configuration (temperature rises in K, times in s)."""
-    t: np.ndarray                 # (nt,)
-    dT_pump: np.ndarray           # (nt,) probe-weighted rise of the pump face z = 0
-    dT_far: np.ndarray            # (nt,) probe-weighted rise of the far face z = L
-    P_abs: float                  # absorbed pump power, W
-    P_in: float                   # incident pump power, W
-    energy_error: float           # (stored - absorbed) / absorbed at the end of the window
-    energy_error_max: float       # same, worst step
-    E_in: np.ndarray              # (nt,) cumulative absorbed energy, J
-    E_stored: np.ndarray          # (nt,) stored thermal energy, J
-    E_out: np.ndarray             # (nt,) heat released to isothermal boundaries (neighbour sink), J
+def pulse_config(tau_p: float = 100e-6, energy: float = 10e-6, **kw) -> SimConfig:
+    """SimConfig of the same transmission geometry (pump at z = 0, probes on both faces, far face adiabatic)
+    heated by ONE square pulse of width `tau_p` [s] and incident energy `energy` [J] instead of the CW step.
+    All other arguments are those of `cw_config` (`power` is not accepted).  The grid's surface layer follows
+    the pulse width as in reflection mode (10 sqrt(alpha tau_p), capped at the rod length); the time step is
+    constant during the pulse and grows afterwards.  Run it with `run_pulse_response`."""
+    if "power" in kw:
+        raise TypeError("pulse_config takes energy, not power")
+    if tau_p <= 0 or energy <= 0:
+        raise ValueError("tau_p and energy must be positive")
+    cfg = cw_config(power=1.0, **kw)
+    laser = replace(cfg.laser, mode="pulse", profile="square", tau_p=float(tau_p), energy=float(energy), power=0.0)
+    return replace(cfg, laser=laser)
+
+
+class _TwoFaceResponse:
+    """Properties shared by the step and the pulse response (both faces, thermoreflectance signals)."""
+    t: np.ndarray
+    dT_pump: np.ndarray
+    dT_far: np.ndarray
     result: SimResult
-    warnings: list = field(default_factory=list)
 
     @property
     def c_tr(self) -> float:
@@ -174,6 +199,46 @@ class StepResponse:
     @property
     def diagnostics(self) -> dict:
         return self.result.diagnostics
+
+
+@dataclass
+class StepResponse(_TwoFaceResponse):
+    """Step response of the CW transmission configuration (temperature rises in K, times in s)."""
+    t: np.ndarray                 # (nt,)
+    dT_pump: np.ndarray           # (nt,) probe-weighted rise of the pump face z = 0
+    dT_far: np.ndarray            # (nt,) probe-weighted rise of the far face z = L
+    P_abs: float                  # absorbed pump power, W
+    P_in: float                   # incident pump power, W
+    energy_error: float           # (stored - absorbed) / absorbed at the end of the window
+    energy_error_max: float       # same, worst step
+    E_in: np.ndarray              # (nt,) cumulative absorbed energy, J
+    E_stored: np.ndarray          # (nt,) stored thermal energy, J
+    E_out: np.ndarray             # (nt,) heat released to isothermal boundaries (neighbour sink), J
+    result: SimResult
+    warnings: list = field(default_factory=list)
+
+
+@dataclass
+class PulseResponse(_TwoFaceResponse):
+    """Response of the transmission configuration to one square pulse (`pulse_config`): rises in K, times in s."""
+    t: np.ndarray                 # (nt,)
+    dT_pump: np.ndarray           # (nt,) probe-weighted rise of the pump face z = 0
+    dT_far: np.ndarray            # (nt,) probe-weighted rise of the far face z = L
+    E_abs: float                  # absorbed pulse energy, J
+    E_inc: float                  # incident pulse energy, J
+    tau_p: float                  # pulse width, s
+    energy_error: float           # (stored - absorbed) / absorbed at the end of the window
+    energy_error_max: float       # same, worst step
+    E_in: np.ndarray              # (nt,) cumulative absorbed energy, J
+    E_stored: np.ndarray          # (nt,) stored thermal energy, J
+    E_out: np.ndarray             # (nt,) heat released to isothermal boundaries (neighbour sink), J
+    result: SimResult
+    warnings: list = field(default_factory=list)
+
+    @property
+    def P_abs(self) -> float:
+        """Absorbed power during the pulse, W (the step-response equivalent while the pulse is on)."""
+        return self.E_abs / self.tau_p
 
 
 def penetration_depth(f: float, mat: Material = FUSED_SILICA) -> float:
@@ -201,8 +266,17 @@ def run_step_response(cfg: SimConfig, progress: Optional[Callable[[float], None]
         res = run_simulation(cfg, progress=progress, store_fields=store_fields)
     la = cfg.laser
     P_abs = la.power * (1.0 - la.reflectivity) * res.diagnostics["absorbed_fraction_in_rod"]
+    return StepResponse(
+        t=res.times, dT_pump=res.dT_probe, dT_far=res.dT_probe_far, P_abs=P_abs, P_in=la.power,
+        energy_error=res.energy_error, energy_error_max=res.energy_error_max,
+        E_in=res.E_in, E_stored=res.E_stored, E_out=res.E_lost, result=res, warnings=_shell_warnings(cfg, res),
+    )
+
+
+def _shell_warnings(cfg: SimConfig, res: SimResult) -> list:
+    """Solver warnings plus spec §2.1: the "far" (adiabatic, automatic) boundary is only valid while the heat
+    has not reached it."""
     warnings = list(res.diagnostics.get("warnings", []))
-    # spec §2.1: the "far" (adiabatic, automatic) boundary is only valid while the heat has not reached it
     outer_mat = cfg.copper if cfg.geometry.homogeneous_copper else cfg.silica
     R_max = float(res.grid.r_faces[-1])
     shell = R_max - cfg.geometry.R_cu
@@ -213,11 +287,52 @@ def run_step_response(cfg: SimConfig, progress: Optional[Callable[[float], None]
                 f"외곽 침투 깊이 sqrt(α_shell·t_end) = {L_out * 1e6:.0f} μm 가 껍질 두께의 80%({0.8 * shell * 1e6:.0f} μm)를 넘습니다. "
                 "외곽 단열 경계('far')가 후반부 결과에 영향을 줍니다."
             )
-    return StepResponse(
-        t=res.times, dT_pump=res.dT_probe, dT_far=res.dT_probe_far, P_abs=P_abs, P_in=la.power,
+    return warnings
+
+
+def run_pulse_response(cfg: SimConfig, progress: Optional[Callable[[float], None]] = None,
+                       store_fields: bool = True) -> PulseResponse:
+    """Run the single-pulse transmission configuration (`pulse_config`) and return both probe signals with the
+    absorbed energy and the energy balance."""
+    la = cfg.laser
+    if la.is_cw or la.profile != "square":
+        raise ValueError("run_pulse_response needs a square pulse laser; use pulse_config()")
+    if cfg.bottom.enabled:
+        raise ValueError("run_pulse_response is the transmission geometry (BottomStack disabled); use pulse_config()")
+    if needs_3d(cfg):
+        res = run_simulation_3d(cfg, progress=progress, store_fields=store_fields)
+    else:
+        res = run_simulation(cfg, progress=progress, store_fields=store_fields)
+    E_abs = la.energy * (1.0 - la.reflectivity) * res.diagnostics["absorbed_fraction_in_rod"]
+    # the reflection-mode warning about the adiabatic back face does not apply: here z = L is the physical
+    # (air-backed) far face of the transmission geometry, like in CW mode
+    warnings = [w for w in _shell_warnings(cfg, res) if not w.startswith("열 침투 깊이")]
+    return PulseResponse(
+        t=res.times, dT_pump=res.dT_probe, dT_far=res.dT_probe_far, E_abs=E_abs, E_inc=la.energy, tau_p=la.tau_p,
         energy_error=res.energy_error, energy_error_max=res.energy_error_max,
         E_in=res.E_in, E_stored=res.E_stored, E_out=res.E_lost, result=res, warnings=warnings,
     )
+
+
+def pulse_from_step(t, S, tau_p: float, t_out=None) -> tuple:
+    """Square-pulse response from a step response by superposition (the model is linear):
+    y(t) = S(t) - S(t - tau_p), a pulse of width tau_p and energy power * tau_p for a step of `power`.
+    S is interpolated with a monotone cubic (PCHIP) between the step's time nodes and taken as 0 before t = 0.
+    `t_out` defaults to the step nodes plus the same nodes shifted by tau_p plus the instant just before the
+    switch-off (tau_p (1 - 1e-9)): the pump-face rise includes the surface flux correction while the source is on
+    (`run_simulation` records T + corr f(t)), so the end of the pulse is its peak, and t = tau_p itself is the
+    value right after the switch-off.  Returns (t_out, y)."""
+    from scipy.interpolate import PchipInterpolator
+    t = np.asarray(t, float)
+    S = np.asarray(S, float)
+    if t_out is None:
+        t_out = np.union1d(np.union1d(t, (t + tau_p)[t + tau_p <= t[-1]]), [tau_p * (1.0 - 1e-9)])
+    t_out = np.asarray(t_out, float)
+    f = PchipInterpolator(t, S, extrapolate=False)
+    s_now = np.nan_to_num(f(np.clip(t_out, t[0], t[-1])))
+    shifted = t_out - tau_p
+    s_late = np.where(shifted >= t[0], np.nan_to_num(f(np.clip(shifted, t[0], t[-1]))), 0.0)
+    return t_out, s_now - s_late
 
 
 # ----------------------------------------------------------------------------- 1-D reference (Carslaw & Jaeger)

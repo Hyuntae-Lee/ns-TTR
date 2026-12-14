@@ -500,3 +500,60 @@ def test_3d_solver_falls_back_to_ilu_when_the_structured_preconditioner_cannot_b
     monkeypatch.setattr(solver3d._StructuredPC, "__init__", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("other")))
     with pytest.raises(RuntimeError, match="other"):                      # unrelated errors are not swallowed
         _Solver(A, False, nth=len(dth), th_faces=th, periodic=False)
+
+
+def test_zoned_axis_stays_monotonic_for_narrow_overlapping_zones():
+    """Zones narrower than their spacing next to finer zones (many voids at nearby azimuths) used to be pushed
+    outside themselves by the transition carving and the faces ran backwards (negative cell widths)."""
+    from ttr_sim.solver import _zoned_axis
+    zones = [(0.0, 0.8, 0.3, []), (0.8, 0.9, 0.5, []), (0.9, 1.4, 0.2, []), (1.4, 1.45, 0.4, []), (1.45, 2.0, 0.15, [])]
+    f = _zoned_axis(zones, 2 * math.pi, 1.15)
+    assert np.all(np.diff(f) > 0) and f[0] == 0.0 and f[-1] == pytest.approx(2 * math.pi)
+
+
+def test_voxel_material_reproduces_a_voxelised_cylinder_with_a_void():
+    """VoxelMaterial: the component fit recovers the spheroid, and the cell material sampled on the solver grid
+    reproduces the copper / void volumes and the real wall radius of the voxel description."""
+    from ttr_sim.solver import MAT_COPPER, MAT_VOID
+    from ttr_sim.solver3d import material_map_3d, theta_faces
+    from ttr_sim.voxels import VoxelMaterial
+    sp = (2.0e-6, 2.0e-6, 2.0e-6)
+    nz, ny, nx = 120, 50, 50
+    cy = cx = 24.5
+    y = (np.arange(ny) - cy) * sp[1]
+    x = (np.arange(nx) - cx) * sp[2]
+    Y, X = np.meshgrid(y, x, indexing="ij")
+    z = (np.arange(nz) + 0.5) * sp[0]
+    lab = np.zeros((nz, ny, nx), dtype=np.uint8)
+    R_wall = 36e-6
+    lab[:, np.hypot(X, Y) <= R_wall] = 1
+    zc, xc, a, c = 100e-6, 15e-6, 10e-6, 6e-6
+    for k in range(nz):
+        if abs(z[k] - zc) < c:
+            lab[k][(((X - xc) ** 2 + Y ** 2) / a ** 2 + ((z[k] - zc) / c) ** 2 < 1.0) & (np.hypot(X, Y) <= R_wall)] = 2
+    vx = VoxelMaterial(labels=lab, spacing=sp, centre=(cy, cx), name="test")
+    comp = vx.components()
+    assert len(comp) == 1
+    v_true = 4 / 3 * math.pi * a * a * c
+    assert comp[0].volume == pytest.approx(v_true, rel=0.08)
+    assert comp[0].r_center == pytest.approx(xc, abs=1.5e-6) and comp[0].r_half == pytest.approx(a, rel=0.12)
+    assert comp[0].thickness == pytest.approx(2 * c, rel=0.15)
+    assert vx.wall_radius().mean() == pytest.approx(R_wall, rel=0.03)
+    cfg = _cfg3d(0.0)
+    prim, extra = vx.zoning_voids(cfg.void, cfg.numerics.void_cells)
+    cfg = replace(cfg, geometry=replace(cfg.geometry, R_cu=40e-6, L=float(vx.length)), void=prim, extra_voids=extra, voxel=vx)
+    g = build_grid(cfg)
+    th = theta_faces(cfg)
+    assert np.all(np.diff(th) > 0)
+    mat = material_map_3d(cfg, g, th)
+    nz_rod = int(np.searchsorted(g.z_c, cfg.geometry.L))
+    A = 0.5 * (g.r_faces[1:] ** 2 - g.r_faces[:-1] ** 2)[None, :, None] * np.diff(th)[None, None, :]
+    V = A * g.dz_c[:nz_rod, None, None]
+    v_void = float((V * (mat[:nz_rod] == MAT_VOID)).sum())
+    v_cu = float((V * (mat[:nz_rod] == MAT_COPPER)).sum())
+    assert v_void == pytest.approx(v_true, rel=0.15)
+    assert v_cu == pytest.approx(math.pi * R_wall ** 2 * vx.length - v_true, rel=0.03)
+    # the baseline of a voxel configuration is the same via with the voids filled, on the same grid
+    base = baseline_config(cfg)
+    assert base.voxel.filled and build_grid(base).n_cells == g.n_cells and len(theta_faces(base)) == len(th)
+    assert not (material_map_3d(base, g, th) == MAT_VOID).any()
